@@ -1326,11 +1326,20 @@
       {
         "fonte": "gamechecklists",
         "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "powerupgaming",
+        "url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"
+      },
+      {
+        "fonte": "neomachi",
+        "url": "https://neomachi.com/en-us/blogs/news/gta-6-unique-clothes"
       }
     ],
-    "confianca": "nao-confirmado",
+    "confianca": "confirmado",
     "divergencias": [
-      "O Screen Rant cita um bazar com outro nome de dona e não diz se é perdível."
+      "O Screen Rant cita um bazar com outro nome de dona e não diz se é perdível.",
+      "O prazo exato vem só do Game-Checklists. Os outros dizem que o bazar some depois do capítulo 1."
     ],
     "verificadoEm": "2026-12-30"
   },

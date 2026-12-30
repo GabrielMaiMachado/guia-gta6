@@ -1,0 +1,525 @@
+[
+  {
+    "id": "roupa-chapeu-do-donnie",
+    "nome": "Chapéu do Donnie",
+    "categoria": "roupas",
+    "regiao": "Leonida Keys",
+    "local": "Chiqueiro",
+    "comoChegar": [
+      "Pegue no chiqueiro, depois de Swamped."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerupgaming",
+        "url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"
+      },
+      {
+        "fonte": "gta6house",
+        "url": "https://gta6.house/guides/gta-6-hidden-outfits-accessories-locations"
+      },
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Local: Power Up Gaming e GTA6 House dizem Watson Bay; MapMaster diz Hornback Farm."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-camisa-azul-florida",
+    "nome": "Camisa azul florida",
+    "categoria": "roupas",
+    "regiao": "Leonida Keys",
+    "local": "Torre de rádio de Key Lento",
+    "comoChegar": [
+      "É o prêmio do [[segredo da torre de rádio|portal da Vice City de 2002]]. Só com o Jason, entre 19h e 6h."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Camisa que homenageia um jogo antigo da série",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "powerupgaming",
+        "url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"
+      },
+      {
+        "fonte": "neomachi",
+        "url": "https://neomachi.com/en-us/blogs/news/gta-6-unique-clothes"
+      },
+      {
+        "fonte": "gta6house",
+        "url": "https://gta6.house/guides/gta-6-hidden-outfits-accessories-locations"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "A solução completa está em Easter eggs. O GTA6 House diz que ela ainda não era conhecida."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-bones-vermelho-e-verde",
+    "nome": "Bonés vermelho e verde",
+    "categoria": "roupas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Fábrica de papel Lawton Co., Moreau",
+    "comoChegar": [
+      "Nas ruínas, use o bongo e acerte o bloco translúcido enquanto durar o efeito."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Um boné para o Jason e um para a Lucia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerupgaming",
+        "url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"
+      },
+      {
+        "fonte": "neomachi",
+        "url": "https://neomachi.com/en-us/blogs/news/gta-6-unique-clothes"
+      },
+      {
+        "fonte": "gta6house",
+        "url": "https://gta6.house/guides/gta-6-hidden-outfits-accessories-locations"
+      },
+      {
+        "fonte": "gtatop",
+        "url": "https://gta-top.com/en/gta-6/easter-eggs"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-mascara-de-luchador",
+    "nome": "Máscara de luchador",
+    "categoria": "roupas",
+    "regiao": "Vice City e arredores",
+    "local": "Ringue perto de Hamlet e do Boone Speedway",
+    "comoChegar": [
+      "Vença The Gentrifier e pegue a máscara na mesa do trailer dele."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Máscara grátis",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerupgaming",
+        "url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"
+      },
+      {
+        "fonte": "neomachi",
+        "url": "https://neomachi.com/en-us/blogs/news/gta-6-unique-clothes"
+      },
+      {
+        "fonte": "gta6house",
+        "url": "https://gta6.house/guides/gta-6-hidden-outfits-accessories-locations"
+      },
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-genuine-cowboy-hat",
+    "nome": "Genuine Cowboy Hat",
+    "categoria": "roupas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Bazar de quintal no sul de Port Gellhorn",
+    "comoChegar": [
+      "Compre de dia. Fica sobre um estojo de violão."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Chapéu de cowboy",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "neomachi",
+        "url": "https://neomachi.com/en-us/blogs/news/gta-6-unique-clothes"
+      },
+      {
+        "fonte": "gta6house",
+        "url": "https://gta6.house/guides/gta-6-hidden-outfits-accessories-locations"
+      },
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: US$ 5 em dois guias, US$ 35 no GTA Top."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-equipamento-de-mergulho",
+    "nome": "Equipamento de mergulho",
+    "categoria": "roupas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Contêiner na costa de Port Gellhorn",
+    "comoChegar": [
+      "Pegue de graça dentro do contêiner."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Roupa de mergulho",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "neomachi",
+        "url": "https://neomachi.com/en-us/blogs/news/gta-6-unique-clothes"
+      },
+      {
+        "fonte": "gta6house",
+        "url": "https://gta6.house/guides/gta-6-hidden-outfits-accessories-locations"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-meia-mascara-respiratoria",
+    "nome": "Meia máscara respiratória",
+    "categoria": "roupas",
+    "regiao": "Leonida Keys",
+    "local": "Capri",
+    "comoChegar": [
+      "Mesa de madeira atrás da casa colorida ao norte da Vela Rota Drive."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-mascara-cirurgica",
+    "nome": "Máscara cirúrgica",
+    "categoria": "roupas",
+    "regiao": "Leonida Keys",
+    "local": "Capri",
+    "comoChegar": [
+      "Hangar de barcos no nordeste, na bancada da parede norte."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-snakeskin-bucket-hat",
+    "nome": "Snakeskin Bucket Hat",
+    "categoria": "roupas",
+    "regiao": "Grassrivers",
+    "local": "Ilha ao norte de Wetman Bay",
+    "comoChegar": [
+      "Cabana de caçadores, sobre uma gaiola. Vá de barco."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-verdant-shades",
+    "nome": "Verdant Shades",
+    "categoria": "roupas",
+    "regiao": "Leonida Keys",
+    "local": "Ponte entre Mariana e Kelly County",
+    "comoChegar": [
+      "No alto da ponte, em uma bolsa laranja sobre a viga. Suba pelas escadas do lado sul, com o Jason."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-capacete-final-chapter",
+    "nome": "Capacete Final Chapter",
+    "categoria": "roupas",
+    "regiao": "Ambrosia",
+    "local": "Biker Hideout",
+    "comoChegar": [
+      "Na bancada dos fundos."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-hollow-earth-cap",
+    "nome": "Hollow Earth Cap",
+    "categoria": "roupas",
+    "regiao": "Vice City e arredores",
+    "local": "Hotel Sapphire, Oldby Island",
+    "comoChegar": [
+      "Entre pela porta da frente e procure ao lado de um globo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-camiseta-e-bone-cone-castle",
+    "nome": "Camiseta e boné Cone Castle",
+    "categoria": "roupas",
+    "regiao": "Grassrivers",
+    "local": "Sorveteria Cone Castle",
+    "comoChegar": [
+      "A camiseta está no caminhão amarelo ao lado; o boné, no guarda-sol da frente."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-camiseta-cherry-popper",
+    "nome": "Camiseta Cherry Popper",
+    "categoria": "roupas",
+    "regiao": "Grassrivers",
+    "local": "Sorveteria Cherry Popper",
+    "comoChegar": [
+      "Na van parada do lado de fora."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "roupa-oculos-com-bandeira-dos-eua",
+    "nome": "Óculos com bandeira dos EUA",
+    "categoria": "roupas",
+    "regiao": "Não informada",
+    "local": "A leste de Southwind",
+    "comoChegar": [
+      "Em uma mesa da festa na água. Vá de barco."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "mapmaster",
+        "url": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

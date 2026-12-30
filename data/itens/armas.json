@@ -1,0 +1,2518 @@
+[
+  {
+    "id": "arma-como-guardar",
+    "nome": "Como guardar armas únicas",
+    "categoria": "armas",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Pegou uma vez, ela fica liberada nos armários da Ammu-Nation para os dois personagens.",
+      "Armas únicas não contam para os 100%. Lá, valem só as 50 armas padrão.",
+      "Lança-foguetes H-AT não fica na coleção: guarde no porta-malas."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-assassin-nipper-38",
+    "nome": "Assassin Nipper .38",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Permit Keys",
+    "comoChegar": [
+      "Naufrágio de um barco espião na ilha leste. Abra a escotilha do convés."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola com silenciador",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-smuggler-gorse-425",
+    "nome": "Smuggler Gorse 425",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Permit Keys",
+    "comoChegar": [
+      "Ao lado de um barco de contrabando encalhado."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta curta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Ilha: GTA Playbook diz a leste da base Mile Zero; Game-Checklists e Screen Rant dizem a mais ao norte das Permit Keys."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-crabshack-vf5",
+    "nome": "Crabshack VF5",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Pelican Valley",
+    "comoChegar": [
+      "No posto de pesquisa, ligue a energia. Senha do computador: CLEAVES.",
+      "Cofre: 0072. Porta da casa de barcos: 0212."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-swamp-bait-akulus",
+    "nome": "Swamp Bait Akulus",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Pelican Valley",
+    "comoChegar": [
+      "No chão da cabana de caçador, a sudoeste de Hamlet."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Revólver pesado",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-cruel-huntsman-s-sm-69",
+    "nome": "Cruel Huntsman's SM-69",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Pelican Valley",
+    "comoChegar": [
+      "Na passarela de madeira entre as construções da mesma cabana."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de caça",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-kingfishers-w-22",
+    "nome": "Kingfishers W-22",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Fishing Shacks, Wetman Bay",
+    "comoChegar": [
+      "Na cabana principal do esconderijo. Há guardas."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil leve",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-kingfishers-laird-350",
+    "nome": "Kingfishers Laird 350",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Manatee Motel",
+    "comoChegar": [
+      "Estojo em um dos quartos do esconderijo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de precisão",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-kingfishers-akulus",
+    "nome": "Kingfishers Akulus",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Sunrise RV Park",
+    "comoChegar": [
+      "Estojo dentro de um dos trailers do esconderijo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Revólver pesado",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-marabunta-grande-hobo",
+    "nome": "Marabunta Grande Hobo",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Depósito atrás da casa de penhor. Entre pela porta dos fundos."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta de cano serrado",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "GTA Playbook liga esta arma a um evento aleatório de refém na loja."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-marabunta-grande-kz-59",
+    "nome": "Marabunta Grande KZ-59",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Nova Auto Junkyard, Hamlet",
+    "comoChegar": [
+      "No esconderijo do ferro-velho."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de assalto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-marabunta-grande-type-9",
+    "nome": "Marabunta Grande Type 9",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Lago Tallaloko",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola automática",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-unpacked-comshot-12",
+    "nome": "Unpacked Comshot 12",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
+    "comoChegar": [
+      "Casa no noroeste, perto do Mini Mart: 2º andar, atrás da porta do banheiro."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-drug-mule-kz-59",
+    "nome": "Drug Mule KZ-59",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Riquezas Keys",
+    "comoChegar": [
+      "Mergulhe sob a lancha afundada na costa norte."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de assalto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-turnt-nipper-38",
+    "nome": "Turnt Nipper .38",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Bobcat Bight",
+    "comoChegar": [
+      "Atire nas cordas do parapente preso no pinheiro."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      },
+      {
+        "fonte": "viceagent",
+        "url": "https://vice-agent.com/easter-eggs/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-double-cross-vatra",
+    "nome": "Double Cross Vatra",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "A oeste de Bobcat Key",
+    "comoChegar": [
+      "No fundo do mar. Leve equipamento de mergulho."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora pesada",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-hunter-s-laird-350",
+    "nome": "Hunter's Laird 350",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Pântano ao sul de Hamlet",
+    "comoChegar": [
+      "Encontro aleatório: leve o caçador ferido ao hospital."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de precisão",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-conspiracist-type-9",
+    "nome": "Conspiracist Type 9",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero, perto do Griffin Shooting Range",
+    "comoChegar": [
+      "No trailer coberto de antenas, desça pela escotilha do chão."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola automática",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-la-polilla-negra-kz-59",
+    "nome": "La Polilla Negra KZ-59",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Palmer Fishing Warehouse",
+    "comoChegar": [
+      "No andar de cima. O cofre da sala abre com 1886."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de assalto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-la-polilla-negra-vf-g1",
+    "nome": "La Polilla Negra VF-G1",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay Safehouse",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carabina especial",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-hostile-super400",
+    "nome": "Hostile Super400",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Mill Station Radar Base",
+    "comoChegar": [
+      "Estojo no depósito. Há uma escotilha no teto."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta pesada",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-chronic-vatra",
+    "nome": "Chronic Vatra",
+    "categoria": "armas",
+    "regiao": "Leonida Keys",
+    "local": "Industrial Weed Grow",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora pesada",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-couch-potato-mustang-357",
+    "nome": "Couch Potato Mustang .357",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Tanglewood Ln, Port Gellhorn",
+    "comoChegar": [
+      "Atire nas cordas do sofá preso na árvore."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Revólver",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "GTA Playbook diz que a arma está no sofá; Game-Checklists diz que está na casa móvel atrás."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-gutterball-moreland-850",
+    "nome": "Gutterball Moreland 850",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Kingpin Bowling",
+    "comoChegar": [
+      "Estojo na mesa de sinuca dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": "Volta a aparecer no capítulo 3, segundo o Game-Checklists.",
+    "recompensa": "Escopeta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-clunker-556",
+    "nome": "Clunker 556",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Brooks Boatworks",
+    "comoChegar": [
+      "Escritório do andar de cima."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carabina",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-kolt-associates-556",
+    "nome": "Kolt & Associates 556",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Stash House, Port Gellhorn",
+    "comoChegar": [
+      "Na mesa da cozinha, a leste da Brooks Boatworks."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carabina",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-kolt-associates-vatra",
+    "nome": "Kolt & Associates Vatra",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "June Warehouse",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora pesada",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-scrapper-vf5c",
+    "nome": "Scrapper VF5C",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "La Cascara Motel",
+    "comoChegar": [
+      "Sala do último andar. Há guardas."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora compacta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-hellspawn-comshot-12",
+    "nome": "Hellspawn Comshot 12",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Acampamento em North Kelly County",
+    "comoChegar": [
+      "No trono de madeira, depois do desafio noturno."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Assim que o desafio noturno terminar. Depois, some."
+    },
+    "depois": null,
+    "recompensa": "Escopeta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "viceagent",
+        "url": "https://vice-agent.com/easter-eggs/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-final-chapter-shortstraw",
+    "nome": "Final Chapter Shortstraw",
+    "categoria": "armas",
+    "regiao": "Ambrosia",
+    "local": "Hog Stars Garage",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta de cano serrado",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-final-chapter-kvga-12",
+    "nome": "Final Chapter KVGA-12",
+    "categoria": "armas",
+    "regiao": "Ambrosia",
+    "local": "Irons Building Supply",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta automática",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-ride-free-h-l-38",
+    "nome": "Ride Free H&L .38",
+    "categoria": "armas",
+    "regiao": "Ambrosia",
+    "local": "Biker Hideout",
+    "comoChegar": [
+      "No escritório do esconderijo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola compacta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "GTA Playbook descreve o lugar como margem sul do Lake Leonida."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-stoner-k17-mcd",
+    "nome": "Stoner K17 MCD",
+    "categoria": "armas",
+    "regiao": "Ambrosia",
+    "local": "Big Day Motel, quarto 115",
+    "comoChegar": [
+      "Na mesa de cabeceira, à direita da cama."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola automática",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-the-patriarch-drx",
+    "nome": "The Patriarch DRX",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Kalaga Reservoir",
+    "comoChegar": [
+      "Mergulhe até o carro afundado, na margem sudoeste."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola tática",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-redneck-w-22",
+    "nome": "Redneck W-22",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Moreau",
+    "comoChegar": [
+      "Vagão de trem amarelo, na margem norte do rio."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil leve",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-twin-s-laird-350",
+    "nome": "Twin's Laird 350",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "A leste do Kalaga Reservoir",
+    "comoChegar": [
+      "Na mata, embaixo de uma plataforma de caça."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de precisão",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-dirty-drifter",
+    "nome": "Dirty Drifter",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Bonanza",
+    "comoChegar": [
+      "No porta-malas de um carro azul, na estrada com deslizamento."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta de dois canos",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-lyle-s-h-l-38",
+    "nome": "Lyle's H&L .38",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Bonanza",
+    "comoChegar": [
+      "No porta-malas do carro dentro de um celeiro, no fim da estrada."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola compacta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-convict-kalinga-50",
+    "nome": "Convict Kalinga .50",
+    "categoria": "armas",
+    "regiao": "Ambrosia",
+    "local": "Ao norte da Leonida State Prison",
+    "comoChegar": [
+      "Entre pela escotilha do galpão e siga o túnel. Vá sozinho."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola .50",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists descreve a entrada como sob um celeiro."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-the-guardian-es18",
+    "nome": "The Guardian ES18",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Saber Shipping Yard, Little Cuba",
+    "comoChegar": [
+      "No escritório dos fundos. Código do cofre: 8046."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola de rajada",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "GTA Playbook diz que está em um estojo sobre a bancada, não no cofre."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-guardia-brothers-fra",
+    "nome": "Guardia Brothers FRA",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Casa Guardia, Little Cuba",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de batalha",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-guardia-brothers-vf5",
+    "nome": "Guardia Brothers VF5",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Saber Shipping Facility, Balsero",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-san4san-k17",
+    "nome": "San4San K17",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Sound4Sound Studio, Stockyard",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-san4san-gorse-425",
+    "nome": "San4San Gorse 425",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Parlor Apartments, Rockridge",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Escopeta curta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-san4san-kz-59",
+    "nome": "San4San KZ-59",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Janjak's Garage, La Perle",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de assalto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-chromium-w-10",
+    "nome": "Chromium W-10",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Trap House, La Perle",
+    "comoChegar": [
+      "Na sala dos fundos do esconderijo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora compacta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-ptt-youngin-k17",
+    "nome": "PTT Youngin$ K17",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Kamar Devon Community Center, Southside",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-quarter-mile-es9",
+    "nome": "Quarter Mile ES9",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Chatfield Storage, Waxman Island",
+    "comoChegar": [
+      "Na mesa do escritório."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-zodiac-nipper-38",
+    "nome": "Zodiac Nipper .38",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach Lab",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola compacta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-kingpin-heathen",
+    "nome": "Kingpin Heathen",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Vespucci Mansion",
+    "comoChegar": [
+      "Na parede, dentro da mansão."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil bullpup",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-black-eagle-import-kalinga",
+    "nome": "Black Eagle Import Kalinga",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Armazém Black Eagle, Balsero",
+    "comoChegar": [
+      "Porta do escritório: 789987. Cofre: 031462."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola .50",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-black-eagle-import-m306-tmr",
+    "nome": "Black Eagle Import M306 TMR",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Armazém Black Eagle, Balsero",
+    "comoChegar": [
+      "Na gaiola de arame. Tire os paletes com a empilhadeira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de precisão",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists diz que só a Lucia consegue pegar."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-cockroach-xtreme-556",
+    "nome": "Cockroach Xtreme 556",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Sunrise Motel, Tequesta",
+    "comoChegar": [
+      "Garagem do pátio, atrás das pilhas de papel higiênico."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carabina",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-little-friend-w-10",
+    "nome": "Little Friend W-10",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Sunlite Motel, Ocean Beach",
+    "comoChegar": [
+      "2º andar. Vá por volta do meio-dia: a porta abre depois que você sai e volta."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora compacta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "viceagent",
+        "url": "https://vice-agent.com/easter-eggs/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-cargo-h-l-38",
+    "nome": "Cargo H&L .38",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Port Vice City",
+    "comoChegar": [
+      "Contêiner amarelo Scoop. Precisa da ferramenta de corte."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola compacta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-mercenary-lmg-6",
+    "nome": "Mercenary LMG 6",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Port Vice City",
+    "comoChegar": [
+      "Contêiner amarelo na ponta norte. Chegue pela água."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Metralhadora",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-killtelligence-sm-69",
+    "nome": "Killtelligence SM-69",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Cabana do Bret",
+    "comoChegar": [
+      "Vem na primeira missão do Bret, só com o Jason."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de caça",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/hunting/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-shrewsbury-sms-01",
+    "nome": "Shrewsbury SMS-01",
+    "categoria": "armas",
+    "regiao": "Leonida inteira",
+    "local": "Ammu-Nation ampliada",
+    "comoChegar": [
+      "Compre por US$ 2.150 depois da nona caçada do Bret."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de precisão",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      },
+      {
+        "fonte": "grandtheft",
+        "url": "https://grandtheft.fyi/gta-6-collectibles-guide/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-island-poacher-ff-50",
+    "nome": "Island Poacher FF-50",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Hyde Island",
+    "comoChegar": [
+      "Vença a caçada na ilha."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil pesado",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Não saia da ilha sem a arma.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "GTA Playbook dá um segundo local, em uma mina; Game-Checklists descreve uma missão secreta e diz que não dá para pegar depois."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-iaa-sms-01",
+    "nome": "IAA SMS-01",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Terraço do Aichi Condominiums, Washington Beach",
+    "comoChegar": [
+      "Aparece no terraço depois de uma missão da história."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de precisão",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O capítulo é uma estimativa conservadora: as fontes só dizem que aparece depois de uma missão."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-internal-affairs-ff-sr",
+    "nome": "Internal Affairs FF-SR",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Torre mais alta da Northside Ave, Washington Beach",
+    "comoChegar": [
+      "No canto noroeste do terraço, depois de uma missão da história."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de precisão",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O capítulo é uma estimativa conservadora: as fontes só dizem que aparece depois de uma missão."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-fib-sm-69",
+    "nome": "FIB SM-69",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Terraço em Vice Beach",
+    "comoChegar": [
+      "Aparece no terraço depois de uma missão da história."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de caça",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O capítulo é uma estimativa conservadora: as fontes só dizem que aparece depois de uma missão."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-eris-fresh-dsg",
+    "nome": "Eris Fresh DSG",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "PTT Illegal Goods Store, Southside",
+    "comoChegar": [
+      "Compre na loja."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Submetralhadora tática",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-grx-556",
+    "nome": "GRX 556",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Leonida Carrier Warehouse, Balsero",
+    "comoChegar": [
+      "Limpe o esconderijo de gangue e pegue a arma."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carabina",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists diz que é da Ultimate Edition."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-hawk-little-morgan",
+    "nome": "Hawk & Little Morgan",
+    "categoria": "armas",
+    "regiao": "Leonida inteira",
+    "local": "Qualquer Ammu-Nation",
+    "comoChegar": [
+      "Retire no armário de armas."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Revólver",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-furry-dw-9",
+    "nome": "Furry DW-9",
+    "categoria": "armas",
+    "regiao": "Vice City e arredores",
+    "local": "Crosstown",
+    "comoChegar": [
+      "No fim de No Paws Clause, escolha a arma em vez de US$ 12.500. Só dá para levar um."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-deadringer-e-money-bag-1922",
+    "nome": "Deadringer e Money Bag 1922",
+    "categoria": "armas",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Casa móvel no Moreau River",
+    "comoChegar": [
+      "Uma logo na entrada, outra na sala."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Duas pistolas",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-pete-s-kz-59",
+    "nome": "Pete's KZ-59",
+    "categoria": "armas",
+    "regiao": "Leonard County",
+    "local": "Sundown Airfield",
+    "comoChegar": [
+      "No hangar, depois de um trabalho do Pilot Pete. Só com o Jason."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fuzil de assalto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "arma-cold-war-556",
+    "nome": "Cold War 556",
+    "categoria": "armas",
+    "regiao": "Grassrivers",
+    "local": "Bunker em Big Pine",
+    "comoChegar": [
+      "Depois das missões dos bunkers do Russo."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carabina",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/weapons-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]
