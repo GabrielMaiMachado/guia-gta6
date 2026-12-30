@@ -49,6 +49,15 @@ export const Lugares = z.strictObject({
   lugares: z.array(z.strictObject({ id: z.string().regex(/^L\d+$/), tipo: id, nome: texto, p: xy, entra: z.boolean() })),
   nomes: z.array(z.strictObject({ nome: texto, tipo: z.enum(['agua', 'cidade', 'area']), p: xy, z: z.number().min(0).max(7) })),
 });
+// Formas de ganhar dinheiro. valor: o maximo por vez, em US$, so para ordenar. ver: item do guia com mais detalhes.
+export const Dinheiro = z.strictObject({
+  verificadoEm: data, resumo: z.array(z.strictObject({ capitulo: z.number().int().min(1).max(6), texto, fontes: z.array(citacao).min(1) })),
+  formas: z.array(z.strictObject({ id, nome: texto, capitulo: z.number().int().min(1).max(5), abre: texto.nullable(), como: texto, paga: texto, valor: z.number().positive().nullable(), repete: z.boolean(), ver: id.nullable(), fontes: z.array(citacao).min(1), confianca, divergencia: texto.nullable() })),
+});
+// O que cada cheat faz. Os codigos ficam nos itens ch-*, um por linha: "Nome: setas. Libera com: ...".
+export const Cheats = z.record(texto, texto);
+export { CODIGO } from './codigo.ts';
+export type TDinheiro = z.infer<typeof Dinheiro>;
 export type TLugares = z.infer<typeof Lugares>;
 export type TLugar = TLugares['lugares'][number];
 export type TNome = TLugares['nomes'][number];

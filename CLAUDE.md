@@ -34,6 +34,7 @@ Trabalhe só nesta pasta. O repositório é público: nada pessoal, senha ou tok
 - `perdivel` exige `prazo` com um marco de `data/marcos.json` do mesmo capítulo.
 - Remover mais de 5% dos itens exige aprovação separada do dono.
 - `premios`: tipos de recompensa para o filtro (dinheiro, carro, arma, roupa, trofeu, outros). `levar`: o que o item exige, só se a fonte disser.
+- `data/dinheiro.json`: formas de ganhar dinheiro por capítulo (`valor` só ordena). `data/cheats.json`: o que cada cheat faz; os códigos ficam nos itens `ch-*`, no formato "Nome: setas. Libera com: ...".
 - Mudou a cobertura de uma categoria? Atualize `status` e `obs` em `data/categorias.json`.
 
 ## Mapa e imagens

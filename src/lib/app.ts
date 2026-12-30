@@ -1,5 +1,7 @@
-import { imagens, lugares, itens, fontes, categorias, marcos, capitulos, novidades, meta, antigos } from './dados.ts';
+import { dinheiro, efeitos, imagens, lugares, itens, fontes, categorias, marcos, capitulos, novidades, meta, antigos } from './dados.ts';
 import type { TItem, TNota } from './esquema.ts';
+import { CODIGO } from './codigo.ts';
+import { rotaDeColeta, naColeta } from './coleta.ts';
 import { BASE, CC, foto, icone, miniMapa, noMapa, pino, ponto, recorte, tipoVeiculo } from './visual.ts';
 import { buscar, indexar, norm, type Indice } from './busca.ts';
 import { CHAVE, vazio, ler, gravar, exportar, importar, type Estado } from './aparelho.ts';
@@ -122,7 +124,7 @@ function placaRegioes() {
   const l = visiveis().filter(i => ponto(i) && !['Leonida inteira', 'Não informada'].includes(i.regiao)), regs = [...new Set(l.map(i => i.regiao))].map(r => [r, l.filter(i => i.regiao === r).length] as const).sort((a, b) => b[1] - a[1]);
   return `<h2>O que há em cada região</h2><p class="guia">Toque em uma para abrir no mapa.</p><ul class="distancias">${regs.map(([r, n]) => `<li><a href="#/mapa/${encodeURIComponent(r)}"><span>${esc(r)}</span><b>${n}</b></a></li>`).join('')}</ul>`;
 }
-const ATALHOS: [string, string, string][] = [['avancar', 'alerta', 'Antes de avançar'], ['guia/recompensa', 'presente', 'Dá recompensa'], ['guia/easter-eggs', 'easter-eggs', 'Easter eggs'], ['garagem', 'veiculos', 'Carros'], ['guia/armas', 'armas', 'Armas'], ['guia/colecionaveis', 'colecionaveis', 'Colecionáveis'], ['guia/dinheiro', 'dinheiro', 'Dinheiro'], ['mapa', 'mapa', 'Mapa']];
+const ATALHOS: [string, string, string][] = [['avancar', 'alerta', 'Antes de avançar'], ['guia/recompensa', 'presente', 'Dá recompensa'], ['guia/easter-eggs', 'easter-eggs', 'Easter eggs'], ['garagem', 'veiculos', 'Carros'], ['guia/armas', 'armas', 'Armas'], ['guia/colecionaveis', 'colecionaveis', 'Colecionáveis'], ['dinheiro', 'dinheiro', 'Dinheiro'], ['rotas', 'rota', 'Rotas de coleta'], ['cheats', 'cheats', 'Cheats'], ['mapa', 'mapa', 'Mapa']];
 const doCapitulo = () => visiveis().filter(i => i.prazo && i.capitulo === cap());
 function inicio() {
   const l = doCapitulo(), nov = novidades.filter(n => liberado(n.capitulo)).slice(0, 5), d = idade();
@@ -157,6 +159,58 @@ function avancar() {
   tela.innerHTML = duas(`${topo}<p class="guia">Capítulo ${cap()}, em ordem de jogo. Depois de cada parada, os itens dela deixam de estar disponíveis ou mudam.</p>
   <details class="bloco"><summary>O que se perde para sempre</summary>${notas(c.perde)}</details><details class="bloco"><summary>O que dá para pegar depois</summary>${notas(c.depois)}</details><div class="trilha">${trilha}</div>`);
   manter(ordem);
+}
+/* ---------- rotas de coleta ---------- */
+const escolha = { reg: '', cap: '', premio: '' };
+function rotas() {
+  const base = visiveis().filter(i => naColeta(i) && ponto(i)?.exato && ehRegiao(i.regiao) && !(i.prazo && i.capitulo! < cap()));
+  const regs = [...new Set(base.map(i => i.regiao as string))].sort((a, b) => a.localeCompare(b, 'pt'));
+  if (!regs.includes(escolha.reg)) escolha.reg = [...regs].sort((a, b) => base.filter(i => i.regiao === b).length - base.filter(i => i.regiao === a).length)[0] ?? ''; if (Number(escolha.cap) > cap()) escolha.cap = '';
+  const na = visiveis().filter(i => naColeta(i) && i.regiao === escolha.reg && (!escolha.cap || String(i.capitulo) === escolha.cap) && (!escolha.premio || i.premios.some(p => p === escolha.premio)));
+  const perdidos = na.filter(i => i.prazo && i.capitulo! < cap()), vivos = na.filter(i => !perdidos.includes(i));
+  const l = rotaDeColeta(vivos.filter(i => ponto(i)?.exato), pontoDe, i => marcos.find(m => m.id === i.prazo?.marco)?.ordem ?? 0), sem = vivos.filter(i => !ponto(i)?.exato);
+  const op = (o: [string, string][], a: string) => o.map(([x, t]) => `<option value="${esc(x)}" ${x === a ? 'selected' : ''}>${esc(t)}</option>`).join('');
+  tela.innerHTML = duas(`<div class="topo"><h1>Rotas de coleta</h1><span id="total" role="status">${l.length === 1 ? '1 parada' : `${l.length} paradas`}</span></div>
+  <div class="selects"><select data-r="reg" aria-label="Região">${op(regs.map(r => [r, r]), escolha.reg)}</select>
+  <select data-r="cap" aria-label="Capítulo"><option value="">Todos até aqui</option>${op([1, 2, 3, 4, 5, 6].filter(n => n <= cap()).map(n => [String(n), nomeCap(n)]), escolha.cap)}</select>
+  <select data-r="premio" aria-label="Recompensa"><option value="">Tudo</option>${op(PREMIOS.slice(1), escolha.premio)}</select></div>
+  <p class="guia">Primeiro o que dá para perder, depois o resto, sempre indo para o mais perto. A linha no mapa mostra a ordem, não o caminho pelas ruas.</p>
+  ${l.length ? `<button type="button" class="botao" id="r-mapa">${icone('mapa')}Ver a rota no mapa</button><ol class="paradas">${l.map((i, k) => `<li><a href="#/item/${i.id}" data-abrir="${i.id}"><b>${k + 1}</b><span><strong>${esc(semSpoiler(i.nome))}</strong><small>${esc(ganho(i))}</small><small>${esc(i.local ?? i.regiao)}${k ? `, a ${metros(dist(pontoDe(l[k - 1]), pontoDe(i)))}` : ''}</small>${i.perdivel ? '<em class="tag perde">Perdível</em>' : ''}</span></a></li>`).join('')}</ol>` : '<p class="guia">Nenhuma parada com local exato para essa escolha.</p>'}
+  ${perdidos.length ? `<p class="guia">${perdidos.length === 1 ? '1 item perdível de um capítulo anterior ficou' : `${perdidos.length} itens perdíveis de capítulos anteriores ficaram`} de fora.</p>` : ''}
+  ${sem.length ? `<details class="bloco"><summary>Sem local exato (${sem.length})</summary><ul class="perto">${sem.map(i => `<li><a href="#/item/${i.id}" data-abrir="${i.id}">${icone(i.categoria)}<span>${esc(semSpoiler(i.nome))}</span><small>${esc(i.local ?? '')}</small></a></li>`).join('')}</ul></details>` : ''}`);
+  tela.querySelectorAll<HTMLSelectElement>('[data-r]').forEach(s => s.addEventListener('change', () => { escolha[s.dataset.r as 'reg' | 'cap' | 'premio'] = s.value; rotas(); }));
+  document.querySelector('#r-mapa')?.addEventListener('click', () => { rota = { de: pontoDe(l[0]), l, fixa: true }; location.hash = '#/mapa'; });
+  manter(l);
+}
+/* ---------- dinheiro por capitulo ---------- */
+function telaDinheiro() {
+  const l = dinheiro.formas.filter(f => f.capitulo <= cap()).sort((a, b) => Number(b.repete) - Number(a.repete) || (b.valor ?? 0) - (a.valor ?? 0)), r = dinheiro.resumo.find(x => x.capitulo === cap())!;
+  const forma = (f: typeof l[number]) => { const i = f.ver && visiveis().find(x => x.id === f.ver); return `<li class="ganho" data-forma="${f.id}"><h3>${esc(f.nome)}</h3><p class="valor">${esc(f.paga)}</p><p>${esc(f.como)}</p><p class="sub">${f.capitulo === 1 ? 'Desde o capítulo 1' : f.capitulo === cap() ? 'Novo neste capítulo' : `Desde o capítulo ${f.capitulo}`}${f.abre ? `. ${esc(f.abre)}` : ''}.</p>${CONF[f.confianca] ? `<p class="tags"><b class="tag duvida">${CONF[f.confianca]}</b></p>` : ''}${f.divergencia ? `<p class="sub">${esc(f.divergencia)}</p>` : ''}${i ? `<p><a href="#/item/${i.id}">Ver detalhes e local</a></p>` : ''}<p class="fontes">Fontes: ${links(f.fontes)}</p></li>`; };
+  const grupo = (t: string, g: typeof l) => g.length ? `<h2>${t}</h2><ul class="ganhos">${g.map(forma).join('')}</ul>` : '';
+  tela.innerHTML = `<div class="topo"><h1>Dinheiro</h1><span class="guia">${nomeCap(cap())}</span></div>
+  <p class="destaque">${esc(r.texto)}<small>${links(r.fontes)}</small></p>
+  ${grupo('Dá para repetir', l.filter(f => f.repete))}${grupo('Uma vez só', l.filter(f => !f.repete))}
+  <p><a href="#/guia/dinheiro">Ver todos os itens do guia que dão dinheiro</a></p><p class="fontes">Do que paga mais para o que paga menos. Verificado em ${dataBr(dinheiro.verificadoEm)}.</p>`;
+}
+/* ---------- cheats ---------- */
+const CONSOLE = 'guia-gta6:console';
+let consola = 'ps5'; try { if (localStorage.getItem(CONSOLE) === 'xbox') consola = 'xbox'; } catch { /* usa o padrao */ }
+const SETA: Record<string, [string, string]> = { '↑': ['cima', 'M12 4 20 13H15V20H9V13H4Z'], '↓': ['baixo', 'M12 20 4 11H9V4H15V11H20Z'], '←': ['esquerda', 'M4 12 13 4V9H20V15H13V20Z'], '→': ['direita', 'M20 12 11 20V15H4V9H11V4Z'] };
+function telaCheats() {
+  const its = visiveis().filter(i => i.categoria === 'cheats'), aviso = its.find(i => i.id === 'ch-aviso'), topo = '<div class="topo"><h1>Cheats</h1>';
+  if (!aviso) { tela.innerHTML = `${topo}</div><p class="guia" id="fechado">O jogo só libera os cheats depois de terminar a história. A lista aparece aqui quando você escolher “Terminei a história” no Início.</p>`; return; }
+  const todos = its.filter(i => i.id !== 'ch-aviso' && i.id !== 'ch-como-digitar').flatMap(i => i.comoChegar.map(t => { const m = t.match(CODIGO)!; return { grupo: i.nome, nome: m[1], setas: m[2].split(' '), libera: m[3], efeito: efeitos[m[1]] ?? '' }; }));
+  const ind = indexar(todos, c => c.nome, c => `${c.efeito} ${c.grupo} ${c.libera}`), fim = its.find(i => i.id === 'ch-jogador')!;
+  tela.innerHTML = `${topo}<span id="total" role="status"></span></div>
+  <div class="aviso"><b>${esc(aviso.nome)}</b><ul class="passos-simples">${aviso.comoChegar.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
+  <div class="chips" role="group" aria-label="Console">${[['ps5', 'PS5'], ['xbox', 'Xbox']].map(([k, t]) => `<label class="chip"><input type="radio" name="console" value="${k}" ${consola === k ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div>
+  <p id="como"></p><input id="q" type="search" placeholder="Buscar cheat" aria-label="Buscar cheat" autocomplete="off"><div id="cheats"></div>
+  <p class="fontes">Fontes: ${links(fim.fontes)}. Verificado em ${dataBr(fim.verificadoEm)}.</p>`;
+  const como = () => { const [a, b] = consola === 'xbox' ? ['LB', 'RB'] : ['L1', 'R1']; $('#como').innerHTML = `Aperte <b>cima</b> no direcional para abrir o celular. Segure <b class="tecla">${a}</b> e aperte <b class="tecla">${b}</b>. Continue segurando e digite as setas. O código é o mesmo nos dois consoles.`; };
+  const listar = () => { const r = buscar(ind, $<HTMLInputElement>('#q').value); $('#total').textContent = r.length === 1 ? '1 cheat' : `${r.length} cheats`;
+    $('#cheats').innerHTML = [...new Set(r.map(c => c.grupo))].map(g => `<h2>${esc(g)}</h2><ul class="codigos">${r.filter(c => c.grupo === g).map(c => `<li class="cheat"><h3>${esc(c.nome)}</h3><p>${esc(c.efeito)}.</p><ol class="setas" aria-label="Código">${c.setas.map(s => `<li><span class="so-leitor">${SETA[s][0]}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${SETA[s][1]}"/></svg></li>`).join('')}</ol><p class="sub">Libera com: ${esc(c.libera)}.</p></li>`).join('')}</ul>`).join('') || '<p class="guia">Nenhum cheat com esse nome.</p>'; };
+  tela.querySelectorAll<HTMLInputElement>('[name=console]').forEach(x => x.addEventListener('change', () => { consola = x.value; try { localStorage.setItem(CONSOLE, consola); } catch { /* so preferencia */ } como(); }));
+  $('#q').addEventListener('input', listar); como(); listar();
 }
 // Link direto. De capitulo ainda nao alcancado: so um aviso, sem nome, tipo ou capitulo.
 function telaItem(alvo = '') {
@@ -295,7 +349,8 @@ const lugaresAgora = (z: number) => camadas.perde || z < 2.5 && nTipos - camadas
 const pontoDe = (i: TItem) => ponto(i)!.p as Ponto;
 const dist = (a: Ponto, b: Ponto) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 const metros = (d: number) => d < 1000 ? `${Math.max(10, Math.round(d / 10) * 10)} m` : `${(d / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 })} km`;
-let rota: { de: Ponto; l: TItem[] } | null = null;
+// fixa: rota de coleta, que ja comeca na primeira parada.
+let rota: { de: Ponto; l: TItem[]; fixa?: boolean } | null = null;
 let grupo: TItem[] = [], posicao = 0;
 
 function previa(html: string, p: Ponto | null) {
@@ -331,8 +386,8 @@ function tracar(de: Ponto) {
 }
 function mostrarRota() {
   if (!rota) return; let aqui = rota.de; grupo = [];
-  const linhas = rota.l.map((i, k) => { const d = dist(aqui, pontoDe(i)); aqui = pontoDe(i); return `<li><button type="button" data-mapa="parada" data-n="${k}"><b>${k + 1}</b><span>${esc(semSpoiler(i.nome))}</span><small>${metros(d)}</small></button></li>`; }).join('');
-  previa(`${cabeca(rota.l.length === 1 ? 'Rota com 1 parada' : `Rota com ${rota.l.length} paradas`, 'Distância em linha reta entre uma e outra')}<ol class="p-rota">${linhas}</ol><div class="p-acoes">${botao('limpar', 'fechar', 'Limpar rota')}</div>`, null);
+  const linhas = rota.l.map((i, k) => { const d = dist(aqui, pontoDe(i)); aqui = pontoDe(i); return `<li><button type="button" data-mapa="parada" data-n="${k}"><b>${k + 1}</b><span>${esc(semSpoiler(i.nome))}</span><small>${rota!.fixa && !k ? 'Início' : metros(d)}</small></button></li>`; }).join('');
+  previa(`${cabeca(rota.l.length === 1 ? 'Rota com 1 parada' : `Rota com ${rota.l.length} paradas`, 'A linha mostra a ordem, não o caminho pelas ruas. Distâncias em linha reta')}<ol class="p-rota">${linhas}</ol><div class="p-acoes">${botao('limpar', 'fechar', 'Limpar rota')}</div>`, null);
 }
 function irAoItem(i: TItem) { mapaVivo?.ir(pontoDe(i), ponto(i)!.exato ? 5 : 3); mostrarItem([i]); }
 function acaoMapa(b: HTMLElement) {
@@ -394,8 +449,8 @@ async function telaMapa(alvo?: string) {
   const el = document.querySelector<HTMLElement>('#mapa'); if (!el || el.childElementCount) return;
   mapaVivo = criar(el, { itens: noMapaAgora, lugares: lugaresAgora, nomes: () => camadas.nomes ? lugares.nomes : [], meus: () => Object.entries(estado.pinos), abrir: l => mostrarItem(l), moveu: listaDaArea, larga: larga.matches, lugar: mostrarLugar, meu: id => mostrarMeu(id), segurar: mostrarPonto, vazio: () => { (document.activeElement as HTMLElement | null)?.blur(); if (!$('#m-achados').hidden) { $<HTMLInputElement>('#m-q').value = ''; buscarNoMapa(); } else previa('', null); } });
   el.dataset.pronto = '1';
-  if (rota) { rota.l = rota.l.filter(visivel); mapaVivo.rota(rota.de, rota.l); }
-  if (item) irAoItem(item); else if (regiao.length) mapaVivo.caixa(regiao.map(pontoDe));
+  if (rota) { rota.l = rota.l.filter(visivel); if (!rota.l.length) rota = null; else mapaVivo.rota(rota.de, rota.l); }
+  if (item) irAoItem(item); else if (regiao.length) mapaVivo.caixa(regiao.map(pontoDe)); else if (rota) { mapaVivo.caixa(rota.l.map(pontoDe)); mostrarRota(); }
   $('#m-perde').addEventListener('change', e => { camadas.perde = (e.target as HTMLInputElement).checked; guardarCamadas(); });
   $('#m-q').addEventListener('input', buscarNoMapa);
 }
@@ -449,7 +504,7 @@ document.addEventListener('toggle', e => { const d = e.target as HTMLDetailsElem
   const id = d.closest<HTMLElement>('.cartao')?.dataset.id; if (!id) return;
   const corpo = d.querySelector<HTMLElement>('[data-corpo]');
   if (d.open) { abertos.add(id); if (corpo && !corpo.childElementCount) corpo.innerHTML = detalhes(itens.find(i => i.id === id)!); } else abertos.delete(id); }, true);
-const telas: Record<string, (alvo?: string) => unknown> = { inicio, avancar, item: telaItem, guia, mapa: telaMapa, garagem, cobertura, ajustes };
+const telas: Record<string, (alvo?: string) => unknown> = { inicio, avancar, item: telaItem, rotas, dinheiro: telaDinheiro, cheats: telaCheats, guia, mapa: telaMapa, garagem, cobertura, ajustes };
 let atual = '';
 function desenhar() {
   const [r, bruto] = location.hash.slice(2).split('/'), alvo = bruto && decodeURIComponent(bruto), nome = telas[r] ? r : 'inicio';
@@ -458,7 +513,7 @@ function desenhar() {
   document.body.dataset.tela = nome;
   if (nome !== 'guia') alvoGuia = '';
   telas[nome](alvo);
-  document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === `#/${{ cobertura: 'ajustes', avancar: 'inicio', item: 'guia' }[nome] ?? nome}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === `#/${{ cobertura: 'ajustes', avancar: 'inicio', rotas: 'inicio', dinheiro: 'inicio', cheats: 'inicio', item: 'guia' }[nome] ?? nome}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (nome !== atual || nome === 'item') { scrollTo(0, 0); atual = nome; }
 }
 window.addEventListener('hashchange', desenhar);

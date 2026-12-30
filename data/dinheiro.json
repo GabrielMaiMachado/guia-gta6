@@ -1,0 +1,541 @@
+{
+  "verificadoEm": "2026-12-30",
+  "resumo": [
+    {
+      "capitulo": 1,
+      "texto": "Não vale repetir roubos só para juntar: no fim do capítulo, só passa o que estiver na poupança Family Savings, com limite de US$ 5.000.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ]
+    },
+    {
+      "capitulo": 2,
+      "texto": "Vender carros sem rastreador ao Moses é o jeito mais rápido e seguro.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ]
+    },
+    {
+      "capitulo": 3,
+      "texto": "Aqui o dinheiro cresce: bancos pequenos, joalherias e a lista do Randy.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ]
+    },
+    {
+      "capitulo": 4,
+      "texto": "Continue nos bancos pequenos e joalherias até abrirem as caixas-fortes, no fim do capítulo.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ]
+    },
+    {
+      "capitulo": 5,
+      "texto": "Repita as caixas-fortes: é o que mais paga.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ]
+    },
+    {
+      "capitulo": 6,
+      "texto": "As caixas-fortes continuam abertas. Dá para repetir quantas vezes quiser.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ]
+    }
+  ],
+  "formas": [
+    {
+      "id": "provas-de-drone",
+      "nome": "Provas de drone",
+      "capitulo": 1,
+      "abre": null,
+      "como": "Bata o tempo nas duas primeiras provas de cada loja Top Fun para abrir a terceira.",
+      "paga": "US$ 750, US$ 1.500 e US$ 3.000 por prova. As 42 somam cerca de US$ 70.000, já sem as taxas.",
+      "valor": 3000,
+      "repete": false,
+      "ver": "req-drones",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/answers/drone-races/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "celeiro-de-hamlet",
+      "nome": "Celeiro vermelho perto de Hamlet",
+      "capitulo": 1,
+      "abre": null,
+      "como": "Pegue a cocaína, o cofre e a bolsa de dinheiro, e venda tudo a um receptador. Desde a atualização de 30 de novembro, ele não enche de novo.",
+      "paga": "Cerca de US$ 11.000",
+      "valor": 11000,
+      "repete": false,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "carro-do-pantano",
+      "nome": "Carro enferrujado de Cottonmouth Lake",
+      "capitulo": 1,
+      "abre": null,
+      "como": "Abra o porta-malas e pegue os três pacotes. Afaste-se uns 60 metros e volte: eles reaparecem. Venda a um receptador.",
+      "paga": "Cerca de US$ 3.600 por volta",
+      "valor": 3600,
+      "repete": true,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "caminhonetes-da-igreja",
+      "nome": "Caminhonetes ao lado da igreja",
+      "capitulo": 1,
+      "abre": null,
+      "como": "No terreno da igreja, em Port Gellhorn, pegue a maleta e o dinheiro das caçambas. Passe da igreja e volte: elas enchem de novo.",
+      "paga": "US$ 2.000 a 2.400 por volta",
+      "valor": 2400,
+      "repete": true,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "papagaio-de-key-lento",
+      "nome": "Esconderijo atrás da Three Sheets Liquor",
+      "capitulo": 1,
+      "abre": null,
+      "como": "Em Key Lento, pergunte ao atendente sobre os barulhos de pássaro. A pista leva ao que está atrás da saída de ar.",
+      "paga": "De US$ 900 a 2.300, conforme a fonte",
+      "valor": 2300,
+      "repete": false,
+      "ver": "op-operacao-exotic-animals-front",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+        }
+      ],
+      "confianca": "divergente",
+      "divergencia": "Valor: o GTA Playbook soma cerca de US$ 2.300; o Game-Checklists cita US$ 900 a 1.100."
+    },
+    {
+      "id": "esconderijos-de-gangue",
+      "nome": "Esconderijos de gangue",
+      "capitulo": 1,
+      "abre": null,
+      "como": "São os ícones amarelos, as Illegal Operations. Limpe o lugar e venda os produtos a um receptador.",
+      "paga": "Varia: dinheiro na hora e mais o que você vender",
+      "valor": null,
+      "repete": true,
+      "ver": "req-operacoes-gangues",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "lojas",
+      "nome": "Assaltar lojas",
+      "capitulo": 1,
+      "abre": null,
+      "como": "Renda o atendente, esvazie o caixa e procure a caixa de dinheiro nos fundos. Antes de sair, destrua a gravação das câmeras.",
+      "paga": "US$ 267 a 571 por loja, nos testes do GTA Playbook",
+      "valor": 571,
+      "repete": true,
+      "ver": "req-stick-ups",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "tesouros-do-kenton",
+      "nome": "Mergulhos do Kenton",
+      "capitulo": 1,
+      "abre": "Depois da missão Island Dreams",
+      "como": "Ache os tesouros dos naufrágios com o detector de metais e venda a ele.",
+      "paga": "O primeiro mergulho pagou US$ 400, segundo o GTA Corner",
+      "valor": 400,
+      "repete": false,
+      "ver": "sec-kenton-tesouros",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gtacorner",
+          "url": "https://www.gtacorner.com/collectibles"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "ilha-hyde",
+      "nome": "Hyde Island",
+      "capitulo": 2,
+      "abre": null,
+      "como": "Vá de barco e sozinho. É uma caçada em que o alvo é você.",
+      "paga": "US$ 25.000 e um fuzil único",
+      "valor": 25000,
+      "repete": false,
+      "ver": "arma-island-poacher-ff-50",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+        }
+      ],
+      "confianca": "divergente",
+      "divergencia": "Abertura: o GTA Playbook diz que já dá no capítulo 1; o Game-Checklists, só no 2. O valor vem só do GTA Playbook."
+    },
+    {
+      "id": "caca-do-bret",
+      "nome": "Caça para o Bret",
+      "capitulo": 2,
+      "abre": "Depois da missão Coffee Break",
+      "como": "Só com o Jason. Um tiro limpo mantém a pele em bom estado, e ela vale mais.",
+      "paga": "Os conjuntos citados pagam de US$ 885 a 5.600",
+      "valor": 5600,
+      "repete": true,
+      "ver": "ativ-caca-15-conjuntos-do-bret",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/challenges-checklist/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "carros-para-o-moses",
+      "nome": "Vender carros ao Moses",
+      "capitulo": 2,
+      "abre": "Depois da missão Moses",
+      "como": "Escaneie o carro com o WAiNK: ele mostra o valor e se há rastreador. Leve à oficina de Port Gellhorn só os que não têm.",
+      "paga": "Até cerca de US$ 5.000 por carro",
+      "valor": 5000,
+      "repete": true,
+      "ver": "sec-moses-carros-roubados",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/car-theft-missions-checklist/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "casas-de-penhor",
+      "nome": "Assaltar casas de penhor",
+      "capitulo": 2,
+      "abre": "Depois da missão Coffee Break",
+      "como": "Funciona como uma loja: atendente, balcão e sala dos fundos.",
+      "paga": "Mais do que uma loja comum. As fontes não dão o valor",
+      "valor": null,
+      "repete": true,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "bancos-pequenos",
+      "nome": "Bancos pequenos",
+      "capitulo": 3,
+      "abre": "Depois da missão Credit Check",
+      "como": "São 14. Leve o aparelho que protege as notas, recebido nessa missão. Venda as notas marcadas a um receptador.",
+      "paga": "US$ 5.000 a 45.000 em notas marcadas",
+      "valor": 45000,
+      "repete": true,
+      "ver": "req-bancos",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+        }
+      ],
+      "confianca": "confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "joalherias",
+      "nome": "Joalherias",
+      "capitulo": 3,
+      "abre": null,
+      "como": "Quebre as vitrines, abra o cofre dos fundos e venda as joias a um receptador.",
+      "paga": "De US$ 1.000, nas menores, a 25.000, nas melhores",
+      "valor": 25000,
+      "repete": true,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": "Abertura: a lista do GTA Playbook diz capítulo 2, depois de Coffee Break. O guia usa o mais tarde."
+    },
+    {
+      "id": "financeiras",
+      "nome": "Payday Loans e parecidas",
+      "capitulo": 3,
+      "abre": "Depois da missão Credit Check",
+      "como": "O roubo é como o dos bancos pequenos, com o mesmo aparelho.",
+      "paga": "US$ 2.000 a 25.000 em notas marcadas",
+      "valor": 25000,
+      "repete": true,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/robberies/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+        }
+      ],
+      "confianca": "confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "lista-do-randy",
+      "nome": "Carros da lista do Randy",
+      "capitulo": 3,
+      "abre": "Depois da missão Clonin' Keys, Makin' GS",
+      "como": "Roube um carro da lista com o Key Cloner e entregue sem amassar.",
+      "paga": "US$ 3.000 a 20.000, mais até 10.000 se chegar inteiro",
+      "valor": 20000,
+      "repete": true,
+      "ver": "sec-randy-lista-de-carros",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/car-theft-missions-checklist/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "caixas-do-yasmani",
+      "nome": "Caixas eletrônicos com o Yasmani",
+      "capitulo": 3,
+      "abre": "Depois das joalherias dele e da missão Credit Check",
+      "como": "Arranque os três caixas com o caminhão de guincho, de uma vez só. A dica vale um dia do jogo.",
+      "paga": "Cerca de US$ 30.000 a 40.000 em notas marcadas pelos três",
+      "valor": 40000,
+      "repete": false,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "cabana-do-lago",
+      "nome": "Cabana do Lago Tallaloko",
+      "capitulo": 3,
+      "abre": null,
+      "como": "Abra o cofre do quarto trancado. O código está na ficha do cofre.",
+      "paga": "Joias. As fontes vão de 7.000 a US$ 76.800",
+      "valor": 67200,
+      "repete": false,
+      "ver": "cofre-cofre-cabana-do-lago-tallaloko",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/answers/hidden-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/weapons-checklist/"
+        }
+      ],
+      "confianca": "divergente",
+      "divergencia": "Valor: o GTA Playbook cita US$ 19.200 a 76.800; o Game-Checklists, mais de US$ 7.000."
+    },
+    {
+      "id": "laboratorios",
+      "nome": "Laboratórios Kitty Litter",
+      "capitulo": 3,
+      "abre": "Depois de Here, Kitty Kitty",
+      "como": "Ache o laboratório na área roxa do mapa e queime. São 20.",
+      "paga": "US$ 2.000 a 2.500 cada",
+      "valor": 2500,
+      "repete": false,
+      "ver": "sec-tyrone",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "corridas-de-rua",
+      "nome": "Corridas de rua",
+      "capitulo": 3,
+      "abre": "Depois da missão Dealer's Choice",
+      "como": "Aparecem como ícones azuis. Desconte a taxa de inscrição.",
+      "paga": "De US$ 1.500 a 3.800 por vitória",
+      "valor": 3800,
+      "repete": true,
+      "ver": "ativ-corridas-rua-hit-n-run-vc",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/races-checklist/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "pay-n-spray",
+      "nome": "Vender carros em um Pay 'n' Spray",
+      "capitulo": 3,
+      "abre": null,
+      "como": "Compra carros com rastreador comum.",
+      "paga": "Alguns milhares. Uns poucos raros passam de US$ 15.000",
+      "valor": 5000,
+      "repete": true,
+      "ver": null,
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        }
+      ],
+      "confianca": "nao-confirmado",
+      "divergencia": null
+    },
+    {
+      "id": "caixas-fortes",
+      "nome": "Caixas-fortes dos bancos grandes",
+      "capitulo": 4,
+      "abre": "No fim do capítulo, depois de uma missão opcional",
+      "como": "São oito. Entre enquanto a caixa-forte está aberta, pegue o dinheiro e fuja. As duas agências Lombank, em Downtown e no sul de Ocean Beach, pagam mais.",
+      "paga": "US$ 65.000 a 205.000 em notas marcadas",
+      "valor": 205000,
+      "repete": true,
+      "ver": "req-caixas-fortes",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/guides/making-money/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+        },
+        {
+          "fonte": "powerpyx",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        }
+      ],
+      "confianca": "confirmado",
+      "divergencia": null
+    }
+  ]
+}

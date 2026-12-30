@@ -42,6 +42,14 @@ input[type=search],textarea{width:100%}
 .busca-inicio{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-bottom:14px}.busca-inicio .ic{position:absolute;left:14px;top:18px;color:var(--mudo)}.busca-inicio input{min-height:56px;padding-left:44px;font-size:18px}
 .atalhos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.atalhos a{display:flex;align-items:center;gap:11px;height:100%;min-height:64px;padding:10px 12px;background:var(--placa);border-radius:8px;color:var(--areia);text-decoration:none;font-weight:600;line-height:1.2}.atalhos .ic{width:25px;height:25px;color:var(--faixa)}.atalhos small{display:block;font-weight:400;font-size:14px;color:var(--mudo);margin-top:2px}.atalhos li:first-child{grid-column:1/-1}.atalhos li:first-child .ic{color:var(--coral)}.atalhos li:last-child{grid-column:1/-1}
 
+/* rotas, dinheiro e cheats */
+#r-mapa{display:inline-flex;align-items:center;gap:9px}#r-mapa .ic{margin-top:-3px}[data-tela=rotas] .selects select:first-child{grid-column:1/-1}
+.paradas{list-style:none;margin:14px 0;padding:0}.paradas a{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--linha);color:var(--areia);text-decoration:none;line-height:1.3}.paradas a>b{width:32px;height:32px;border-radius:50%;background:var(--faixa);color:var(--mar);display:grid;place-items:center;font-size:15px;padding-top:2px}.paradas strong{font-weight:600}.paradas small{display:block;color:var(--mudo);font-size:15px}.paradas .tag{display:inline-block;font-style:normal;margin-top:5px}
+.destaque{background:var(--rodovia);color:#fff;border-radius:12px;padding:20px 22px 16px;outline:2px solid #ffffffd9;outline-offset:-6px;font-size:18px}.destaque small{display:block;font-size:14px;margin-top:4px}.destaque a{color:#fff}
+.ganhos,.codigos{display:grid;gap:8px;margin-top:10px}.ganho,.cheat{background:var(--placa);border-radius:8px;padding:15px 16px 8px}.ganho p,.cheat p{margin-bottom:8px}.ganho .valor{color:var(--faixa);font-weight:600;margin:3px 0 8px}.ganho .sub,.cheat .sub{color:var(--mudo)}
+.passos-simples li{margin-top:6px}.tecla{border:1px solid var(--linha);background:var(--placa2);border-radius:6px;padding:3px 8px 0}#como+input{margin-bottom:4px}
+.setas{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;padding:0}.setas li{width:46px;height:46px;border-radius:9px;background:#081b23;border:1px solid var(--linha);display:grid;place-items:center}.setas svg{width:28px;height:28px;fill:var(--faixa)}
+
 /* a estrada: cada parada fecha os itens dela */
 .trilha{position:relative;margin:20px 0 28px;padding-left:36px}
 .trilha::before{content:'';position:absolute;left:0;top:0;bottom:0;width:22px;border-radius:11px;background:repeating-linear-gradient(var(--faixa) 0 14px,transparent 14px 28px) 50% 0/3px 100% no-repeat,#071820}
@@ -158,7 +166,7 @@ nav a[aria-current]{color:var(--faixa)}
 @media(min-width:1000px){
 main{max-width:1560px;padding-inline:32px}[data-tela=ajustes] main,[data-tela=cobertura] main{max-width:820px}
 .abertura{margin:-18px -32px 28px}.vista{height:320px}.placa{max-width:460px;margin-left:32px}
-.busca-inicio input{min-height:62px;font-size:20px}.busca-inicio .ic{top:21px}.atalhos{grid-template-columns:repeat(4,minmax(0,1fr))}.atalhos li:first-child,.atalhos li:last-child{grid-column:auto}.atalhos a{min-height:72px}
+.busca-inicio input{min-height:62px;font-size:20px}.busca-inicio .ic{top:21px}.atalhos{grid-template-columns:repeat(5,minmax(0,1fr))}.ganhos,.codigos{grid-template-columns:repeat(auto-fill,minmax(400px,1fr))}[data-tela=rotas] .selects{grid-template-columns:repeat(3,minmax(0,1fr))}[data-tela=rotas] .selects select:first-child{grid-column:auto}.atalhos li:first-child,.atalhos li:last-child{grid-column:auto}.atalhos a{min-height:72px}
 .inicio-colunas{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 .duas{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:start}
 #detalhe{display:block;position:sticky;top:18px;max-height:calc(100dvh - var(--nav) - 36px);overflow:auto;overscroll-behavior:contain;background:var(--placa);border-radius:12px;padding:20px 24px}#detalhe h2{margin:2px 0 16px}

@@ -11,8 +11,10 @@ No fim de cada etapa: `npx tsc --noEmit`, `npm run build`, `npm run teste`; test
 - [x] **2. Fechar brechas de spoiler.** 325 dos 329 itens sem capítulo agora têm, com a fonte em `capituloBase`. Faltam 4, escondidos atrás de "Mostrar itens sem capítulo confirmado". Capítulo 6 = só depois da história. O validador reprova contradições entre `desde` e `capitulo`.
   - Quando as fontes divergem sobre a abertura (gangues Kolt, Guardia e parte da San4San; Farm Fix), vale o capítulo mais tarde.
 - [x] **3. Achar tudo mais rápido.** Início com busca e atalhos; "Antes de avançar" em `#/avancar`; cartão com o que é, onde fica e recompensa; link direto `#/item/<id>` com aviso neutro para o que está escondido; filtro de recompensa (campo `premios`) e "Precisa de" (campo `levar`); busca PT/EN com erros de digitação (`src/lib/busca.ts`); "perto" no item e no mapa; duas colunas no PC; recado não cobre o conteúdo.
-- [ ] **4. Ferramentas.** Rotas de coleta por região e capítulo, em ordem, com a recompensa de cada parada, perdíveis primeiro, avisando que a linha é a ordem e não o caminho. Dinheiro por capítulo, com valores das fontes. Cheats: um cartão por código, busca, botões grandes em sequência, seletor PS5/Xbox, mantendo o aviso de troféus e salvamento.
-  - [ ] PARADA: mostrar ao dono e esperar o ok. Depois publicar e fazer 5 e 6.
+- [x] **4. Ferramentas.** Rotas de coleta (`#/rotas`, `src/lib/coleta.ts`), dinheiro por capítulo (`#/dinheiro`, `data/dinheiro.json`) e cheats (`#/cheats`, 61 códigos).
+  - Falta segunda fonte para a maioria dos valores de dinheiro: só bancos pequenos, financeiras e caixas-fortes estão confirmados.
+  - As rotas usam só itens com posição exata; os outros aparecem em uma lista à parte.
+  - [ ] PARADA: mostrar ao dono e esperar o ok. Depois publicar as etapas 2 a 4 e fazer 5 e 6.
 - [ ] **5. Coleções uma a uma.** Páginas por região ou conjunto, peça a peça: flamingos e cartas primeiro, depois WAiNK, relógios, revistas e acrobacias. Local só com fonte; sem local, "local ainda não confirmado" e link de mapa externo. Não copiar bases; a da gtadb.org não traz essas coleções. Listas leves no celular.
 - [ ] **6. Qualidade dos dados.** Segunda fonte para os 96 não confirmados, começando pelos 27 perdíveis não confirmados ou divergentes. Refinar as 216 posições aproximadas. Completar recompensas e passos vagos; depois ampliar armas, veículos, roupas e easter eggs. Cobertura: quantos existem, quantos no guia, quantos com posição exata.
   - [ ] PARADA: pedir ok para a publicação final.

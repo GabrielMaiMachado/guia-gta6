@@ -33,7 +33,7 @@ const nomeNeutro = i => i.nome.replace(/\[\[([^|]+)\|[^\]]+\]\]/g, '$1');
 const porCap = n => itens.filter(i => n === 6 || i.capitulo !== null && i.capitulo <= n);
 const comCap = async (n, w) => { const [c, p] = await novo(w, 844, 'block', { versao: 1, capitulo: n }); await c.route(/\/(mapa|img)\//, r => r.abort()); return [c, p]; };
 
-const TELAS = ['inicio', 'avancar', 'guia', 'garagem', 'mapa', 'cobertura', 'ajustes'];
+const TELAS = ['inicio', 'avancar', 'guia', 'garagem', 'mapa', 'rotas', 'dinheiro', 'cheats', 'cobertura', 'ajustes'];
 // Cada bloco usa um navegador limpo, entao podem rodar juntos.
 const blocos = {
   async telas() {
@@ -48,7 +48,7 @@ const blocos = {
       }
       await c.close();
     }));
-    ok('7 telas em 320, 390 e 1280 px, capitulos 1 a 5 e fim: sem rolagem lateral, nome sensivel ou sobra de progresso');
+    ok('10 telas em 320, 390 e 1280 px, capitulos 1 a 5 e fim: sem rolagem lateral, nome sensivel ou sobra de progresso');
   },
   async futuros() {
     await Promise.all([1, 2, 3, 4].map(async n => {
@@ -98,7 +98,7 @@ const blocos = {
     await p.fill('#q', ''); const v = porCap(1), quer = async (n, m) => assert.equal(await p.locator('#total').textContent(), n === 1 ? '1 item' : `${n} itens`, m);
     for (const k of ['dinheiro', 'carro', 'arma', 'roupa', 'trofeu', 'outros']) { await p.selectOption('[data-f=premio]', k); await quer(v.filter(i => i.premios.includes(k)).length, k); }
     await p.locator('#limpar').click(); await quer(v.length, 'limpar');
-    for (const [h, f] of [['recompensa', i => i.premios.length], ['dinheiro', i => i.premios.includes('dinheiro')], ['armas', i => i.categoria === 'armas'], ['easter-eggs', i => i.categoria === 'easter-eggs'], ['colecionaveis', i => i.categoria === 'colecionaveis']]) { await ir(p, 'inicio'); await p.locator(`.atalhos a[href="#/guia/${h}"]`).click(); await p.waitForSelector('#total'); await quer(v.filter(f).length, h); }
+    for (const [h, f] of [['recompensa', i => i.premios.length], ['armas', i => i.categoria === 'armas'], ['easter-eggs', i => i.categoria === 'easter-eggs'], ['colecionaveis', i => i.categoria === 'colecionaveis']]) { await ir(p, 'inicio'); await p.locator(`.atalhos a[href="#/guia/${h}"]`).click(); await p.waitForSelector('#total'); await quer(v.filter(f).length, h); }
     await ir(p, 'inicio'); await p.fill('#q-inicio', 'flamingo'); await p.keyboard.press('Enter'); await p.waitForSelector('body[data-tela=guia]'); assert.equal(await p.inputValue('#q'), 'flamingo'); assert.ok(await p.locator('.cartao').count() > 0);
     ok('filtros de recompensa, atalhos e busca do inicio'); await c.close();
   },
@@ -115,12 +115,34 @@ const blocos = {
   },
   async pc() {
     const [c, p] = await novo(1440, 900); for (const t of TELAS) { await ir(p, t); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); if (fotos) { await p.waitForTimeout(600); await p.screenshot({ path: path.join(fotos, `pc-${t}.png`) }); } }
-    for (const t of ['guia', 'avancar', 'garagem']) { await ir(p, t); assert.ok((await p.locator('#detalhe').innerText()).includes('Como pegar')); }
+    for (const t of ['guia', 'avancar', 'garagem', 'rotas']) { await ir(p, t); assert.ok((await p.locator('#detalhe').innerText()).includes('Como pegar')); }
     await ir(p, 'guia/armas'.split('/')[0]); await p.selectOption('[data-f=cat]', 'armas'); const k = p.locator('.cartao').nth(3); await k.locator('summary').click(); const nome = await k.locator('strong').textContent(); assert.equal(await p.locator('#detalhe h2').textContent(), nome); assert.equal(await k.locator('details').getAttribute('open'), null);
     const [l, d] = await Promise.all([p.locator('.col-lista').boundingBox(), p.locator('#detalhe').boundingBox()]); assert.ok(d.x > l.x + l.width && d.x + d.width > 1300, 'lado a lado, na largura toda');
     await p.evaluate(() => { location.hash = '#/item/arma-crabshack-vf5'; }); await p.waitForFunction(() => document.querySelector('#detalhe h2')?.textContent.includes('Crabshack')); await p.locator('#detalhe [data-abrir]').first().click(); assert.ok(!(await p.locator('#detalhe h2').textContent()).includes('Crabshack'));
     await ir(p, 'mapa'); assert.ok(await p.locator('#m-lista button').count() > 5); await p.locator('#m-lista button').first().click(); assert.match(await p.locator('#m-previa').innerText(), /Como pegar[\s\S]*Recompensa/); const [a, b] = await Promise.all([p.locator('.m-painel').boundingBox(), p.locator('#mapa').boundingBox()]); assert.ok(b.x >= a.x + a.width - 1);
     if (fotos) { await p.waitForTimeout(600); await p.screenshot({ path: path.join(fotos, 'pc-mapa-item.png') }); } ok('PC: lista e detalhes lado a lado, mapa com painel lateral'); await c.close();
+  },
+  async rotas() {
+    const marcos = ler('marcos.json');
+    await Promise.all([1, 3, 6].map(async n => { const [c, p] = await comCap(n, n === 3 ? 320 : 390); await ir(p, 'rotas');
+      for (const r of await p.locator('[data-r=reg] option').evaluateAll(l => l.map(o => o.value))) { await p.selectOption('[data-r=reg]', r);
+        const l = await p.locator('.paradas a').evaluateAll(l => l.map(a => a.dataset.abrir)), its = l.map(id => itens.find(i => i.id === id)); assert.ok(l.length && new Set(l).size === l.length);
+        assert.ok(its.every(i => i.regiao === r && !i.id.startsWith('rec-') && i.premios.length && (i.capitulo ?? 6) <= n && !(i.prazo && i.capitulo < n)), 'parada errada'); const per = its.map(i => !!i.prazo); assert.equal(per.lastIndexOf(true), per.filter(Boolean).length - 1, 'perdiveis primeiro');
+        const ord = its.filter(i => i.prazo).map(i => marcos.find(m => m.id === i.prazo.marco).ordem); assert.deepEqual(ord, [...ord].sort((a, b) => a - b)); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); }
+      assert.match(await p.locator('#tela').innerText(), /ordem, não o caminho pelas ruas/); await c.close(); }));
+    const [c, p] = await novo(); await ir(p, 'rotas'); await p.selectOption('[data-r=reg]', 'Leonida Keys'); if (fotos) await p.screenshot({ path: path.join(fotos, 'rotas.png') }); const q = await p.locator('.paradas a').count(); await p.locator('#r-mapa').tap(); await p.waitForSelector('#mapa[data-pronto]'); assert.equal(await p.locator('.p-rota li').count(), q); assert.equal(await p.locator('.parada').count(), q); if (fotos) { await p.waitForTimeout(700); await p.screenshot({ path: path.join(fotos, 'rota-coleta.png') }); }
+    ok('rotas de coleta: perdiveis primeiro, sem futuros nem vencidos, e no mapa'); await c.close();
+  },
+  async ferramentas() {
+    const { formas } = ler('dinheiro.json');
+    for (const n of [1, 3, 6]) { const [c, p] = await comCap(n, 320); await ir(p, 'dinheiro'); assert.deepEqual((await p.locator('.ganho').evaluateAll(l => l.map(x => x.dataset.forma))).sort(), formas.filter(f => f.capitulo <= n).map(f => f.id).sort());
+      for (const h of await p.locator('.ganho a[href^="#/item/"]').evaluateAll(l => l.map(a => a.getAttribute('href').slice(7)))) assert.ok(porCap(n).some(i => i.id === h));
+      await ir(p, 'cheats'); if (n < 6) { assert.equal(await p.locator('.cheat').count(), 0); assert.equal(await p.locator('#fechado').count(), 1); } await c.close(); }
+    const [c, p] = await novo(390, 844, 'block', { versao: 1, capitulo: 6 }); await ir(p, 'cheats'); assert.equal(await p.locator('.cheat').count(), 61); assert.match(await p.locator('.aviso').innerText(), /troféus[\s\S]*salvamento/); assert.match(await p.locator('#como').innerText(), /L1[\s\S]*R1/);
+    const cod = await p.locator('.cheat').evaluateAll(l => l.map(x => x.querySelector('h3').textContent + ': ' + [...x.querySelectorAll('.setas .so-leitor')].map(s => ({ cima: '↑', baixo: '↓', esquerda: '←', direita: '→' })[s.textContent]).join(' '))), fonte = itens.filter(i => i.categoria === 'cheats').flatMap(i => i.comoChegar); assert.ok(cod.every(x => fonte.some(f => f.startsWith(x + '. '))), 'codigo diferente dos dados');
+    if (fotos) await p.screenshot({ path: path.join(fotos, 'cheats.png') }); await p.locator('.chip', { hasText: 'Xbox' }).tap(); assert.match(await p.locator('#como').innerText(), /LB[\s\S]*RB/); await p.reload(); await p.waitForSelector('.cheat'); assert.match(await p.locator('#como').innerText(), /LB/);
+    for (const [q, r] of [['tank', 'Rhino'], ['tanque', 'Rhino'], ['dinheiro', '250,000'], ['paraqeudas', 'Parachute']]) { await p.fill('#q', q); assert.ok((await p.locator('.cheat h3').allTextContents()).some(t => t.includes(r)), 'cheat: ' + q); }
+    ok('dinheiro por capitulo, e 61 cheats com busca, console e aviso'); await c.close();
   },
   // O recado abre espaco: nada fica por baixo dele, nem do menu.
   async recado() {

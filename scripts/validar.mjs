@@ -17,7 +17,7 @@ function checar(nome, esquema, dados) {
 }
 const fontes = ler('fontes.json'), categorias = ler('categorias.json'), marcos = ler('marcos.json');
 const capitulos = ler('capitulos.json'), novidades = ler('novidades.json'), meta = ler('meta.json'), antigos = ler('ids-antigos.json');
-const mapa = ler('mapa.json'), imagens = ler('imagens.json'), lugares = ler('lugares.json');
+const mapa = ler('mapa.json'), imagens = ler('imagens.json'), lugares = ler('lugares.json'), dinheiro = ler('dinheiro.json'), efeitos = ler('cheats.json');
 const hashes = new Set(ler('termos-sensiveis.json').hashes);
 const arquivos = fs.readdirSync(path.join(raiz, 'data/itens')).filter(f => f.endsWith('.json'));
 const itens = arquivos.flatMap(f => { const d = ler('itens/' + f); checar(f, z.array(E.Item), d); return d; });
@@ -25,6 +25,7 @@ checar('fontes', z.array(E.Fonte), fontes); checar('categorias', z.array(E.Categ
 checar('marcos', z.array(E.Marco), marcos); checar('capitulos', z.array(E.Capitulo), capitulos);
 checar('novidades', z.array(E.Novidade), novidades); checar('meta', E.Meta, meta); checar('ids-antigos', E.IdsAntigos, antigos);
 checar('mapa', E.Mapa, mapa); checar('imagens', E.Imagens, imagens); checar('lugares', E.Lugares, lugares);
+checar('dinheiro', E.Dinheiro, dinheiro); checar('cheats', E.Cheats, efeitos);
 
 if (!erros.length) {
   const unicos = (nome, l) => { const v = new Set(); for (const x of l) { if (v.has(x.id)) erro(nome, `id repetido ${x.id}`); v.add(x.id); } return v; };
@@ -40,10 +41,24 @@ if (!erros.length) {
       if (h !== f.dominio && !h.endsWith('.' + f.dominio)) erro(onde, `link nao e de ${f.dominio}`);
     }
   };
+  // Cheats: cada linha no formato certo, sem codigo repetido, e todo cheat com efeito descrito.
+  const linhas = itens.filter(i => i.categoria === 'cheats' && !['ch-aviso', 'ch-como-digitar'].includes(i.id)).flatMap(i => i.comoChegar.map(t => { const m = t.match(E.CODIGO); if (!m) erro(i.id, 'cheat fora do formato: ' + t); return m; })).filter(Boolean);
+  if (new Set(linhas.map(m => m[2])).size !== linhas.length) erro('cheats', 'codigo repetido');
+  if (linhas.map(m => m[1]).sort().join() !== Object.keys(efeitos).sort().join()) erro('cheats', 'cheats.json e os itens ch-* nao tem os mesmos nomes');
   // Duas fontes so valem como independentes se uma nao cita a outra.
   const independentes = l => l.some((a, i) => l.slice(i + 1).some(b => a.fonte !== b.fonte &&
     !porId.get(a.fonte)?.citaFontes.includes(b.fonte) && !porId.get(b.fonte)?.citaFontes.includes(a.fonte)));
   for (const f of fontes) for (const c of f.citaFontes) if (!idsFonte.has(c)) erro(f.id, `citaFontes desconhecida ${c}`);
+  unicos('dinheiro', dinheiro.formas);
+  for (const f of dinheiro.formas) {
+    citar(f.id, f.fontes); const alvo = f.ver && itens.find(i => i.id === f.ver);
+    if (f.ver && !alvo) erro(f.id, 'ver aponta para item que nao existe');
+    if (alvo && (alvo.capitulo ?? 9) > f.capitulo) erro(f.id, 'ver aponta para item de capitulo seguinte');
+    if (f.confianca === 'confirmado' && !independentes(f.fontes)) erro(f.id, 'confirmado sem 2 fontes independentes');
+    if (f.confianca === 'divergente' && !f.divergencia) erro(f.id, 'divergente sem explicar');
+  }
+  for (const r of dinheiro.resumo) citar('resumo do dinheiro', r.fontes);
+  if (problemasDeSpoiler(JSON.stringify([dinheiro, efeitos]), hashes).length) erro('dinheiro/cheats', 'termo sensivel');
   for (const i of itens) {
     citar(i.id, i.fontes);
     if (!idsCat.has(i.categoria)) erro(i.id, `categoria desconhecida ${i.categoria}`);
