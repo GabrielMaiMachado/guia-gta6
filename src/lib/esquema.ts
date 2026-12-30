@@ -38,6 +38,16 @@ export const Imagens = z.strictObject({
   carros: z.record(z.string(), z.strictObject({ real: texto, autor: texto, licenca: texto, licencaUrl: z.url({ protocol: /^https$/ }), pagina: z.url({ protocol: /^https$/ }) })),
   itens: z.record(id, z.string()),
 });
+// Lugares uteis e nomes no mapa. id: codigo do lugar na gtadb.org.
+const xy = z.tuple([z.number().min(-11800).max(5200), z.number().min(-10500).max(11800)]);
+export const Lugares = z.strictObject({
+  verificadoEm: data, tipos: z.record(id, texto),
+  lugares: z.array(z.strictObject({ id: z.string().regex(/^L\d+$/), tipo: id, nome: texto, p: xy, entra: z.boolean() })),
+  nomes: z.array(z.strictObject({ nome: texto, tipo: z.enum(['agua', 'cidade', 'area']), p: xy, z: z.number().min(0).max(7) })),
+});
+export type TLugares = z.infer<typeof Lugares>;
+export type TLugar = TLugares['lugares'][number];
+export type TNome = TLugares['nomes'][number];
 export type TMapa = Record<string, z.infer<typeof Mapa>[string] | undefined>;
 export type TImagens = z.infer<typeof Imagens>;
 export type TItem = z.infer<typeof Item>;

@@ -28,6 +28,7 @@ const novo = async (w = 390, h = 844, sw = 'allow') => { const c = await nav.new
 const progresso = p => p.evaluate(k => JSON.parse(localStorage.getItem(k)), K);
 const ir = async (p, t) => { await p.goto(url + '#/' + t); await p.waitForSelector(`body[data-tela="${t}"]`); if (t === 'mapa') await p.waitForSelector('#mapa[data-pronto]'); };
 const abrirGrupos = p => p.evaluate(async () => { document.querySelectorAll('details').forEach(d => { d.open = true; }); await new Promise(r => setTimeout(r, 150)); document.querySelectorAll('details').forEach(d => { d.open = true; }); });
+const nomeNeutro = i => i.nome.replace(/\[\[([^|]+)\|[^\]]+\]\]/g, '$1');
 const porCap = n => itens.filter(i => i.capitulo === null || i.capitulo <= n);
 const comCap = async (n, w) => { const [c, p] = await novo(w, 844, 'block'); await c.route(/\/(mapa|img)\//, r => r.abort()); await c.addInitScript(([k, n]) => { if (!localStorage.getItem(k)) localStorage.setItem(k, JSON.stringify({ versao: 1, capitulo: n, marcados: {}, contagens: {} })); }, [K, n]); return [c, p]; };
 
@@ -37,7 +38,7 @@ const blocos = {
     await Promise.all([[320, 1], [390, 1], [320, 6], [390, 2], [390, 3], [390, 4], [390, 5]].map(async ([w, n]) => {
       const [c, p] = await comCap(n, w);
       for (const t of ['inicio', 'guia', 'garagem', 'mapa', 'cobertura', 'ajustes']) {
-        await ir(p, t); await abrirGrupos(p);
+        await ir(p, t); await abrirGrupos(p); if (t === 'mapa') await p.evaluate(() => document.querySelector('[data-mapa=camadas]').click());
         assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `rolagem lateral em ${t} ${w}px`);
         assert.deepEqual(problemasDeSpoiler(await p.evaluate(() => document.body.innerText), hashes), [], `spoiler na tela ${t}, capitulo ${n}`);
       }
@@ -54,9 +55,12 @@ const blocos = {
       assert.equal(await p.locator('#total').textContent(), `${porCap(n).length} itens`);
       assert.ok(!(await p.locator('select[data-f=cap] option').allTextContents()).some(t => Number(t.match(/\d/)?.[0] ?? 0) > n));
       await abrirGrupos(p); const ids = await p.locator('.cartao').evaluateAll(l => l.map(x => x.dataset.id));
-      assert.deepEqual(ids.filter(x => fut.some(i => i.id === x)), []); await c.close();
+      assert.deepEqual(ids.filter(x => fut.some(i => i.id === x)), []);
+      await ir(p, 'mapa'); const livres = porCap(n).map(i => nomeNeutro(i)), so = fut.map(i => nomeNeutro(i)).filter(x => !livres.includes(x));
+      const noMapa = await p.evaluate(so => { const q = document.querySelector('#m-q'), r = []; for (const s of so) { q.value = s; q.dispatchEvent(new Event('input')); for (const b of document.querySelectorAll('#m-achados button span')) if (b.firstChild.textContent === s) r.push(s); } return r.length; }, so);
+      assert.equal(noMapa, 0, 'item futuro na busca do mapa'); await c.close();
     }));
-    ok('capitulos futuros ocultos na lista, busca, filtro e contadores, em cada capitulo');
+    ok('capitulos futuros ocultos na lista, mapa, busca, filtro e contadores, em cada capitulo');
   },
   async uso() {
     const [c, p] = await novo(); await ir(p, 'inicio');
@@ -104,14 +108,40 @@ const blocos = {
     await f.locator('figure img').waitFor(); assert.ok(await f.locator('figure img').evaluate(async i => { await i.decode(); return i.naturalWidth > 0; }));
     if (fotos) { await p.waitForTimeout(400); await p.screenshot({ path: path.join(fotos, 'ficha.png') }); }
     await f.locator('.marca').tap(); assert.ok((await progresso(p)).marcados['vei-turbo-ruiner']); assert.equal(await p.locator('[data-ficha="vei-turbo-ruiner"].feito').count(), 1);
-    await f.locator('.mini').tap(); await p.waitForSelector('#mapa[data-pronto]'); assert.ok(await f.evaluate(d => d.open)); await f.locator('[data-fechar]').tap();
-    ok('garagem com fotos, ficha, marcar e abrir no mapa');
-    const pinos = await p.locator('.leaflet-marker-icon').count(); assert.ok(pinos > 0); await p.locator('#m-tudo').tap(); await p.waitForTimeout(500); if (fotos) await p.screenshot({ path: path.join(fotos, 'mapa.png') });
-    await p.locator('.camadas .chip', { hasText: 'Armas' }).tap(); await p.waitForTimeout(100);
-    await p.waitForTimeout(300);
-    const alvo = await p.evaluate(() => { for (const m of document.querySelectorAll('.leaflet-marker-icon')) { const r = m.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; if (m.contains(document.elementFromPoint(x, y))) return [x, y]; } });
-    assert.ok(alvo, 'nenhum pino tocavel'); await p.touchscreen.tap(...alvo); await p.waitForTimeout(500); assert.ok(await f.evaluate(d => d.open) || await p.locator('.leaflet-marker-icon').count() > 0); assert.deepEqual(falhas, []);
-    ok('mapa com pinos, filtro por categoria e nenhum arquivo ausente'); await c.close();
+    await f.locator('.mini').tap(); await p.waitForSelector('#mapa[data-pronto]'); const pv = p.locator('#m-previa'); await pv.waitFor(); assert.match(await pv.innerText(), /Turbo Ruiner/); assert.equal(await f.evaluate(d => d.open), false);
+    if (fotos) { await p.waitForTimeout(700); await p.screenshot({ path: path.join(fotos, 'previa.png') }); }
+    ok('garagem com fotos, ficha, marcar e abrir no mapa'); assert.deepEqual(falhas, []); await c.close();
+  },
+  async mapa() {
+    const [c, p] = await novo(); const falhas = []; p.on('response', r => { if (r.status() >= 400) falhas.push(r.url()); });
+    const pv = p.locator('#m-previa'), f = p.locator('#ficha');
+    const tocar = async s => { const xy = await p.evaluate(s => { for (const m of document.querySelectorAll(s)) { const r = m.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; if (m.contains(document.elementFromPoint(x, y))) return [x, y]; } }, s); assert.ok(xy, 'nada tocavel: ' + s); await p.touchscreen.tap(...xy); };
+    await ir(p, 'mapa'); assert.ok(await p.locator('.ponto-item').count() > 0); assert.ok(await p.locator('.nome').count() > 3); assert.equal(await p.locator('.ponto-lugar').count(), 0);
+    if (fotos) { await p.waitForTimeout(700); await p.screenshot({ path: path.join(fotos, 'mapa.png') }); }
+    // camadas
+    await p.locator('[data-mapa=camadas]').tap(); await f.locator('.camada').first().waitFor(); if (fotos) { await p.waitForTimeout(400); await p.screenshot({ path: path.join(fotos, 'camadas.png') }); }
+    await f.locator('[data-todas=semCat]').tap(); assert.equal(await p.locator('.ponto-item').count(), 0);
+    await f.locator('.camada', { hasText: 'Armas únicas' }).tap(); assert.ok(await p.locator('.ponto-item').count() > 0); await f.locator('[data-todas=semCat]').tap(); await f.locator('[data-todas=semCat]').tap();
+    await f.locator('[data-fechar]').tap(); await p.reload(); await p.waitForSelector('#mapa[data-pronto]'); assert.ok(await p.locator('.ponto-item').count() > 5);
+    // busca de lugar, rota a partir dele, marcar e seguir
+    await p.fill('#m-q', 'ammu'); await p.locator('#m-achados button').first().tap(); assert.match(await pv.innerText(), /Loja de armas/); assert.ok(await p.locator('.ponto-lugar').count() > 0);
+    if (fotos) { await p.waitForTimeout(700); await p.screenshot({ path: path.join(fotos, 'lugar.png') }); }
+    await pv.locator('[data-mapa=perto]').tap(); assert.equal(await pv.locator('.p-rota li').count(), 8); assert.equal(await p.locator('.parada').count(), 8);
+    if (fotos) { await p.waitForTimeout(700); await p.screenshot({ path: path.join(fotos, 'rota.png') }); }
+    await pv.locator('.p-rota button').first().tap(); const um = await pv.locator('strong').innerText(); await pv.locator('[data-mapa=feito]').tap(); assert.equal(Object.keys((await progresso(p)).marcados).length, 1);
+    await pv.locator('[data-mapa=proxima]').tap(); assert.notEqual(await pv.locator('strong').innerText(), um); await pv.locator('[data-mapa=detalhes]').tap(); await f.locator('.passos').waitFor(); await f.locator('[data-fechar]').tap();
+    await pv.locator('[data-mapa=fechar]').tap(); await p.locator('#m-tudo').tap(); await p.waitForTimeout(500); await tocar('.ponto-item'); await p.waitForTimeout(500);
+    // marcador proprio: criar, anotar, recarregar, exportar e apagar
+    await p.evaluate(() => { document.querySelector('[data-mapa=fechar]')?.click(); }); const q = await p.evaluate(() => [innerWidth * .15, innerHeight * .75]); await p.mouse.click(...q, { button: 'right' });
+    await pv.locator('[data-mapa=novo]').tap(); await p.fill('#m-nota', 'voltar aqui'); await p.reload(); await p.waitForSelector('.ponto-meu');
+    assert.equal(Object.values((await progresso(p)).pinos)[0].texto, 'voltar aqui'); await ir(p, 'ajustes'); const [d] = await Promise.all([p.waitForEvent('download'), p.click('#baixar')]); const texto = fs.readFileSync(await d.path(), 'utf8');
+    await ir(p, 'mapa'); await tocar('.ponto-meu'); p.on('dialog', x => x.accept()); await pv.locator('[data-mapa=apagar]').tap(); assert.equal(await p.locator('.ponto-meu').count(), 0);
+    await ir(p, 'ajustes'); await p.setInputFiles('#arq', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(texto) }); await p.waitForFunction(k => Object.keys(JSON.parse(localStorage.getItem(k)).pinos).length === 1, K);
+    ok('mapa: camadas, busca, lugares, rota, marcar, marcador proprio e backup dele');
+    // regiao aberta pela placa do inicio
+    await ir(p, 'inicio'); await p.locator('.distancias a').first().tap(); await p.waitForSelector('#mapa[data-pronto]'); assert.ok(await p.locator('.ponto-item').count() > 0); assert.deepEqual(falhas, []);
+    await p.evaluate(() => { location.hash = '#/inicio'; }); await p.waitForSelector('.distancias'); await p.locator('.distancias').scrollIntoViewIfNeeded(); if (fotos) await p.screenshot({ path: path.join(fotos, 'placa.png') });
+    ok('placa de regioes abre o mapa e nenhum arquivo ausente'); await c.close();
   },
   async semRede() {
     const [c, p] = await novo(); await ir(p, 'inicio');

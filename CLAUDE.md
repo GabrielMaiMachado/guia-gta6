@@ -30,6 +30,9 @@ Trabalhe só nesta pasta. O repositório é público: nada pessoal, senha ou tok
 ## Mapa e imagens
 - `data/mapa.json` liga o `id` do item à posição `[leste, norte]` em metros. `exato: true` só com local certo; `false` aparece como "posição aproximada". Sem base para a posição, não inclua.
 - Posições, mapa (`public/mapa`) e fotos de lugares (`public/img/lugares`) vêm de `github.com/rolux/gtadb.org`, CC BY 4.0. Os autores pedem para usar `git`, não puxar do site. Consulte `map/data/6/landmarks.json` com sparse checkout em pasta temporária.
+- Só use foto ou lugar da gtadb.org com foto do jogo feita depois do lançamento: em `landmarks.json`, o segundo número do campo `[8]` deve ser >= 1795046400 (19/11/2026). O projeto deles também usou material vazado antes do lançamento.
+- `data/lugares.json`: lojas, serviços e nomes no mapa. Fonte única, e o site diz isso. Fora: etiquetas `unconfirmed`, `closed`, `demolished`, `#safehouse` e parecidas, prisões e qualquer lugar que sugira a história.
+- Marcadores do dono ficam em `pinos`, no mesmo progresso salvo. Nunca apague nem mude o formato sem converter.
 - `data/imagens.json` liga o veículo à foto do modelo real, com autor e licença. Só licença livre (CC0, CC BY, CC BY-SA, domínio público) e modelo citado em fonte. Nada de logo, arte oficial ou captura de outros sites.
 - Olhe cada foto nova antes de publicar: sem personagens nem cenas que entreguem a história.
 - Trocou uma imagem mantendo o nome? Mude o número de `MIDIA` em `scripts/gerar-sw.mjs`.

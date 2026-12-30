@@ -26,8 +26,10 @@ Atualizado em 30/12/2026. Sem spoilers: nomes sensíveis nunca entram aqui nem n
 - [x] Revisão de spoilers automática, nos 5 capítulos
 
 - [x] Visual novo, mapa do jogo com 414 itens e 50 itens com foto do veículo real
+- [x] Mapa com camadas, busca, 192 lojas e serviços, nomes, rota e marcadores próprios
 
 ## Ainda incompleto
+- [ ] Lojas e serviços sem foto do jogo lançado (435 na fonte) ficaram de fora até alguém confirmar
 - [ ] Posição no mapa dos itens sem local conhecido, e ponto exato dos 216 aproximados
 - [ ] Segunda fonte para os itens "não confirmado"
 - [ ] 91 assaltos comuns, um a um

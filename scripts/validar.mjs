@@ -17,14 +17,14 @@ function checar(nome, esquema, dados) {
 }
 const fontes = ler('fontes.json'), categorias = ler('categorias.json'), marcos = ler('marcos.json');
 const capitulos = ler('capitulos.json'), novidades = ler('novidades.json'), meta = ler('meta.json'), antigos = ler('ids-antigos.json');
-const mapa = ler('mapa.json'), imagens = ler('imagens.json');
+const mapa = ler('mapa.json'), imagens = ler('imagens.json'), lugares = ler('lugares.json');
 const hashes = new Set(ler('termos-sensiveis.json').hashes);
 const arquivos = fs.readdirSync(path.join(raiz, 'data/itens')).filter(f => f.endsWith('.json'));
 const itens = arquivos.flatMap(f => { const d = ler('itens/' + f); checar(f, z.array(E.Item), d); return d; });
 checar('fontes', z.array(E.Fonte), fontes); checar('categorias', z.array(E.Categoria), categorias);
 checar('marcos', z.array(E.Marco), marcos); checar('capitulos', z.array(E.Capitulo), capitulos);
 checar('novidades', z.array(E.Novidade), novidades); checar('meta', E.Meta, meta); checar('ids-antigos', E.IdsAntigos, antigos);
-checar('mapa', E.Mapa, mapa); checar('imagens', E.Imagens, imagens);
+checar('mapa', E.Mapa, mapa); checar('imagens', E.Imagens, imagens); checar('lugares', E.Lugares, lugares);
 
 if (!erros.length) {
   const unicos = (nome, l) => { const v = new Set(); for (const x of l) { if (v.has(x.id)) erro(nome, `id repetido ${x.id}`); v.add(x.id); } return v; };
@@ -62,13 +62,14 @@ if (!erros.length) {
   for (const [k, m] of Object.entries(mapa)) { if (!ids.has(k)) erro('mapa', `item desconhecido ${k}`); if (m.foto && !temImg('lugares/' + m.foto)) erro('mapa', `foto ausente ${m.foto}`); }
   for (const [k, c] of Object.entries(imagens.itens)) { if (!ids.has(k)) erro('imagens', `item desconhecido ${k}`); if (!imagens.carros[c]) erro('imagens', `carro desconhecido ${c}`); }
   for (const c of Object.keys(imagens.carros)) if (!temImg('carros/' + c)) erro('imagens', `foto ausente ${c}`);
+  unicos('lugares', lugares.lugares); for (const l of lugares.lugares) if (!lugares.tipos[l.tipo]) erro('lugares', `tipo desconhecido ${l.tipo}`);
   // Spoilers: nao imprime o trecho, para nao vazar no terminal.
   const andar = (v, onde) => {
     if (typeof v === 'string') { if (!v.startsWith('https://')) for (const p of new Set(problemasDeSpoiler(v, hashes))) erro(onde, `SPOILER ${p}`); }
     else if (Array.isArray(v)) v.forEach((x, i) => andar(x, `${onde}[${x?.id ?? i}]`));
     else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) andar(x, `${onde}.${k}`);
   };
-  andar(itens, 'itens'); andar(marcos, 'marcos'); andar(capitulos, 'capitulos'); andar(novidades, 'novidades'); andar(categorias, 'categorias');
+  andar(itens, 'itens'); andar(marcos, 'marcos'); andar(capitulos, 'capitulos'); andar(novidades, 'novidades'); andar(categorias, 'categorias'); andar(lugares, 'lugares');
   const p = process.argv.indexOf('--contra');
   if (p > 0) {
     const ref = process.argv[p + 1];
@@ -80,4 +81,4 @@ if (!erros.length) {
   }
 }
 if (erros.length) { console.error(`REPROVADO (${erros.length})\n` + erros.join('\n')); process.exit(1); }
-console.log(`Dados validos: ${itens.length} itens, ${fontes.length} fontes, spoilers ok.`);
+console.log(`Dados validos: ${itens.length} itens, ${fontes.length} fontes, ${lugares.lugares.length} lugares, spoilers ok.`);

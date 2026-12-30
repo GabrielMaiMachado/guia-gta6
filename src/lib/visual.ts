@@ -1,5 +1,5 @@
 // Icones, recortes do mapa e fotos usados nas telas.
-import { CarFront, CircleDollarSign, Crosshair, Egg, Gamepad2, Gem, ListChecks, MapPin, Percent, Shirt, Star, Target, Trophy, UserRound, Vault, Warehouse, House, BookOpen, Map as Mapa, Settings2, Search, X, LocateFixed, Bike, Plane, Ship, type IconNode } from 'lucide';
+import { CarFront, CircleDollarSign, Crosshair, Egg, Gamepad2, Gem, ListChecks, MapPin, Percent, Shirt, Star, Target, Trophy, UserRound, Vault, Warehouse, House, BookOpen, Map as Mapa, Settings2, Search, X, LocateFixed, Bike, Plane, Ship, Paintbrush, Scissors, PenTool, Fuel, ShoppingBasket, Utensils, Beer, Music, HandCoins, Watch, Smartphone, Landmark, Cross, Shield, TrainFront, Anchor, Gift, Wrench, Flag, Layers, Plus, Minus, Route, Navigation, Trash2, Camera, ChevronLeft, ChevronRight, Check, type IconNode } from 'lucide';
 import type { TItem } from './esquema.ts';
 import { mapa, imagens } from './dados.ts';
 
@@ -7,6 +7,8 @@ const NOS: Record<string, IconNode> = {
   'requisitos-100': Percent, preparacao: ListChecks, 'missoes-secundarias': UserRound, atividades: Target, colecionaveis: Gem, armas: Crosshair, roupas: Shirt,
   'itens-unicos': Star, dinheiro: CircleDollarSign, roubos: Vault, veiculos: CarFront, 'easter-eggs': Egg, imoveis: Warehouse, trofeus: Trophy, cheats: Gamepad2,
   pino: MapPin, inicio: House, guia: BookOpen, mapa: Mapa, garagem: CarFront, ajustes: Settings2, busca: Search, fechar: X, centro: LocateFixed, moto: Bike, aviao: Plane, barco: Ship,
+  'l-armas': Crosshair, 'l-oficina': Wrench, 'l-pintura': Paintbrush, 'l-roupa': Shirt, 'l-cabelo': Scissors, 'l-tatuagem': PenTool, 'l-posto': Fuel, 'l-mercado': ShoppingBasket, 'l-comida': Utensils, 'l-bebida': Beer, 'l-noite': Music, 'l-penhor': HandCoins, 'l-joias': Watch, 'l-eletronicos': Smartphone, 'l-banco': Landmark, 'l-hospital': Cross, 'l-policia': Shield, 'l-transporte': TrainFront, 'l-marina': Anchor, 'l-lembranca': Gift, 'l-marco': Camera,
+  bandeira: Flag, camadas: Layers, mais: Plus, menos: Minus, rota: Route, perto: Navigation, apagar: Trash2, antes: ChevronLeft, depois: ChevronRight, certo: Check,
 };
 export const icone = (n: string) => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${(NOS[n] ?? MapPin).map(([t, a]) => `<${t} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(' ')}/>`).join('')}</svg>`;
 
