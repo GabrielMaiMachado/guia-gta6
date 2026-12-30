@@ -95,7 +95,8 @@
     "dominio": "gtavimaster.io",
     "citaFontes": [
       "powerpyx",
-      "stealthy"
+      "stealthy",
+      "finalboss"
     ]
   },
   {
@@ -112,5 +113,35 @@
     "nome": "games.gg",
     "dominio": "games.gg",
     "citaFontes": []
+  },
+  {
+    "id": "finalboss",
+    "nome": "FinalBoss",
+    "dominio": "finalboss.io",
+    "citaFontes": []
+  },
+  {
+    "id": "vicepedium",
+    "nome": "Vicepedium",
+    "dominio": "vicepedium.com",
+    "citaFontes": [
+      "powerpyx",
+      "keengamer"
+    ]
+  },
+  {
+    "id": "grandtheft",
+    "nome": "grandtheft.fyi",
+    "dominio": "grandtheft.fyi",
+    "citaFontes": []
+  },
+  {
+    "id": "gtacorner",
+    "nome": "GTA Corner",
+    "dominio": "gtacorner.com",
+    "citaFontes": [
+      "powerpyx",
+      "beebom"
+    ]
   }
 ]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "c5-adiar-encerramento",
+    "nome": "Escolher Postpone para continuar livre",
+    "categoria": "preparacao",
+    "regiao": "Não informada",
+    "local": "Porta do escritório do Abe",
+    "comoChegar": [
+      "Postpone mantém a exploração livre, sem perder nada.",
+      "Proceed leva direto às últimas missões, uma atrás da outra."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": false,
+    "prazo": {
+      "marco": "c5-fim",
+      "texto": "Quando o jogo perguntar, na porta do escritório."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c5-dois-milhoes",
+    "nome": "Juntar US$ 2.000.000 na Family Savings",
+    "categoria": "dinheiro",
+    "regiao": "Leonida inteira",
+    "local": "Celular (app BuckMe)",
+    "comoChegar": [
+      "Deposite pelo BuckMe antes de aceitar Proceed.",
+      "Motivo: [[toque só se quiser saber|sem esse valor, uma das opções do encerramento não aparece]]."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c5-fim",
+      "texto": "Antes de [[a reta de encerramento|Protective Custody]]."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Dois guias recomendam não avançar sem isso.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 2,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "GTA Playbook cita outras condições além do dinheiro: relação alta entre os dois e o perfil criminal."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c5-save-manual",
+    "nome": "Criar um save manual separado",
+    "categoria": "preparacao",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Salve em um espaço que você não vá sobrescrever. O jogo não permite repetir missões.",
+      "Depois dos créditos, o jogo devolve você a um ponto antes desta escolha. O save separado é a garantia extra."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c5-fim",
+      "texto": "Antes de [[a reta de encerramento|Protective Custody]]."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Faça este por último, depois de marcar o resto da lista.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

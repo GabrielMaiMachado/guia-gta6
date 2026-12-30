@@ -9,11 +9,11 @@ Atualizado em 30/12/2026. Sem spoilers: nomes sensíveis nunca entram aqui nem n
 - [x] Capítulo 1: 36 itens
 - [x] Requisitos dos 100%: 35 itens
 
-## Esperando
-- [ ] Ok do dono do guia depois de testar no celular (não avançar antes disso)
+## Etapa 2
+- [x] Ok do dono do guia para seguir
 
 ## Falta, nesta ordem
-- [ ] Antes de avançar: capítulos 2 a 5 e missões que travam os 100% ou troféus
+- [x] Antes de avançar: capítulos 2 a 5
 - [ ] Troféus (55) e cheats
 - [ ] Colecionáveis por região, com link para mapa interativo
 - [ ] Armas únicas e roupas

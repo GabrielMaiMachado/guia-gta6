@@ -1,0 +1,713 @@
+[
+  {
+    "id": "c2-danca-vicki",
+    "nome": "Apresentação especial da Vicki",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Delights Cabaret",
+    "comoChegar": [
+      "Volte direto ao Delights Cabaret assim que Girls' Trip terminar."
+    ],
+    "desde": "Depois de Girls' Trip",
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-girls-trip",
+      "texto": "Volte ao clube logo depois de Girls' Trip."
+    },
+    "depois": null,
+    "recompensa": "Uma cena opcional, sem item",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-aluguel-colar",
+    "nome": "Pagar o aluguel com o colar",
+    "categoria": "dinheiro",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "Se você comprou o colar da The Siren's Chest no capítulo 1, ofereça à Linda, na recepção do motel."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-slam-dunk",
+      "texto": "Quanto antes: o valor sobe depois de Slam Dunk."
+    },
+    "depois": null,
+    "recompensa": "Quita a conta do quarto (US$ 900)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Valor com atraso: GTA Playbook cita até US$ 1.500; Game-Checklists cita US$ 1.080 em um caso."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-ambulance-chaser",
+    "nome": "Ambulance Chaser: não deixe para depois",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Faça assim que aparecer. O objetivo pode sumir e o aluguel pode subir se você esperar."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-slam-dunk",
+      "texto": "Antes de Slam Dunk."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "O GTA Playbook lista como missão principal, sem dizer que some."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-dinheiro-dr-bill",
+    "nome": "Dinheiro na pista de pouso do Dr. Bill",
+    "categoria": "dinheiro",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Procure na pista de pouso durante a missão. A posição exata não foi confirmada."
+    ],
+    "desde": "Slam Dunk",
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-slam-dunk",
+      "texto": "Durante Slam Dunk."
+    },
+    "depois": null,
+    "recompensa": "Dinheiro (valor não informado)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-trabalhos-ampulheta",
+    "nome": "Fazer os trabalhos com ampulheta",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn e Grassrivers",
+    "comoChegar": [
+      "Olhe o mapa depois de cada missão principal: ícones com ampulheta expiram.",
+      "Os citados são: Got Pills?, Play Nurse, Pick Up a Gun, New Look, How Do I Look?, Impounded Vehicle, Hit Kingpin Bowling e Hit Avery Pawn."
+    ],
+    "desde": "Vários abrem depois de Girls' Trip",
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": null,
+    "recompensa": "Contam como tarefas opcionais",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": "Os 100% pedem 100 tarefas opcionais. Perder poucas não trava, mas reduz a folga.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Kingpin Bowling: Game-Checklists diz que o cofre ainda pode ser aberto mais tarde.",
+      "Impounded Vehicle: Output Lag diz que os carros voltam a ficar disponíveis no capítulo 3."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-kyle-mckittrick",
+    "nome": "Kyle: salve antes de Check Out McKittrick Farm",
+    "categoria": "missoes-secundarias",
+    "regiao": "Grassrivers",
+    "comoChegar": [
+      "Crie um save manual antes de aceitar.",
+      "Se falhar, recarregue o save em vez de seguir em frente."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Salve antes de começar. Faça antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": null,
+    "recompensa": "Conta na linha de missões do Kyle",
+    "contaPara100": "nao",
+    "trofeu": "divergente",
+    "alerta": "Uma falha aqui pode impedir missões seguintes do Kyle e afetar o troféu Strangers & Freaks.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Troféu: GTA VI Master relata que o Beebom vê risco e que o PowerPyx diz que nenhum troféu é perdível."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-desaparecidos",
+    "nome": "Pessoas desaparecidas: risco de travar",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Kelly County",
+    "comoChegar": [
+      "O hangar fica ao lado da oficina do Moses.",
+      "Faça um save manual separado antes de ligar para a linha de denúncias."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Termine no capítulo 2, ou salve antes de ligar."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Relatos de bug: começar isto no capítulo 3 pode travar o jogo.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gtatop",
+        "url": "https://gta-top.com/en/gta-6/missables"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Output Lag manda terminar no capítulo 2; LootMapped manda apenas salvar antes. Não encontrei confirmação de que o patch de 8/12 corrigiu."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-sinuca-delights",
+    "nome": "Oponente de sinuca do Delights",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Delights Cabaret",
+    "comoChegar": [
+      "Vença a partida de sinuca dentro do clube."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": "O clube reabre mais tarde.",
+    "recompensa": "Pode contar entre os oponentes de sinuca",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Reabertura: GTA Playbook diz no capítulo 3; Game-Checklists não dá data.",
+      "Os 100% pedem 5 de 7 oponentes, então perder um não trava."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-revista-help-me",
+    "nome": "Livro na recepção do motel",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "Na recepção. É preciso ler. O título aparece como Help Me, Help You."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": "Dois guias dizem que as cópias das casas reaparecem em outros lugares.",
+    "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists diz que se perde; Vicepedium e grandtheft.fyi dizem que reaparece."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-revista-wizard-wang",
+    "nome": "Wizard Wang",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "No balcão da cafeteria do motel. É preciso ler."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": "Dois guias dizem que as cópias das casas reaparecem em outros lugares.",
+    "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists diz que se perde; Vicepedium e grandtheft.fyi dizem que reaparece."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-carta-vicki",
+    "nome": "Carta da Vicki",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "No chão do banheiro do escritório, ao lado do vaso."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": null,
+    "recompensa": "Carta colecionável",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Perdível: FinalBoss e TinyBreak dizem que sim; Game-Checklists marca como discutido.",
+      "Para os 100% bastam 15 dos 18 conjuntos."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-carta-victor",
+    "nome": "Carta do Victor Maravilla",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "Na geladeira da cozinha do motel."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": "Também fica no banco do campo de beisebol a oeste de Ambrosia (só no FinalBoss).",
+    "recompensa": "Carta colecionável",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-carta-bryson",
+    "nome": "Carta do Bryson Powers",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "Na máquina de lavar da lavanderia do motel."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": "Game-Checklists diz que não é perdível.",
+    "recompensa": "Carta colecionável",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "A posição vem só do GTA VI Master."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-wyman-dominator",
+    "nome": "Ajudar o Wyman com o Dominator",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "Fale com o Wyman no estacionamento do motel.",
+      "Output Lag indica passar pelo Mud Club e depois pela Paradise Garage."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": null,
+    "recompensa": "'67 Dominator Buggy (segundo o Output Lag)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "fonte": "gtatop",
+        "url": "https://gta-top.com/en/gta-6/missables"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-juntar-15-mil",
+    "nome": "Juntar US$ 15.000",
+    "categoria": "dinheiro",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Tenha o valor na conta. O dinheiro que sobrar passa para o próximo capítulo."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "O jogo pede este valor para avançar."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-save-manual",
+    "nome": "Criar um save manual separado",
+    "categoria": "preparacao",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Salve em um espaço que você não vá sobrescrever. O jogo não permite repetir missões."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-fim",
+      "texto": "Antes de [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Faça este por último, depois de marcar o resto da lista.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c2-escopeta-motel",
+    "nome": "Escopeta sobre a cama",
+    "categoria": "armas",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "Pegue em cima da cama do quarto antes de sair."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c2-durante-fim",
+      "texto": "Antes de sair do quarto, durante [[a última missão do capítulo 2|Checking Out]]."
+    },
+    "depois": null,
+    "recompensa": "Uma escopeta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "Game-Checklists marca como não verificado."
+    ],
+    "verificadoEm": "2026-12-30"
+  }
+]

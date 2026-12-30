@@ -1,0 +1,411 @@
+[
+  {
+    "id": "c4-ligacao-lucia",
+    "nome": "Carona pedida por telefone",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet a Southside",
+    "comoChegar": [
+      "Só com a Lucia. O nome no mapa é [[um pedido de carona|This Is a Free Call From…]].",
+      "Leve a pessoa de Hamlet até Southside."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-lawyer-up",
+      "texto": "Atenda e faça na hora: tem ampulheta."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": "Não troque de personagem nem comece outra missão quando o telefone tocar.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Se a ligação não vier: GTA Playbook manda tentar de novo depois de Lawyer Up; Game-Checklists diz que pode sumir de vez depois dela."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-pool-day",
+    "nome": "Pool Day",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Faça assim que aparecer no mapa."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-lawyer-up",
+      "texto": "Prazo exato não informado. Tem ampulheta."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "gtatop",
+        "url": "https://gta-top.com/en/gta-6/missables"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-bad-driver",
+    "nome": "Bad Driver!: encontrar o Felipe",
+    "categoria": "missoes-secundarias",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Millport",
+    "comoChegar": [
+      "Vá ao bar em Millport e siga a dica da Andrea."
+    ],
+    "desde": "Por volta de Party Hard",
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-power-play",
+      "texto": "Antes de Power Play."
+    },
+    "depois": null,
+    "recompensa": "US$ 20.000 ou um '80 Impaler (só no GTA Playbook)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Pode não aparecer: o GTA Playbook diz que depende de uma escolha feita no capítulo anterior."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-kordell-academia",
+    "nome": "Visitar o Kordell na Ajax Gym",
+    "categoria": "atividades",
+    "regiao": "Não informada",
+    "local": "Ajax Gym",
+    "comoChegar": [
+      "Passe na academia e fale com o Kordell antes de avançar muito na história."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-power-play",
+      "texto": "Cedo no capítulo. O prazo exato não foi informado."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-k17-dwnply",
+    "nome": "K17 do DWNPLY",
+    "categoria": "armas",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "No depósito, passando a cabine do DJ. Se você escolher ir embora, perde a arma."
+    ],
+    "desde": "Headliners",
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-headliners",
+      "texto": "Durante Headliners."
+    },
+    "depois": null,
+    "recompensa": "Pistola K17 única",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-lmg-francisco",
+    "nome": "LMG-6 do Francisco",
+    "categoria": "armas",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Com o Jason, pegue do chão, perto da traseira do caminhão batido."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-grande-missao",
+      "texto": "Durante [[uma missão perto do fim do capítulo|VCIA Takedown]], antes de entrar na van."
+    },
+    "depois": "GTA Playbook diz que há uma segunda chance no mesmo trecho, atrás do caminhão.",
+    "recompensa": "Metralhadora única",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-sfb-1000",
+    "nome": "Presente do Dre'Quan: SFB 1000",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Retire o presente e registre na Pay 'n' Spray por US$ 3.150. Sem registro, dá para perder."
+    ],
+    "desde": "Alguns dias depois de Photo/Shoot",
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-fim",
+      "texto": "Antes de [[a missão que fecha o capítulo 4|Sunset]]."
+    },
+    "depois": null,
+    "recompensa": "KD's SFB 1000",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-squalo-ultimate",
+    "nome": "Squalo da Ultimate Edition",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Washington Beach",
+    "comoChegar": [
+      "Abra a caixa em Washington Beach."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-fim",
+      "texto": "Antes de [[a missão que fecha o capítulo 4|Sunset]]."
+    },
+    "depois": null,
+    "recompensa": "Shitzu Typhoon Squalo",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Game-Checklists diz que só aparece neste capítulo; GTA Playbook diz que não some depois da história."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-fechar-secundarias",
+    "nome": "Terminar as missões secundárias abertas",
+    "categoria": "missoes-secundarias",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Limpe os ícones de personagens e de trabalhos no mapa antes de avançar."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-fim",
+      "texto": "Antes de [[a missão que fecha o capítulo 4|Sunset]]."
+    },
+    "depois": "A exploração livre volta mais tarde.",
+    "recompensa": null,
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "TinyBreak diz que parte delas fecha; GTA Playbook diz que só ficam pausadas."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c4-save-manual",
+    "nome": "Criar um save manual separado",
+    "categoria": "preparacao",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Salve em um espaço que você não vá sobrescrever. O jogo não permite repetir missões.",
+      "A partir daqui são várias missões seguidas. Output Lag estima de 40 a 60 minutos sem poder salvar."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c4-fim",
+      "texto": "Antes de [[a missão que fecha o capítulo 4|Sunset]]."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Faça este por último, depois de marcar o resto da lista.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

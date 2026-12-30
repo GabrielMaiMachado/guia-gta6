@@ -68,5 +68,103 @@
     "ordem": 10,
     "titulo": "Já dentro da sequência final",
     "semVolta": false
+  },
+  {
+    "id": "c2-girls-trip",
+    "capitulo": 2,
+    "ordem": 1,
+    "titulo": "Logo depois de Girls' Trip",
+    "semVolta": false
+  },
+  {
+    "id": "c2-slam-dunk",
+    "capitulo": 2,
+    "ordem": 2,
+    "titulo": "Antes de Slam Dunk",
+    "semVolta": false
+  },
+  {
+    "id": "c2-fim",
+    "capitulo": 2,
+    "ordem": 3,
+    "titulo": "Antes de [[a última missão do capítulo 2|Checking Out]]",
+    "semVolta": true
+  },
+  {
+    "id": "c2-durante-fim",
+    "capitulo": 2,
+    "ordem": 4,
+    "titulo": "Já dentro d[[a última missão do capítulo 2|Checking Out]]",
+    "semVolta": false
+  },
+  {
+    "id": "c3-yago",
+    "capitulo": 3,
+    "ordem": 1,
+    "titulo": "Assim que a ampulheta aparecer",
+    "semVolta": false
+  },
+  {
+    "id": "c3-missing-link",
+    "capitulo": 3,
+    "ordem": 2,
+    "titulo": "Durante The Missing Link",
+    "semVolta": false
+  },
+  {
+    "id": "c3-bricked-up",
+    "capitulo": 3,
+    "ordem": 3,
+    "titulo": "Durante Bricked Up",
+    "semVolta": false
+  },
+  {
+    "id": "c3-fim",
+    "capitulo": 3,
+    "ordem": 4,
+    "titulo": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]",
+    "semVolta": true
+  },
+  {
+    "id": "c4-lawyer-up",
+    "capitulo": 4,
+    "ordem": 1,
+    "titulo": "Antes de Lawyer Up",
+    "semVolta": false
+  },
+  {
+    "id": "c4-power-play",
+    "capitulo": 4,
+    "ordem": 2,
+    "titulo": "Antes de Power Play",
+    "semVolta": false
+  },
+  {
+    "id": "c4-headliners",
+    "capitulo": 4,
+    "ordem": 3,
+    "titulo": "Durante Headliners",
+    "semVolta": false
+  },
+  {
+    "id": "c4-grande-missao",
+    "capitulo": 4,
+    "ordem": 4,
+    "titulo": "Durante [[uma missão perto do fim do capítulo|VCIA Takedown]]",
+    "semVolta": false
+  },
+  {
+    "id": "c4-fim",
+    "capitulo": 4,
+    "ordem": 5,
+    "titulo": "Antes de [[a missão que fecha o capítulo 4|Sunset]]",
+    "semVolta": true
+  },
+  {
+    "id": "c5-fim",
+    "capitulo": 5,
+    "ordem": 1,
+    "titulo": "Antes de [[a reta de encerramento|Protective Custody]]",
+    "semVolta": true
   }
 ]

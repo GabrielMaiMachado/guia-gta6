@@ -50,8 +50,8 @@ function cartao(i: TItem) {
   const alvo = p ? `${dolar ? 'US$ ' : ''}${num(p.meta)}${p.total && p.total !== p.meta ? ` de ${num(p.total)}` : ''}` : '';
   const tags = [
     i.perdivel ? '<b class="tag perde">Perdível</b>' : '',
-    p ? `<b class="tag">${alvo}</b><b class="tag">vale ${num(p.peso)}%</b>` : '',
-    i.trofeu !== 'nao' ? '<b class="tag alerta">Pode afetar troféu</b>' : '',
+    p ? `<b class="tag">${alvo}</b>${p.peso ? `<b class="tag">vale ${num(p.peso)}%</b>` : ''}` : '',
+    i.trofeu === 'divergente' ? '<b class="tag alerta">Pode afetar troféu</b>' : '',
     i.soUltimate ? '<b class="tag">Só Ultimate Edition</b>' : '',
     CONF[i.confianca] ? `<b class="tag duvida">${CONF[i.confianca]}</b>` : '',
   ].join('');
@@ -59,11 +59,11 @@ function cartao(i: TItem) {
   const conta = i.contaPara100 === 'sim' ? 'Sim' : i.contaPara100 === 'nao' ? 'Não é necessário' : 'Fontes divergem';
   return `<li class="cartao${feito(i) ? ' feito' : ''}" data-id="${i.id}">
   <label class="marca"><input type="checkbox" ${feito(i) ? 'checked' : ''} aria-label="${esc(semSpoiler(i.nome))}"><span aria-hidden="true"></span></label>
-  <details ${abertos.has(i.id) ? 'open' : ''}><summary><strong>${rico(i.nome)}</strong><span class="sub">${[i.regiao === 'Não informada' ? '' : i.regiao, p ? '' : semSpoiler(i.recompensa ?? '')].filter(Boolean).map(esc).join(' · ')}</span><span class="tags">${tags}</span></summary>
+  <details ${abertos.has(i.id) ? 'open' : ''}><summary><strong>${rico(i.nome)}</strong><span class="sub">${[i.local ?? (i.regiao === 'Não informada' ? '' : i.regiao), p ? '' : semSpoiler(i.recompensa ?? '')].filter(Boolean).map(esc).join(' · ')}</span><span class="tags">${tags}</span></summary>
   ${i.alerta ? `<p class="aviso">${rico(i.alerta)}</p>` : ''}
   <ul class="passos">${i.comoChegar.map(t => `<li>${rico(t)}</li>`).join('')}</ul>
   ${p && p.meta > 1 && !dolar ? `<p class="conta"><label>Já fiz <input type="number" inputmode="numeric" min="0" max="${p.total ?? 9999}" value="${estado.contagens[i.id] ?? 0}"></label> de ${num(p.meta)}</p>` : ''}
-  <dl>${linha('Onde', esc(i.regiao))}${linha('Desde', i.desde && rico(i.desde))}${linha('Até', i.prazo && rico(i.prazo.texto))}${linha('Se passar', i.depois && rico(i.depois))}${linha('Recompensa', i.recompensa && rico(i.recompensa))}${linha('Para os 100%', conta)}${linha('No jogo', i.nomeNoJogo ? esc(i.nomeNoJogo) : null)}${linha('Capítulo', i.capitulo ? String(i.capitulo) : 'Início não confirmado')}</dl>
+  <dl>${linha('Onde', esc(i.local ? i.regiao === 'Não informada' ? i.local : `${i.local} (${i.regiao})` : i.regiao))}${linha('Desde', i.desde && rico(i.desde))}${linha('Até', i.prazo && rico(i.prazo.texto))}${linha('Se passar', i.depois && rico(i.depois))}${linha('Recompensa', i.recompensa && rico(i.recompensa))}${linha('Para os 100%', conta)}${linha('No jogo', i.nomeNoJogo ? esc(i.nomeNoJogo) : null)}${linha('Capítulo', i.capitulo ? String(i.capitulo) : 'Início não confirmado')}</dl>
   ${i.divergencias.length ? `<div class="diverge"><h4>Onde as fontes discordam</h4><ul>${i.divergencias.map(t => `<li>${rico(t)}</li>`).join('')}</ul></div>` : ''}
   <p class="fontes">Fontes: ${links(i.fontes)}. Verificado em ${dataBr(i.verificadoEm)}.</p></details></li>`;
 }
@@ -115,15 +115,19 @@ function resultado() {
     if (filtro.cat && i.categoria !== filtro.cat || filtro.reg && i.regiao !== filtro.reg || filtro.cap && String(i.capitulo) !== filtro.cap) return false;
     if (filtro.perde && !i.perdivel || filtro.rec && !i.recompensa || filtro.cem && i.contaPara100 !== 'sim' || filtro.falta && feito(i)) return false;
     // A busca so olha o texto neutro: um nome borrado nunca aparece como resultado.
-    const t = norm(semSpoiler([i.nome, i.nomeNoJogo ?? '', i.regiao, nomeCat(i.categoria), i.recompensa ?? '', ...i.comoChegar].join(' ')));
+    const t = norm(semSpoiler([i.nome, i.nomeNoJogo ?? '', i.regiao, i.local ?? '', nomeCat(i.categoria), i.recompensa ?? '', ...i.comoChegar].join(' ')));
     return termos.every(x => t.includes(x));
   });
 }
+let grupos = new Map<string, TItem[]>();
+const gruposAbertos = new Set<string>();
+// Grupos fechados nao criam cartoes: a lista completa abre rapido no celular.
 function lista() {
-  const r = resultado(), grupos = new Map<string, TItem[]>();
+  const r = resultado(); grupos = new Map();
+  const tudo = r.length <= 60 || filtro.cat !== '';
   for (const i of r) grupos.set(i.categoria, [...grupos.get(i.categoria) ?? [], i]);
   $('#total').textContent = r.length === 1 ? '1 item' : `${r.length} itens`;
-  $('#resultado').innerHTML = [...grupos].map(([c, l]) => { const [f, t] = contar(l); return `<section><h3>${esc(nomeCat(c))} <span class="placar">${f}/${t}</span></h3><ul class="lista">${l.map(cartao).join('')}</ul></section>`; }).join('')
+  $('#resultado').innerHTML = [...grupos].map(([c, l]) => { const [f, t] = contar(l); const ab = tudo || gruposAbertos.has(c); return `<details class="grupo" data-cat="${c}" ${ab ? 'open' : ''}><summary><h3>${esc(nomeCat(c))} <span class="placar">${f}/${t}</span></h3></summary><ul class="lista">${ab ? l.map(cartao).join('') : ''}</ul></details>`; }).join('')
     || '<p class="guia">Nada encontrado. Tire algum filtro, ou o item pode ser de um capítulo que você ainda não alcançou.</p>';
 }
 function guia() {
@@ -131,7 +135,7 @@ function guia() {
   const cats = categorias.filter(c => v.some(i => i.categoria === c.id)), regs = [...new Set(v.map(i => i.regiao))].sort((a, b) => a.localeCompare(b, 'pt'));
   const caps = [...new Set(v.map(i => i.capitulo).filter(x => x !== null))].sort();
   if (!caps.map(String).includes(filtro.cap)) filtro.cap = '';
-  if (!regs.includes(filtro.reg)) filtro.reg = '';
+  if (!regs.some(r => r === filtro.reg)) filtro.reg = '';
   if (!cats.some(c => c.id === filtro.cat)) filtro.cat = '';
   const chip = (k: 'perde' | 'rec' | 'cem' | 'falta', t: string) => `<label class="chip"><input type="checkbox" data-f="${k}" ${filtro[k] ? 'checked' : ''}><span>${t}</span></label>`;
   tela.innerHTML = `<div class="topo"><h1>Guia</h1><span id="total" role="status"></span></div>
@@ -194,7 +198,9 @@ tela.addEventListener('click', e => {
   e.preventDefault(); e.stopPropagation();
   const s = document.createElement('span'); s.className = 'revelado'; s.textContent = b.dataset.real!; b.replaceWith(s);
 });
-tela.addEventListener('toggle', e => { const d = e.target as HTMLDetailsElement, id = d.closest<HTMLElement>('.cartao')?.dataset.id; if (id) d.open ? abertos.add(id) : abertos.delete(id); }, true);
+tela.addEventListener('toggle', e => { const d = e.target as HTMLDetailsElement;
+  if (d.matches('.grupo')) { const c = d.dataset.cat!, ul = d.querySelector('ul')!; if (d.open && !ul.children.length) ul.innerHTML = grupos.get(c)!.map(cartao).join(''); d.open ? gruposAbertos.add(c) : gruposAbertos.delete(c); return; }
+  const id = d.closest<HTMLElement>('.cartao')?.dataset.id; if (id) d.open ? abertos.add(id) : abertos.delete(id); }, true);
 tela.addEventListener('change', e => {
   const el = e.target as HTMLInputElement, c = el.closest<HTMLElement>('.cartao');
   if (!c) return;
@@ -208,6 +214,7 @@ tela.addEventListener('change', e => {
   placares();
 });
 function placares() {
+  document.querySelectorAll<HTMLElement>('.grupo').forEach(g => { const [f, n] = contar(grupos.get(g.dataset.cat!)!); g.querySelector('.placar')!.textContent = `${f}/${n}`; });
   document.querySelectorAll<HTMLElement>('section').forEach(s => { const p = s.querySelector('.placar'); if (!p) return; const l = s.querySelectorAll('.cartao'), f = s.querySelectorAll('.cartao.feito'); p.textContent = `${f.length}/${l.length}`; if (s.matches('.marco')) s.classList.toggle('completo', f.length === l.length); });
   const m = document.querySelectorAll<HTMLElement>('.medidor'); if (!m.length) return;
   const doCap = visiveis().filter(i => i.prazo && i.capitulo === cap()), reqs = visiveis().filter(i => i.categoria === 'requisitos-100');

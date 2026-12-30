@@ -6,13 +6,16 @@ const citacao = z.strictObject({ fonte: id, url: z.url({ protocol: /^https$/ }) 
 const triplo = z.enum(['sim', 'nao', 'divergente']);
 const confianca = z.enum(['confirmado', 'nao-confirmado', 'divergente']);
 
+export const REGIOES = ['Vice City e arredores', 'Leonida Keys', 'Port Gellhorn e Kelly County', 'Ambrosia', 'Monte Kalaga e Lummox County', 'Grassrivers', 'Leonard County', 'Leonida inteira', 'Não informada'] as const;
+const Regiao = z.enum(REGIOES);
+
 export const Item = z.strictObject({
-  id, nome: texto, nomeNoJogo: texto.optional(), categoria: id, regiao: texto,
+  id, nome: texto, nomeNoJogo: texto.optional(), categoria: id, regiao: Regiao, local: texto.optional(),
   comoChegar: z.array(texto).min(1), desde: texto.nullable(),
   capitulo: z.number().int().min(1).max(5).nullable(),
   perdivel: z.boolean(), prazo: z.strictObject({ marco: id, texto }).nullable(), depois: texto.nullable(),
   recompensa: texto.nullable(), contaPara100: triplo, trofeu: triplo, alerta: texto.nullable(),
-  progresso: z.strictObject({ meta: z.number().positive(), total: z.number().positive().nullable(), peso: z.number().positive(), unidade: z.string() }).nullable(),
+  progresso: z.strictObject({ meta: z.number().positive(), total: z.number().positive().nullable(), peso: z.number().positive().nullable(), unidade: z.string() }).nullable(),
   soUltimate: z.boolean(), spoiler: z.number().int().min(0).max(2),
   fontes: z.array(citacao).min(1), confianca, divergencias: z.array(texto), verificadoEm: data,
 });

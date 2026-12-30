@@ -45,7 +45,8 @@
     "id": "c1-charutos-mandy",
     "nome": "Charutos Macizo da Mandy",
     "categoria": "itens-unicos",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "A caixa fica no gramado da casa da Mandy. Pegue antes de ir embora."
     ],
@@ -133,7 +134,8 @@
     "id": "c1-reparos-casa",
     "nome": "Reparos na casa",
     "categoria": "atividades",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Na casa do Jason, faça os reparos: degraus, telhado, grade da sacada e parede do quarto. Há também a pintura da parede."
     ],
@@ -184,7 +186,8 @@
     "id": "c1-tarefa-compras",
     "nome": "Tarefa: compras de mercado",
     "categoria": "atividades",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Faça a tarefa Pick Up Groceries. Ela tem ícone de ampulheta: expira."
     ],
@@ -229,7 +232,8 @@
     "id": "c1-tarefa-flores",
     "nome": "Tarefa: flores",
     "categoria": "atividades",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Faça a tarefa Buy Flowers. Ela tem ícone de ampulheta: expira."
     ],
@@ -274,7 +278,8 @@
     "id": "c1-tarefa-cabelo",
     "nome": "Tarefa: corte de cabelo",
     "categoria": "atividades",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Faça a tarefa Get the Chop. Ela tem ícone de ampulheta: expira."
     ],
@@ -319,7 +324,8 @@
     "id": "c1-roupas-lucia",
     "nome": "Tarefa: roupas da Lucia",
     "categoria": "roupas",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Faça a tarefa Get Lucia's Clothes: encontre a Andy e pegue as roupas no porta-malas."
     ],
@@ -364,7 +370,8 @@
     "id": "c1-colar",
     "nome": "Colar da The Siren's Chest",
     "categoria": "roupas",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Loja The Siren's Chest, no sudoeste de Key Lento. Custa US$ 475."
     ],
@@ -419,7 +426,8 @@
     "id": "c1-drogas-perdidas",
     "nome": "Find the Lost Drugs (4 pacotes)",
     "categoria": "dinheiro",
-    "regiao": "Mariana County",
+    "regiao": "Leonida Keys",
+    "local": "Mariana County",
     "comoChegar": [
       "Atenda a ligação e siga as quatro buscas no pântano.",
       "Venda tudo ao Donnie, que paga mais que o Brian."
@@ -468,7 +476,8 @@
     "id": "c1-vender-donnie",
     "nome": "Vender drogas ao Donnie",
     "categoria": "dinheiro",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Leve o que encontrar ao Donnie: ele paga mais que o Brian e para de comprar ainda neste capítulo."
     ],
@@ -515,7 +524,8 @@
     "id": "c1-clock-in",
     "nome": "Clock In: carona para a Lucia",
     "categoria": "missoes-secundarias",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Ofereça à Lucia uma carona até o Community Center."
     ],
@@ -548,7 +558,8 @@
     "id": "c1-oculos-iate",
     "nome": "Óculos de sol da Lucia",
     "categoria": "roupas",
-    "regiao": "Iate da missão Day Release",
+    "regiao": "Não informada",
+    "local": "Iate da missão Day Release",
     "comoChegar": [
       "No convés do meio, fale com o casal perto da escada antes de seguir o objetivo."
     ],
@@ -597,7 +608,8 @@
     "id": "c1-clock-out",
     "nome": "Clock Out: buscar a Lucia no trabalho",
     "categoria": "missoes-secundarias",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Aceite a ligação e chegue ao Key Lento Community Center antes das 16h. Recusar ou atrasar faz perder."
     ],
@@ -642,7 +654,8 @@
     "id": "c1-ring-the-bell",
     "nome": "Ring the Bell!: noite com o Cal",
     "categoria": "missoes-secundarias",
-    "regiao": "Bar Rusty Anchor",
+    "regiao": "Leonida Keys",
+    "local": "Bar Rusty Anchor",
     "comoChegar": [
       "Responda à mensagem, vá ao Rusty Anchor e leve o Cal para casa.",
       "Espere a mensagem dele no dia seguinte e pegue a camiseta grátis no balcão de produtos do bar."
@@ -699,7 +712,8 @@
     "id": "c1-revolver-hl38",
     "nome": "Revólver H&L .38 do Donnie",
     "categoria": "armas",
-    "regiao": "Trailer do Donnie",
+    "regiao": "Leonida Keys",
+    "local": "Trailer do Donnie",
     "comoChegar": [
       "Abra o porta-malas do carro vermelho e pegue a arma (L1 no PS5, LB no Xbox)."
     ],
@@ -748,7 +762,8 @@
     "id": "c1-oculos-aviador",
     "nome": "Óculos aviador do Donnie",
     "categoria": "roupas",
-    "regiao": "Trailer do Donnie",
+    "regiao": "Leonida Keys",
+    "local": "Trailer do Donnie",
     "comoChegar": [
       "No banheiro do trailer, ao lado da pia (triângulo no PS5, Y no Xbox). Depois, equipe pelo guarda-roupa da casa antes de Tourist Trap."
     ],
@@ -797,7 +812,7 @@
     "id": "c1-save-manual",
     "nome": "Criar um save manual separado",
     "categoria": "preparacao",
-    "regiao": "Qualquer lugar",
+    "regiao": "Leonida inteira",
     "comoChegar": [
       "No menu, salve em um espaço que você não vá sobrescrever. O jogo não permite repetir missões, então este é o único jeito de voltar."
     ],
@@ -838,7 +853,8 @@
     "id": "c1-meditacao-sacada",
     "nome": "Meditação com a Lucia na sacada",
     "categoria": "missoes-secundarias",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Não aparece no mapa. Fale com a Lucia na cozinha e siga até a sacada.",
       "Mire nela com L2 (LT) e aceite com X (A)."
@@ -891,7 +907,8 @@
     "id": "c1-rum-shirley",
     "nome": "Get Shirley's Rum",
     "categoria": "missoes-secundarias",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Fale com a vizinha Shirley, na Peach Palm Drive.",
       "Compre ou pegue o Salty Squid Rum na loja Three Sheets e leve para ela."
@@ -941,7 +958,8 @@
     "id": "c1-scooter-shirley",
     "nome": "Steal the Scooter",
     "categoria": "missoes-secundarias",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Espere o segundo pedido da Shirley e pegue a scooter da vizinha Peggy."
     ],
@@ -988,7 +1006,8 @@
     "id": "c1-revista-lethal",
     "nome": "Lethal By Design",
     "categoria": "colecionaveis",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Na casa do Jason, na mesa da sala. É preciso ler."
     ],
@@ -1032,7 +1051,8 @@
     "id": "c1-revista-body-copy",
     "nome": "Body Copy",
     "categoria": "colecionaveis",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Na casa do Jason, no deque dos fundos, perto dos aparelhos de ginástica. É preciso ler."
     ],
@@ -1075,7 +1095,8 @@
     "id": "c1-revista-off-the-hook",
     "nome": "Off the Hook",
     "categoria": "colecionaveis",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "No depósito de ferramentas embaixo da casa do Jason. É preciso ler."
     ],
@@ -1116,7 +1137,8 @@
     "id": "c1-revista-ashes",
     "nome": "Ashes of Glory",
     "categoria": "colecionaveis",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Na casa do Jason, na mesa ao lado da cama. É preciso ler."
     ],
@@ -1155,7 +1177,8 @@
     "id": "c1-revista-orca",
     "nome": "Orca: A Whole Different Animal",
     "categoria": "colecionaveis",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Na casa do Jason, na mesa perto da janela leste. É preciso ler."
     ],
@@ -1194,7 +1217,8 @@
     "id": "c1-drogas-barco",
     "nome": "Donnie's Lost Drugs (barco afundado)",
     "categoria": "dinheiro",
-    "regiao": "Corsair Key",
+    "regiao": "Leonida Keys",
+    "local": "Corsair Key",
     "comoChegar": [
       "Mergulhe até o barco afundado perto de Corsair Key, pegue a bolsa e venda ao Brian."
     ],
@@ -1237,7 +1261,8 @@
     "id": "c1-papagaios-three-sheets",
     "nome": "Esconderijo dos papagaios",
     "categoria": "easter-eggs",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Atrás da loja Three Sheets, passe pela cerca quebrada até as gaiolas e fale com a arara vermelha.",
       "O dinheiro está na ventilação, perto do gerador."
@@ -1277,7 +1302,8 @@
     "id": "c1-bazar-quintal",
     "nome": "Bazar de quintal em Key Lento",
     "categoria": "roupas",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Venda de quintal em uma casa de Key Lento, com camiseta, óculos roxos, tênis e um jacaré decorativo."
     ],
@@ -1312,7 +1338,8 @@
     "id": "c1-vender-brian",
     "nome": "Vender o que sobrou ao Brian",
     "categoria": "dinheiro",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Leve drogas e bolsas restantes ao depósito do Brian. Ele só compra neste capítulo."
     ],
@@ -1349,7 +1376,8 @@
     "id": "c1-family-savings",
     "nome": "Depositar US$ 5.000 na Family Savings",
     "categoria": "dinheiro",
-    "regiao": "Celular (app BuckMe)",
+    "regiao": "Leonida inteira",
+    "local": "Celular (app BuckMe)",
     "comoChegar": [
       "Tire antes o dinheiro guardado sob o piso do quarto do Jason.",
       "Deposite até US$ 5.000 na Family Savings, pelo BuckMe. Não dá para sacar depois."
@@ -1395,7 +1423,8 @@
     "id": "c1-gastar-dinheiro",
     "nome": "Gastar o dinheiro que sobrar",
     "categoria": "dinheiro",
-    "regiao": "Ammu-Nation e tatuadores",
+    "regiao": "Leonida inteira",
+    "local": "Ammu-Nation e tatuadores",
     "comoChegar": [
       "Depois do depósito, gaste em armas e tatuagens, que continuam com você. Dinheiro no bolso, na conta BuckMe e sob o piso é apagado."
     ],
@@ -1434,7 +1463,8 @@
     "id": "c1-nao-tunar-ganado",
     "nome": "Não gastar no carro inicial",
     "categoria": "preparacao",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Evite pintura e motor no Vapid Ganado. O carro e as melhorias não passam para o capítulo 2."
     ],
@@ -1475,7 +1505,8 @@
     "id": "c1-ultimate-veiculos",
     "nome": "Veículos da Ultimate Edition",
     "categoria": "veiculos",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Dinka Enduro e caiaque Crest: na casa do Jason.",
       "Ganado Retro Build: grátis na Coastal Auto Care, em Pro Builds."
@@ -1572,7 +1603,8 @@
     "id": "c1-foto-estante",
     "nome": "Fotografia na estante",
     "categoria": "itens-unicos",
-    "regiao": "Key Lento",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
     "comoChegar": [
       "Na estante perto da porta de entrada da casa do Jason."
     ],

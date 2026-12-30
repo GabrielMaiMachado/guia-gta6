@@ -1,0 +1,461 @@
+[
+  {
+    "id": "c3-corrida-yago",
+    "nome": "Race Against Yago",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "É a terceira missão do Yago, com o Jason. Largue o resto quando ela surgir no mapa."
+    ],
+    "desde": "Alguns dias depois de Bumper to Bumper",
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-yago",
+      "texto": "Tem ampulheta. Faça assim que aparecer."
+    },
+    "depois": null,
+    "recompensa": "Até US$ 3.800",
+    "contaPara100": "nao",
+    "trofeu": "divergente",
+    "alerta": "Pode encerrar a linha do Yago e atrapalhar o troféu Strangers & Freaks. É a missão secundária mais arriscada do jogo.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Se perder: GTA Playbook diz que a última missão do Yago ainda aparece; Game-Checklists e TinyBreak dizem que a linha trava."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-pistola-monty",
+    "nome": "Pistola do Monty",
+    "categoria": "armas",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Está na sala de fotos."
+    ],
+    "desde": "The Missing Link",
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-missing-link",
+      "texto": "Durante The Missing Link, antes de sair da sala de fotos."
+    },
+    "depois": "GTA Playbook diz que depois ela fica perto da piscina do jacaré.",
+    "recompensa": "Pistola única",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Se perder: Game-Checklists diz que some; GTA Playbook e GTABoom (citado pelo GTA VI Master) dizem que reaparece perto de uma piscina.",
+      "Nome: aparece como 1922 ou 1992, conforme o guia."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-bolsa-boobie",
+    "nome": "Bolsa vermelha do Boobie",
+    "categoria": "dinheiro",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Na primeira sala, na ponta da mesa."
+    ],
+    "desde": "Bricked Up",
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-bricked-up",
+      "texto": "Durante Bricked Up, antes de sair do apartamento."
+    },
+    "depois": null,
+    "recompensa": "US$ 3.500",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-growler-rosa",
+    "nome": "Pfister Growler rosa grátis",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "No apartamento de Bayside, use o notebook. Senha: Muffins-Queen-15.",
+      "A mensagem traz o código da garagem em La Perle: 92665.",
+      "Tire o carro de lá e guarde em uma garagem sua."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": null,
+    "recompensa": "Pfister Growler rosa",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-murais-1010",
+    "nome": "Murais 1010 e o Cheetah grátis",
+    "categoria": "easter-eggs",
+    "regiao": "Vice City e arredores",
+    "local": "Vice City e Ocean Beach",
+    "comoChegar": [
+      "Abra a postagem no Snapmatic antes de fotografar.",
+      "Depois, fotografe os cinco murais."
+    ],
+    "desde": "Postagem no Snapmatic logo depois de Dealer's Choice",
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": null,
+    "recompensa": "Grotti Cheetah grátis",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Prazo: Game-Checklists diz que a postagem expira; GTA Playbook diz que pode reaparecer por sorte no capítulo 4.",
+      "Vicepedium diz para usar o app Câmera, não o WAiNK."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-halifax-estatua",
+    "nome": "Entregar a estátua ao Halifax",
+    "categoria": "itens-unicos",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Conclua Dubious Provenance e entregue a estátua ao Halifax. Se recusou antes, ligue de volta ainda neste capítulo."
+    ],
+    "desde": "Dubious Provenance",
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": null,
+    "recompensa": "Relógio Crowex-Octaine e um '32 Hustler",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O relógio é citado pelo FinalBoss e o carro pelo GTA Playbook."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-kalinga-gil",
+    "nome": "Kalinga .50 do Gil",
+    "categoria": "armas",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Faça o treino opcional no cofre da Nicole e acerte uma vez sem erros."
+    ],
+    "desde": "Safe Word",
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": null,
+    "recompensa": "Pistola Kalinga .50 e US$ 1.500",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-revistas-bayside",
+    "nome": "Duas revistas do apartamento",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Bayside",
+    "comoChegar": [
+      "Uma fica ao lado da banheira.",
+      "A outra, na mesa de centro perto da TV."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": "Dois guias dizem que as cópias das casas reaparecem em outros lugares.",
+    "recompensa": "Contam na lista de revistas, livros e quadrinhos",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "finalboss",
+        "url": "https://finalboss.io/gta-6-missables"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-carros-y-hotel",
+    "nome": "Carros na entrada do Y Hotel",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Pegue os que quiser ainda neste capítulo. Depois não dá mais para roubá-los."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": null,
+    "recompensa": "Carros para vender ou guardar",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-personagens-opcionais",
+    "nome": "Missões opcionais de personagens",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "As citadas são Get Your Wheels, Buddy?, Bumper to Bumper, Mall Rats, Brother to Brother e Randy's Wish List."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Por garantia, antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": null,
+    "recompensa": "Contam como tarefas opcionais",
+    "contaPara100": "divergente",
+    "trofeu": "divergente",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "TinyBreak diz que expiram. GTA VI Master diz que as linhas de Strangers & Freaks sem ampulheta podem ser feitas depois da história."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c3-save-manual",
+    "nome": "Criar um save manual separado",
+    "categoria": "preparacao",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Salve em um espaço que você não vá sobrescrever. O jogo não permite repetir missões."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c3-fim",
+      "texto": "Antes de [[a última missão do capítulo 3|The Cartel Heist]]."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Faça este por último, depois de marcar o resto da lista.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

@@ -176,30 +176,286 @@
   },
   {
     "numero": 2,
-    "disponivel": false,
-    "pontoSemVolta": null,
-    "perde": [],
-    "depois": []
+    "disponivel": true,
+    "pontoSemVolta": {
+      "missao": "[[a última missão do capítulo 2|Checking Out]]",
+      "texto": "Ao começar, você deixa o motel de vez e segue para o capítulo 3.",
+      "dica": "O jogo só libera depois das outras missões principais e com US$ 15.000.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/missables/"
+        },
+        {
+          "fonte": "gtavimaster",
+          "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+        },
+        {
+          "fonte": "lootmapped",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ]
+    },
+    "perde": [
+      {
+        "texto": "O motel como casa, com guarda-roupa e o que ficou guardado.",
+        "fontes": [
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          },
+          {
+            "fonte": "lootmapped",
+            "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+          },
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Trabalhos com ampulheta ainda abertos.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ],
+    "depois": [
+      {
+        "texto": "Dinheiro, carros e garagens passam para o próximo capítulo.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "finalboss",
+            "url": "https://finalboss.io/gta-6-missables"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Missões do Billy continuam no capítulo 3. FinalBoss recomenda terminar antes.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "gamechecklists",
+            "url": "https://game-checklists.com/gta6/guides/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ]
   },
   {
     "numero": 3,
-    "disponivel": false,
-    "pontoSemVolta": null,
-    "perde": [],
-    "depois": []
+    "disponivel": true,
+    "pontoSemVolta": {
+      "missao": "[[a última missão do capítulo 3|The Cartel Heist]]",
+      "texto": "Ao aceitar, você encerra a exploração livre deste capítulo.",
+      "dica": "O jogo oferece Go Now ou Hang Out. Escolha Hang Out para continuar explorando.",
+      "fontes": [
+        {
+          "fonte": "gtavimaster",
+          "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "fonte": "tinybreak",
+          "url": "https://tinybreakgames.com/gta-6/missables/"
+        }
+      ]
+    },
+    "perde": [
+      {
+        "texto": "O apartamento de Bayside e o que há dentro dele.",
+        "fontes": [
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          },
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "O segundo contato com o Halifax.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "gamechecklists",
+            "url": "https://game-checklists.com/gta6/guides/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ],
+    "depois": [
+      {
+        "texto": "Dinheiro, carros e armas ficam com você.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "outputlag",
+            "url": "https://outputlag.com/guides/gta-6-missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ]
   },
   {
     "numero": 4,
-    "disponivel": false,
-    "pontoSemVolta": null,
-    "perde": [],
-    "depois": []
+    "disponivel": true,
+    "pontoSemVolta": {
+      "missao": "[[a missão que fecha o capítulo 4|Sunset]]",
+      "texto": "Começa pelo bilhete na recepção do Y Hotel e emenda várias missões, sem exploração livre.",
+      "dica": "Não leia o bilhete antes de terminar a lista. TinyBreak aponta uma missão posterior como limite; aqui vale o prazo mais seguro.",
+      "fontes": [
+        {
+          "fonte": "gtavimaster",
+          "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+        },
+        {
+          "fonte": "lootmapped",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        },
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/missables/"
+        },
+        {
+          "fonte": "gamechecklists",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        }
+      ]
+    },
+    "perde": [
+      {
+        "texto": "Trabalhos com ampulheta e o caso do Felipe, se ainda estiverem abertos.",
+        "fontes": [
+          {
+            "fonte": "gtavimaster",
+            "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+          },
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ],
+    "depois": [
+      {
+        "texto": "Dinheiro, armas e carros. O acesso ao banco pode ficar suspenso por um tempo.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "outputlag",
+            "url": "https://outputlag.com/guides/gta-6-missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "As caixas-fortes, liberadas neste capítulo, não são perdíveis.",
+        "fontes": [
+          {
+            "fonte": "gamechecklists",
+            "url": "https://game-checklists.com/gta6/guides/missables/"
+          },
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ]
   },
   {
     "numero": 5,
-    "disponivel": false,
-    "pontoSemVolta": null,
-    "perde": [],
-    "depois": []
+    "disponivel": true,
+    "pontoSemVolta": {
+      "missao": "[[a reta de encerramento|Protective Custody]]",
+      "texto": "Depois de pagar uma taxa, o jogo pergunta Proceed ou Postpone.",
+      "dica": "Proceed vai direto até os créditos.",
+      "fontes": [
+        {
+          "fonte": "lootmapped",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        },
+        {
+          "fonte": "gtavimaster",
+          "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+        },
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/missables/"
+        }
+      ]
+    },
+    "perde": [
+      {
+        "texto": "Nada de forma definitiva: depois dos créditos, você volta ao ponto anterior à escolha.",
+        "fontes": [
+          {
+            "fonte": "lootmapped",
+            "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+          },
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ],
+    "depois": [
+      {
+        "texto": "Colecionáveis, atividades e requisitos dos 100%.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "lootmapped",
+            "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ]
   }
 ]

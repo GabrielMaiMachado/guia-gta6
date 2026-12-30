@@ -9,19 +9,19 @@
     "id": "preparacao",
     "nome": "Preparação",
     "status": "parcial",
-    "obs": "Só capítulo 1."
+    "obs": "Itens perdíveis dos capítulos 1 a 5."
   },
   {
     "id": "missoes-secundarias",
     "nome": "Missões secundárias",
     "status": "parcial",
-    "obs": "Só as perdíveis do capítulo 1."
+    "obs": "Só as perdíveis dos capítulos 1 a 5."
   },
   {
     "id": "atividades",
     "nome": "Atividades",
     "status": "parcial",
-    "obs": "Só as perdíveis do capítulo 1."
+    "obs": "Só as perdíveis dos capítulos 1 a 5."
   },
   {
     "id": "colecionaveis",
@@ -39,19 +39,19 @@
     "id": "roupas",
     "nome": "Roupas e acessórios",
     "status": "parcial",
-    "obs": "Só capítulo 1."
+    "obs": "Itens perdíveis dos capítulos 1 a 5."
   },
   {
     "id": "itens-unicos",
     "nome": "Itens únicos",
     "status": "parcial",
-    "obs": "Só capítulo 1."
+    "obs": "Itens perdíveis dos capítulos 1 a 5."
   },
   {
     "id": "dinheiro",
     "nome": "Dinheiro, cofres e tesouros",
     "status": "parcial",
-    "obs": "Só capítulo 1."
+    "obs": "Itens perdíveis dos capítulos 1 a 5."
   },
   {
     "id": "veiculos",
