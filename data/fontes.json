@@ -1,0 +1,116 @@
+[
+  {
+    "id": "gtaplaybook",
+    "nome": "GTA Playbook",
+    "dominio": "gtaplaybook.com",
+    "citaFontes": []
+  },
+  {
+    "id": "screenrant",
+    "nome": "Screen Rant",
+    "dominio": "screenrant.com",
+    "citaFontes": []
+  },
+  {
+    "id": "beebom",
+    "nome": "Beebom",
+    "dominio": "beebom.com",
+    "citaFontes": []
+  },
+  {
+    "id": "tinybreak",
+    "nome": "TinyBreak Games",
+    "dominio": "tinybreakgames.com",
+    "citaFontes": []
+  },
+  {
+    "id": "lootmapped",
+    "nome": "LootMapped",
+    "dominio": "lootmapped.com",
+    "citaFontes": []
+  },
+  {
+    "id": "gamechecklists",
+    "nome": "Game-Checklists",
+    "dominio": "game-checklists.com",
+    "citaFontes": []
+  },
+  {
+    "id": "outputlag",
+    "nome": "Output Lag",
+    "dominio": "outputlag.com",
+    "citaFontes": []
+  },
+  {
+    "id": "powerpyx",
+    "nome": "PowerPyx",
+    "dominio": "powerpyx.com",
+    "citaFontes": []
+  },
+  {
+    "id": "keengamer",
+    "nome": "KeenGamer",
+    "dominio": "keengamer.com",
+    "citaFontes": []
+  },
+  {
+    "id": "visitleonida",
+    "nome": "Visit Leonida",
+    "dominio": "visitleonida.app",
+    "citaFontes": [
+      "keengamer",
+      "beebom",
+      "gamesgg"
+    ]
+  },
+  {
+    "id": "gtamedia",
+    "nome": "GTA.media",
+    "dominio": "gta.media",
+    "citaFontes": [
+      "powerpyx"
+    ]
+  },
+  {
+    "id": "mgn",
+    "nome": "Vi.ki / MGN",
+    "dominio": "gta6.mgn.gg",
+    "citaFontes": [
+      "powerpyx"
+    ]
+  },
+  {
+    "id": "gtatop",
+    "nome": "GTA Top",
+    "dominio": "gta-top.com",
+    "citaFontes": [
+      "powerpyx",
+      "keengamer",
+      "outputlag"
+    ]
+  },
+  {
+    "id": "gtavimaster",
+    "nome": "GTA VI Master",
+    "dominio": "gtavimaster.io",
+    "citaFontes": [
+      "powerpyx",
+      "stealthy"
+    ]
+  },
+  {
+    "id": "stealthy",
+    "nome": "Stealthy Gaming",
+    "dominio": "stealthygaming.com",
+    "citaFontes": [
+      "powerpyx",
+      "outputlag"
+    ]
+  },
+  {
+    "id": "gamesgg",
+    "nome": "games.gg",
+    "dominio": "games.gg",
+    "citaFontes": []
+  }
+]

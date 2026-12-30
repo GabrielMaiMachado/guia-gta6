@@ -1,0 +1,86 @@
+[
+  {
+    "id": "requisitos-100",
+    "nome": "Requisitos dos 100%",
+    "status": "completo",
+    "obs": "Os 35 requisitos. Faltam as listas detalhadas de cada um."
+  },
+  {
+    "id": "preparacao",
+    "nome": "Preparação",
+    "status": "parcial",
+    "obs": "Só capítulo 1."
+  },
+  {
+    "id": "missoes-secundarias",
+    "nome": "Missões secundárias",
+    "status": "parcial",
+    "obs": "Só as perdíveis do capítulo 1."
+  },
+  {
+    "id": "atividades",
+    "nome": "Atividades",
+    "status": "parcial",
+    "obs": "Só as perdíveis do capítulo 1."
+  },
+  {
+    "id": "colecionaveis",
+    "nome": "Colecionáveis",
+    "status": "parcial",
+    "obs": "Só as revistas da casa inicial. Faltam as listas por região."
+  },
+  {
+    "id": "armas",
+    "nome": "Armas únicas",
+    "status": "parcial",
+    "obs": "Só a arma perdível do capítulo 1. Há outras, ainda sem segunda fonte independente."
+  },
+  {
+    "id": "roupas",
+    "nome": "Roupas e acessórios",
+    "status": "parcial",
+    "obs": "Só capítulo 1."
+  },
+  {
+    "id": "itens-unicos",
+    "nome": "Itens únicos",
+    "status": "parcial",
+    "obs": "Só capítulo 1."
+  },
+  {
+    "id": "dinheiro",
+    "nome": "Dinheiro, cofres e tesouros",
+    "status": "parcial",
+    "obs": "Só capítulo 1."
+  },
+  {
+    "id": "veiculos",
+    "nome": "Veículos raros e grátis",
+    "status": "parcial",
+    "obs": "Só os da Ultimate Edition. Há outros, ainda sem segunda fonte independente."
+  },
+  {
+    "id": "easter-eggs",
+    "nome": "Easter eggs",
+    "status": "parcial",
+    "obs": "Só um do capítulo 1."
+  },
+  {
+    "id": "imoveis",
+    "nome": "Imóveis, garagens e lojas",
+    "status": "falta",
+    "obs": "Ainda não pesquisado."
+  },
+  {
+    "id": "trofeus",
+    "nome": "Troféus",
+    "status": "falta",
+    "obs": "Lista de 55 troféus a conferir."
+  },
+  {
+    "id": "cheats",
+    "nome": "Dicas e cheats",
+    "status": "falta",
+    "obs": "Já se sabe que cheats desativam troféus na sessão. Não use no save principal."
+  }
+]

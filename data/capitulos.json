@@ -1,0 +1,205 @@
+[
+  {
+    "numero": 1,
+    "disponivel": true,
+    "pontoSemVolta": {
+      "missao": "Tourist Trap",
+      "texto": "Ao iniciar Tourist Trap, o jogo segue direto até o capítulo 2, sem exploração livre no meio.",
+      "dica": "Ela vem logo depois de Recalibration. Um guia avisa que o marcador no mapa se chama Take Up Mattia's Offer.",
+      "fontes": [
+        {
+          "fonte": "gtaplaybook",
+          "url": "https://gtaplaybook.com/gta6/missables/"
+        },
+        {
+          "fonte": "tinybreak",
+          "url": "https://tinybreakgames.com/gta-6/missables/"
+        },
+        {
+          "fonte": "outputlag",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        }
+      ]
+    },
+    "perde": [
+      {
+        "texto": "Acesso à casa inicial e ao que ficou nela.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Todo o dinheiro fora da Family Savings.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          },
+          {
+            "fonte": "outputlag",
+            "url": "https://outputlag.com/guides/gta-6-missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Carros guardados na casa, inclusive os da Ultimate Edition.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          },
+          {
+            "fonte": "gamechecklists",
+            "url": "https://game-checklists.com/gta6/guides/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Favores da Shirley e tarefas com ampulheta.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          },
+          {
+            "fonte": "lootmapped",
+            "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      }
+    ],
+    "depois": [
+      {
+        "texto": "Armas únicas e armas compradas: ficam no armário da Ammu-Nation.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "gamechecklists",
+            "url": "https://game-checklists.com/gta6/guides/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Tatuagens.",
+        "fontes": [
+          {
+            "fonte": "gtaplaybook",
+            "url": "https://gtaplaybook.com/gta6/missables/"
+          },
+          {
+            "fonte": "gamechecklists",
+            "url": "https://game-checklists.com/gta6/guides/missables/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Mergulhos do Kenton: pausam e voltam mais tarde.",
+        "fontes": [
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          },
+          {
+            "fonte": "gamechecklists",
+            "url": "https://game-checklists.com/gta6/guides/missables/"
+          },
+          {
+            "fonte": "mgn",
+            "url": "https://gta6.mgn.gg/missables"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Esconderijos dos Kingfishers e pescaria do Cal: voltam mais tarde.",
+        "fontes": [
+          {
+            "fonte": "mgn",
+            "url": "https://gta6.mgn.gg/missables"
+          },
+          {
+            "fonte": "visitleonida",
+            "url": "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
+          }
+        ],
+        "confianca": "confirmado"
+      },
+      {
+        "texto": "Missões do Kirk: voltam mais tarde.",
+        "fontes": [
+          {
+            "fonte": "tinybreak",
+            "url": "https://tinybreakgames.com/gta-6/missables/"
+          }
+        ],
+        "confianca": "nao-confirmado"
+      },
+      {
+        "texto": "Cartas já encontradas continuam registradas.",
+        "fontes": [
+          {
+            "fonte": "outputlag",
+            "url": "https://outputlag.com/guides/gta-6-missables/"
+          }
+        ],
+        "confianca": "nao-confirmado"
+      }
+    ]
+  },
+  {
+    "numero": 2,
+    "disponivel": false,
+    "pontoSemVolta": null,
+    "perde": [],
+    "depois": []
+  },
+  {
+    "numero": 3,
+    "disponivel": false,
+    "pontoSemVolta": null,
+    "perde": [],
+    "depois": []
+  },
+  {
+    "numero": 4,
+    "disponivel": false,
+    "pontoSemVolta": null,
+    "perde": [],
+    "depois": []
+  },
+  {
+    "numero": 5,
+    "disponivel": false,
+    "pontoSemVolta": null,
+    "perde": [],
+    "depois": []
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "c1-gone-fishing",
+    "capitulo": 1,
+    "ordem": 1,
+    "titulo": "Durante Gone Fishing",
+    "semVolta": false
+  },
+  {
+    "id": "c1-pipework",
+    "capitulo": 1,
+    "ordem": 2,
+    "titulo": "Logo depois de Pipework",
+    "semVolta": false
+  },
+  {
+    "id": "c1-hey-arnold",
+    "capitulo": 1,
+    "ordem": 3,
+    "titulo": "Antes de Hey Arnold!",
+    "semVolta": false
+  },
+  {
+    "id": "c1-preparar-casa",
+    "capitulo": 1,
+    "ordem": 4,
+    "titulo": "Antes de [[ir buscar a Lucia|Coming Home]]",
+    "semVolta": false
+  },
+  {
+    "id": "c1-clear-skies",
+    "capitulo": 1,
+    "ordem": 5,
+    "titulo": "Antes de Clear Skies",
+    "semVolta": false
+  },
+  {
+    "id": "c1-day-release",
+    "capitulo": 1,
+    "ordem": 6,
+    "titulo": "Até o fim de Day Release",
+    "semVolta": false
+  },
+  {
+    "id": "c1-swamped",
+    "capitulo": 1,
+    "ordem": 7,
+    "titulo": "Antes de Swamped",
+    "semVolta": false
+  },
+  {
+    "id": "c1-trailer-donnie",
+    "capitulo": 1,
+    "ordem": 8,
+    "titulo": "Durante [[a missão no trailer do Donnie|Don Gone]]",
+    "semVolta": false
+  },
+  {
+    "id": "c1-tourist-trap",
+    "capitulo": 1,
+    "ordem": 9,
+    "titulo": "Antes de Tourist Trap",
+    "semVolta": true
+  },
+  {
+    "id": "c1-sequencia-final",
+    "capitulo": 1,
+    "ordem": 10,
+    "titulo": "Já dentro da sequência final",
+    "semVolta": false
+  }
+]

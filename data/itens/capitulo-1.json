@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "c1-dinheiro-trailer",
+    "nome": "Dinheiro no trailer",
+    "categoria": "dinheiro",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Um objetivo opcional aponta para o trailer; procure antes de seguir para o hidroavião.",
+      "O dinheiro está em uma mesa, no fundo. Entre com cuidado: há um inimigo lá dentro."
+    ],
+    "desde": "Gone Fishing",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-gone-fishing",
+      "texto": "Durante Gone Fishing, antes de voltar ao hidroavião."
+    },
+    "depois": null,
+    "recompensa": "Dinheiro (valor não informado pelas fontes)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "visitleonida",
+        "url": "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-charutos-mandy",
+    "nome": "Charutos Macizo da Mandy",
+    "categoria": "itens-unicos",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "A caixa fica no gramado da casa da Mandy. Pegue antes de ir embora."
+    ],
+    "desde": "Fim de Pipework",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-pipework",
+      "texto": "Pegue logo ao terminar Pipework."
+    },
+    "depois": null,
+    "recompensa": "3 charutos Macizo",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtatop",
+        "url": "https://gta-top.com/en/gta-6/missables"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Prazo: LootMapped diz até o fim do capítulo 1; Game-Checklists relata que a caixa não volta se você sair.",
+      "Quantidade: GTA Top fala em duas caixas, uma delas na rua; as demais citam só a do gramado."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-decisao-hey-arnold",
+    "nome": "Decisão que vale dinheiro",
+    "categoria": "dinheiro",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "A missão tem uma escolha permanente.",
+      "Opção que paga: [[toque só na hora da escolha|deixar o Arnold ir embora, no fim do píer]]."
+    ],
+    "desde": "Hey Arnold!",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-hey-arnold",
+      "texto": "Faça um save manual antes de começar Hey Arnold!."
+    },
+    "depois": null,
+    "recompensa": "US$ 10.000, pagos bem mais tarde",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 2,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "O valor aparece só no GTA Playbook. Output Lag confirma apenas que a escolha é permanente."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-reparos-casa",
+    "nome": "Reparos na casa",
+    "categoria": "atividades",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Na casa do Jason, faça os reparos: degraus, telhado, grade da sacada e parede do quarto. Há também a pintura da parede."
+    ],
+    "desde": "Depois de Feng Shui",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-preparar-casa",
+      "texto": "Antes de [[ir buscar a Lucia|Coming Home]]."
+    },
+    "depois": null,
+    "recompensa": "Melhora a relação com a Lucia (de graça)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Quantidade: GTA Playbook e Game-Checklists listam quatro reparos; Screen Rant e TinyBreak contam cinco, com a pintura."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-tarefa-compras",
+    "nome": "Tarefa: compras de mercado",
+    "categoria": "atividades",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Faça a tarefa Pick Up Groceries. Ela tem ícone de ampulheta: expira."
+    ],
+    "desde": "Depois de Feng Shui",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-preparar-casa",
+      "texto": "Antes de [[ir buscar a Lucia|Coming Home]]."
+    },
+    "depois": null,
+    "recompensa": "Melhora a relação com a Lucia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-tarefa-flores",
+    "nome": "Tarefa: flores",
+    "categoria": "atividades",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Faça a tarefa Buy Flowers. Ela tem ícone de ampulheta: expira."
+    ],
+    "desde": "Depois de Feng Shui",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-preparar-casa",
+      "texto": "Antes de [[ir buscar a Lucia|Coming Home]]."
+    },
+    "depois": null,
+    "recompensa": "Melhora a relação com a Lucia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-tarefa-cabelo",
+    "nome": "Tarefa: corte de cabelo",
+    "categoria": "atividades",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Faça a tarefa Get the Chop. Ela tem ícone de ampulheta: expira."
+    ],
+    "desde": "Depois de Feng Shui",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-preparar-casa",
+      "texto": "Antes de [[ir buscar a Lucia|Coming Home]]."
+    },
+    "depois": null,
+    "recompensa": "Melhora a relação com a Lucia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-roupas-lucia",
+    "nome": "Tarefa: roupas da Lucia",
+    "categoria": "roupas",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Faça a tarefa Get Lucia's Clothes: encontre a Andy e pegue as roupas no porta-malas."
+    ],
+    "desde": "Depois de Feng Shui",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-preparar-casa",
+      "texto": "Antes de [[ir buscar a Lucia|Coming Home]]."
+    },
+    "depois": null,
+    "recompensa": "Melhora a relação com a Lucia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "visitleonida",
+        "url": "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-colar",
+    "nome": "Colar da The Siren's Chest",
+    "categoria": "roupas",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Loja The Siren's Chest, no sudoeste de Key Lento. Custa US$ 475."
+    ],
+    "desde": "Depois de Feng Shui",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-preparar-casa",
+      "texto": "Compre cedo: leva alguns dias. Conclua antes de [[ir buscar a Lucia|Coming Home]]."
+    },
+    "depois": null,
+    "recompensa": "Melhora a relação com a Lucia. Dois guias dizem que também ajuda mais adiante.",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Prazo: Game-Checklists aceita até Tourist Trap; Screen Rant e GTA Playbook dão o prazo mais curto, usado aqui."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-drogas-perdidas",
+    "nome": "Find the Lost Drugs (4 pacotes)",
+    "categoria": "dinheiro",
+    "regiao": "Mariana County",
+    "comoChegar": [
+      "Atenda a ligação e siga as quatro buscas no pântano.",
+      "Venda tudo ao Donnie, que paga mais que o Brian."
+    ],
+    "desde": "Abre por volta de Clean Up After Donnie e Down to Earth",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-clear-skies",
+      "texto": "Por garantia, venda antes de Clear Skies."
+    },
+    "depois": null,
+    "recompensa": "US$ 3.400 com o Donnie; US$ 2.720 com o Brian",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Prazo do Donnie: GTA Playbook e Beebom dizem até Swamped; Game-Checklists relata que ele já para depois de Clear Skies.",
+      "O valor pago pelo Brian aparece só no Screen Rant."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-vender-donnie",
+    "nome": "Vender drogas ao Donnie",
+    "categoria": "dinheiro",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Leve o que encontrar ao Donnie: ele paga mais que o Brian e para de comprar ainda neste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-clear-skies",
+      "texto": "Por garantia, venda antes de Clear Skies."
+    },
+    "depois": "O Brian continua comprando até o fim do capítulo 1, por menos.",
+    "recompensa": "Preço melhor pelas drogas",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Prazo: a maioria diz até Swamped; Game-Checklists relata Clear Skies."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-clock-in",
+    "nome": "Clock In: carona para a Lucia",
+    "categoria": "missoes-secundarias",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Ofereça à Lucia uma carona até o Community Center."
+    ],
+    "desde": "Depois de Building a Life",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-day-release",
+      "texto": "Prazo exato não informado. Aceite assim que aparecer."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-oculos-iate",
+    "nome": "Óculos de sol da Lucia",
+    "categoria": "roupas",
+    "regiao": "Iate da missão Day Release",
+    "comoChegar": [
+      "No convés do meio, fale com o casal perto da escada antes de seguir o objetivo."
+    ],
+    "desde": "Day Release",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-day-release",
+      "texto": "Durante Day Release, antes de sair do iate."
+    },
+    "depois": null,
+    "recompensa": "Óculos de sol para a Lucia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-clock-out",
+    "nome": "Clock Out: buscar a Lucia no trabalho",
+    "categoria": "missoes-secundarias",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Aceite a ligação e chegue ao Key Lento Community Center antes das 16h. Recusar ou atrasar faz perder."
+    ],
+    "desde": "Depois de Day Release",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-swamped",
+      "texto": "No dia em que ela ligar, antes das 16h do jogo."
+    },
+    "depois": null,
+    "recompensa": "Melhora a relação com a Lucia; não paga dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-ring-the-bell",
+    "nome": "Ring the Bell!: noite com o Cal",
+    "categoria": "missoes-secundarias",
+    "regiao": "Bar Rusty Anchor",
+    "comoChegar": [
+      "Responda à mensagem, vá ao Rusty Anchor e leve o Cal para casa.",
+      "Espere a mensagem dele no dia seguinte e pegue a camiseta grátis no balcão de produtos do bar."
+    ],
+    "desde": "Mensagem do Cal depois de Day Release",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-swamped",
+      "texto": "Antes de começar Swamped."
+    },
+    "depois": null,
+    "recompensa": "Camiseta e boné do Rusty Anchor",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Prazo: Game-Checklists relata que ainda dá para começar depois de Swamped, até Tourist Trap. O prazo mais seguro é antes de Swamped.",
+      "Recompensa: algumas fontes citam só a camiseta."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-revolver-hl38",
+    "nome": "Revólver H&L .38 do Donnie",
+    "categoria": "armas",
+    "regiao": "Trailer do Donnie",
+    "comoChegar": [
+      "Abra o porta-malas do carro vermelho e pegue a arma (L1 no PS5, LB no Xbox)."
+    ],
+    "desde": "[[Missão no trailer do Donnie|Don Gone]]",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-trailer-donnie",
+      "texto": "Durante [[a missão no trailer do Donnie|Don Gone]]. Não termine a missão sem ela."
+    },
+    "depois": null,
+    "recompensa": "Variante única de revólver",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Nenhuma fonte encontrou outro jeito de conseguir esta arma.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-oculos-aviador",
+    "nome": "Óculos aviador do Donnie",
+    "categoria": "roupas",
+    "regiao": "Trailer do Donnie",
+    "comoChegar": [
+      "No banheiro do trailer, ao lado da pia (triângulo no PS5, Y no Xbox). Depois, equipe pelo guarda-roupa da casa antes de Tourist Trap."
+    ],
+    "desde": "[[Missão no trailer do Donnie|Don Gone]]",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-trailer-donnie",
+      "texto": "Durante [[a missão no trailer do Donnie|Don Gone]]. Pegue antes de sair do trailer."
+    },
+    "depois": null,
+    "recompensa": "Óculos aviador",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-save-manual",
+    "nome": "Criar um save manual separado",
+    "categoria": "preparacao",
+    "regiao": "Qualquer lugar",
+    "comoChegar": [
+      "No menu, salve em um espaço que você não vá sobrescrever. O jogo não permite repetir missões, então este é o único jeito de voltar."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de Tourist Trap. O ideal é antes de Recalibration."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Faça este por último, depois de marcar o resto da lista.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gtavimaster",
+        "url": "https://gtavimaster.io/guides/gta-6-missable-content/"
+      },
+      {
+        "fonte": "visitleonida",
+        "url": "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-meditacao-sacada",
+    "nome": "Meditação com a Lucia na sacada",
+    "categoria": "missoes-secundarias",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Não aparece no mapa. Fale com a Lucia na cozinha e siga até a sacada.",
+      "Mire nela com L2 (LT) e aceite com X (A)."
+    ],
+    "desde": "Manhã seguinte a Down to Earth",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Uma meditação. Um guia cita também aumento de Foco.",
+    "contaPara100": "nao",
+    "trofeu": "divergente",
+    "alerta": "Pode travar o troféu Positive Mental Attitude, segundo parte dos guias. Faça por garantia.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "mgn",
+        "url": "https://gta6.mgn.gg/missables"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Troféu: Beebom e TinyBreak dizem que pode travar; GTA Playbook, Game-Checklists e PowerPyx (citado pelo Vi.ki) dizem que não é necessária.",
+      "Para os 100% bastam 15 das 18 meditações, então ela não trava os 100%."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-rum-shirley",
+    "nome": "Get Shirley's Rum",
+    "categoria": "missoes-secundarias",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Fale com a vizinha Shirley, na Peach Palm Drive.",
+      "Compre ou pegue o Salty Squid Rum na loja Three Sheets e leve para ela."
+    ],
+    "desde": "Por volta de Pipework",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Pequeno aumento de Foco (3%, segundo o GTA Playbook)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-scooter-shirley",
+    "nome": "Steal the Scooter",
+    "categoria": "missoes-secundarias",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Espere o segundo pedido da Shirley e pegue a scooter da vizinha Peggy."
+    ],
+    "desde": "Depois de Get Shirley's Rum",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Uso do Penumbra da Shirley (fontes divergem)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Recompensa: Game-Checklists diz que libera o Penumbra, que não volta se for destruído; GTA Playbook diz que rende só uma conversa."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-revista-lethal",
+    "nome": "Lethal By Design",
+    "categoria": "colecionaveis",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Na casa do Jason, na mesa da sala. É preciso ler."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": "Segundo o Game-Checklists, só existe nesta casa.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "A posição na sala vem só do Screen Rant.",
+      "100%: são exigidas 30 de 34, então perder uma não trava. As fontes divergem sobre esta contar."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-revista-body-copy",
+    "nome": "Body Copy",
+    "categoria": "colecionaveis",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Na casa do Jason, no deque dos fundos, perto dos aparelhos de ginástica. É preciso ler."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": "Segundo o Game-Checklists, só existe nesta casa.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "visitleonida",
+        "url": "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "100%: são exigidas 30 de 34, então perder uma não trava. As fontes divergem sobre esta contar."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-revista-off-the-hook",
+    "nome": "Off the Hook",
+    "categoria": "colecionaveis",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "No depósito de ferramentas embaixo da casa do Jason. É preciso ler."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": "Há outra cópia em outro lugar.",
+    "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "visitleonida",
+        "url": "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-revista-ashes",
+    "nome": "Ashes of Glory",
+    "categoria": "colecionaveis",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Na casa do Jason, na mesa ao lado da cama. É preciso ler."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": "Há cópias em uma loja de conveniência e em um posto de gasolina.",
+    "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "A posição na casa vem só do Screen Rant."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-revista-orca",
+    "nome": "Orca: A Whole Different Animal",
+    "categoria": "colecionaveis",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Na casa do Jason, na mesa perto da janela leste. É preciso ler."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": "Há outra cópia em outro lugar.",
+    "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "A posição na casa vem só do Screen Rant."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-drogas-barco",
+    "nome": "Donnie's Lost Drugs (barco afundado)",
+    "categoria": "dinheiro",
+    "regiao": "Corsair Key",
+    "comoChegar": [
+      "Mergulhe até o barco afundado perto de Corsair Key, pegue a bolsa e venda ao Brian."
+    ],
+    "desde": "Aparece no mapa depois de Swamped",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "US$ 1.200",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Início: GTA Playbook diz depois de Swamped; Screen Rant diz uma missão mais tarde."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-papagaios-three-sheets",
+    "nome": "Esconderijo dos papagaios",
+    "categoria": "easter-eggs",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Atrás da loja Three Sheets, passe pela cerca quebrada até as gaiolas e fale com a arara vermelha.",
+      "O dinheiro está na ventilação, perto do gerador."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Cerca de US$ 1.300 a US$ 2.000",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Valor: Output Lag cita cerca de US$ 1.300; Game-Checklists cita pouco mais de US$ 2.000, com um cofre pequeno, e marca como não verificado."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-bazar-quintal",
+    "nome": "Bazar de quintal em Key Lento",
+    "categoria": "roupas",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Venda de quintal em uma casa de Key Lento, com camiseta, óculos roxos, tênis e um jacaré decorativo."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Roupas e um item decorativo",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "O Screen Rant cita um bazar com outro nome de dona e não diz se é perdível."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-vender-brian",
+    "nome": "Vender o que sobrou ao Brian",
+    "categoria": "dinheiro",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Leve drogas e bolsas restantes ao depósito do Brian. Ele só compra neste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-family-savings",
+    "nome": "Depositar US$ 5.000 na Family Savings",
+    "categoria": "dinheiro",
+    "regiao": "Celular (app BuckMe)",
+    "comoChegar": [
+      "Tire antes o dinheiro guardado sob o piso do quarto do Jason.",
+      "Deposite até US$ 5.000 na Family Savings, pelo BuckMe. Não dá para sacar depois."
+    ],
+    "desde": "Depois que o BuckMe é liberado",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "É o único dinheiro que passa para o próximo capítulo",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-gastar-dinheiro",
+    "nome": "Gastar o dinheiro que sobrar",
+    "categoria": "dinheiro",
+    "regiao": "Ammu-Nation e tatuadores",
+    "comoChegar": [
+      "Depois do depósito, gaste em armas e tatuagens, que continuam com você. Dinheiro no bolso, na conta BuckMe e sob o piso é apagado."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Armas e tatuagens mantidas",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Roupas: Game-Checklists diz que continuam; GTA Playbook diz que a maioria se perde."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-nao-tunar-ganado",
+    "nome": "Não gastar no carro inicial",
+    "categoria": "preparacao",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Evite pintura e motor no Vapid Ganado. O carro e as melhorias não passam para o capítulo 2."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Vale para o capítulo 1 inteiro."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-ultimate-veiculos",
+    "nome": "Veículos da Ultimate Edition",
+    "categoria": "veiculos",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Dinka Enduro e caiaque Crest: na casa do Jason.",
+      "Ganado Retro Build: grátis na Coastal Auto Care, em Pro Builds."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-tourist-trap",
+      "texto": "Antes de iniciar Tourist Trap."
+    },
+    "depois": null,
+    "recompensa": "Uso dos três veículos só neste capítulo",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "outputlag",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      },
+      {
+        "fonte": "lootmapped",
+        "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-jaqueta-andy",
+    "nome": "Jaqueta da Andy",
+    "categoria": "roupas",
+    "regiao": "Não informada",
+    "comoChegar": [
+      "Ligue para a Andy pedindo carona e chegue ao carro dela sem ser visto. Ir embora de outro jeito faz perder."
+    ],
+    "desde": "[[Missão seguinte a Tourist Trap|Home Sweet Home]]",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-sequencia-final",
+      "texto": "Durante [[a missão seguinte a Tourist Trap|Home Sweet Home]]."
+    },
+    "depois": null,
+    "recompensa": "Jaqueta para a Lucia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/missables/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+      },
+      {
+        "fonte": "tinybreak",
+        "url": "https://tinybreakgames.com/gta-6/missables/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Perdível: quatro fontes dizem que sim; Game-Checklists relata que ainda dá para ligar para a Andy um pouco depois."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "c1-foto-estante",
+    "nome": "Fotografia na estante",
+    "categoria": "itens-unicos",
+    "regiao": "Key Lento",
+    "comoChegar": [
+      "Na estante perto da porta de entrada da casa do Jason."
+    ],
+    "desde": "[[Missão seguinte a Tourist Trap|Home Sweet Home]]",
+    "capitulo": 1,
+    "perdivel": true,
+    "prazo": {
+      "marco": "c1-sequencia-final",
+      "texto": "Durante [[a missão seguinte a Tourist Trap|Home Sweet Home]]."
+    },
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

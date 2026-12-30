@@ -1,0 +1,38 @@
+import { z } from 'zod';
+const data = z.iso.date();
+const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+const texto = z.string().trim().min(1);
+const citacao = z.strictObject({ fonte: id, url: z.url({ protocol: /^https$/ }) });
+const triplo = z.enum(['sim', 'nao', 'divergente']);
+const confianca = z.enum(['confirmado', 'nao-confirmado', 'divergente']);
+
+export const Item = z.strictObject({
+  id, nome: texto, nomeNoJogo: texto.optional(), categoria: id, regiao: texto,
+  comoChegar: z.array(texto).min(1), desde: texto.nullable(),
+  capitulo: z.number().int().min(1).max(5).nullable(),
+  perdivel: z.boolean(), prazo: z.strictObject({ marco: id, texto }).nullable(), depois: texto.nullable(),
+  recompensa: texto.nullable(), contaPara100: triplo, trofeu: triplo, alerta: texto.nullable(),
+  progresso: z.strictObject({ meta: z.number().positive(), total: z.number().positive().nullable(), peso: z.number().positive(), unidade: z.string() }).nullable(),
+  soUltimate: z.boolean(), spoiler: z.number().int().min(0).max(2),
+  fontes: z.array(citacao).min(1), confianca, divergencias: z.array(texto), verificadoEm: data,
+});
+const Nota = z.strictObject({ texto, fontes: z.array(citacao).min(1), confianca });
+export const Capitulo = z.strictObject({
+  numero: z.number().int().min(1).max(5), disponivel: z.boolean(),
+  pontoSemVolta: z.strictObject({ missao: texto, texto, dica: texto, fontes: z.array(citacao).min(1) }).nullable(),
+  perde: z.array(Nota), depois: z.array(Nota),
+});
+export const Marco = z.strictObject({ id, capitulo: z.number().int().min(1).max(5), ordem: z.number().int(), titulo: texto, semVolta: z.boolean() });
+export const Fonte = z.strictObject({ id, nome: texto, dominio: texto, citaFontes: z.array(id) });
+export const Categoria = z.strictObject({ id, nome: texto, status: z.enum(['completo', 'parcial', 'falta']), obs: texto });
+export const Novidade = z.strictObject({ id, data, capitulo: z.number().int().min(1).max(5).nullable(), texto });
+export const Meta = z.strictObject({ ultimaChecagem: data, versaoJogo: texto, dataVersao: data, fonteVersao: z.url() });
+export const IdsAntigos = z.record(id, id);
+export type TItem = z.infer<typeof Item>;
+export type TNota = z.infer<typeof Nota>;
+export type TCapitulo = z.infer<typeof Capitulo>;
+export type TMarco = z.infer<typeof Marco>;
+export type TFonte = z.infer<typeof Fonte>;
+export type TCategoria = z.infer<typeof Categoria>;
+export type TNovidade = z.infer<typeof Novidade>;
+export type TMeta = z.infer<typeof Meta>;

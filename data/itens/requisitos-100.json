@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "req-historia",
+    "nome": "Terminar a história",
+    "nomeNoJogo": "Story Completion",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Conclua os cinco capítulos. A lista oficial aparece em Progress > Stats > 100% Completion só depois dos créditos, mas o que você fizer antes conta."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 1,
+      "total": 1,
+      "peso": 50,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-tarefas-opcionais",
+    "nome": "Tarefas opcionais",
+    "nomeNoJogo": "Optional Tasks",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Missões secundárias, Strangers and Freaks, entregas de carros e meditações entram na conta. Missões principais, não."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "Algumas tarefas têm ampulheta e somem quando a história avança. Confira o Início antes de mudar de capítulo.",
+    "progresso": {
+      "meta": 100,
+      "total": null,
+      "peso": 6,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-operacoes-gangues",
+    "nome": "Operações de gangues",
+    "nomeNoJogo": "Gang Operations",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Limpe cada esconderijo e pegue todos os itens de valor marcados. Saque parcial não conta: confira o ícone no mapa."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidas todas. Não sobra nenhuma.",
+    "progresso": {
+      "meta": 39,
+      "total": 39,
+      "peso": 3,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O capítulo de início vem só do KeenGamer."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-bancos",
+    "nome": "Assaltos a bancos",
+    "nomeNoJogo": "Bank Jobs",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Complete tudo em cada banco: caixa, cofre e, nos grandes, a caixa-forte."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Notas marcadas, para vender depois",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidos todos.",
+    "progresso": {
+      "meta": 22,
+      "total": 22,
+      "peso": 2,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-payday-loan",
+    "nome": "Assaltos a Payday Loan",
+    "nomeNoJogo": "Payday Loan Jobs",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Em cada loja, pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Notas marcadas, para vender depois",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidos todos.",
+    "progresso": {
+      "meta": 7,
+      "total": 7,
+      "peso": 2,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-smash-n-grab",
+    "nome": "Smash 'n' Grabs",
+    "nomeNoJogo": "Smash 'N' Grabs",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Casas de penhor e joalherias, com o cofre incluído. Só visitar não conta."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "Só sobra um: são 34 de 35.",
+    "progresso": {
+      "meta": 34,
+      "total": 35,
+      "peso": 2,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-stick-ups",
+    "nome": "Assaltos a lojas",
+    "nomeNoJogo": "Stick Ups",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Complete o assalto em 50 lojas diferentes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 50,
+      "total": 91,
+      "peso": 2,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-venda-narcoticos",
+    "nome": "Vender narcóticos",
+    "nomeNoJogo": "Narcotics Fenced",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Venda drogas a receptadores."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro das vendas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 100000,
+      "total": null,
+      "peso": 2,
+      "unidade": "US$"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Como juntar: KeenGamer aponta esconderijos de gangues e flamingos; GTA Playbook aponta os compradores do capítulo 1, que param de comprar."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-venda-joias",
+    "nome": "Vender joias",
+    "nomeNoJogo": "Jewelry Fenced",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Venda joias roubadas a receptadores."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro das vendas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 100000,
+      "total": null,
+      "peso": 2,
+      "unidade": "US$"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-venda-notas",
+    "nome": "Vender notas marcadas",
+    "nomeNoJogo": "Marked Bills Fenced",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Venda as notas marcadas dos bancos e das lojas Payday Loan."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro das vendas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 250000,
+      "total": null,
+      "peso": 2,
+      "unidade": "US$"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-caixas-fortes",
+    "nome": "Caixas-fortes",
+    "nomeNoJogo": "Vaults Hit",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Roube as oito caixas-fortes do mapa."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Até US$ 205.000 cada (só no GTA Playbook)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidas todas.",
+    "progresso": {
+      "meta": 8,
+      "total": 8,
+      "peso": 2,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-venda-veiculos",
+    "nome": "Vender veículos",
+    "nomeNoJogo": "Vehicles Fenced",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Venda carros roubados na oficina que abre durante a história e faça as entregas de listas de veículos."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro das vendas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 200000,
+      "total": null,
+      "peso": 2,
+      "unidade": "US$"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-kenton",
+    "nome": "Tesouros do Kenton",
+    "nomeNoJogo": "Kenton Sets",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Recupere os tesouros nos pontos de mergulho do Kenton. São sete conjuntos."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 5,
+      "total": 7,
+      "peso": 1,
+      "unidade": "conjuntos"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-cartas",
+    "nome": "Conjuntos de cartas",
+    "nomeNoJogo": "Collectible Card Sets",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Complete 15 conjuntos inteiros. Cartas soltas não contam."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 15,
+      "total": 18,
+      "peso": 1,
+      "unidade": "conjuntos"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Vender cartas: o GTA Playbook se contradiz sobre a carta vendida continuar marcada. Por garantia, não venda."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-waink",
+    "nome": "Pontos WAiNK",
+    "nomeNoJogo": "WAiNK Locations",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Abra a câmera do celular (cima no direcional) e escaneie com R1 (RB). Valem marcos, curiosidades, esculturas, outdoors e pichações No Flusher."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 100,
+      "total": 108,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O total de 108 vem do GTA Playbook e do KeenGamer."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-submarinas",
+    "nome": "Descobertas submarinas",
+    "nomeNoJogo": "Underwater Discoveries",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Encontre todos os pontos no fundo do mar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidas todas.",
+    "progresso": {
+      "meta": 33,
+      "total": 33,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-revistas",
+    "nome": "Revistas, livros e quadrinhos",
+    "nomeNoJogo": "Magazines, Books & Comics",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Leia 30. A conta junta 27 publicações e 7 trocas de livros. Há cinco na casa inicial."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "Só sobram quatro. Leia as da casa inicial antes de sair do capítulo 1.",
+    "progresso": {
+      "meta": 30,
+      "total": 34,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-meditacoes",
+    "nome": "Meditações",
+    "nomeNoJogo": "Meditation Spots",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Medite com o Jason e com a Lucia: cada ponto conta uma vez para cada um."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 15,
+      "total": 18,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Troféu separado, Positive Mental Attitude: veja o item da sacada no capítulo 1."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-flamingos",
+    "nome": "Flamingos de cocaína",
+    "nomeNoJogo": "Cocaine Flamingos",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Encontre e destrua os flamingos espalhados pelo mapa."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 100,
+      "total": 125,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-playlists",
+    "nome": "Playlists únicas",
+    "nomeNoJogo": "Unique Playlists",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Escaneie os cartazes que liberam as duas playlists."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Duas rádios secretas (só no KeenGamer)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 2,
+      "total": 2,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Número de cartazes: KeenGamer diz cinco; GTA Playbook lista quatro."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-estilos",
+    "nome": "Estilos descobertos",
+    "nomeNoJogo": "Discovered Styles",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Somam estilos de revistas para os dois personagens, tatuagens de revistas e 34 relógios de luxo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 70,
+      "total": 79,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-corridas",
+    "nome": "Corridas únicas",
+    "nomeNoJogo": "Unique Races",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Chegue em primeiro em 30 corridas diferentes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 30,
+      "total": 40,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-desafios-corrida",
+    "nome": "Ouros em desafios de corrida",
+    "nomeNoJogo": "Race Challenge Gold Medals",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Ganhe ouro em 10 dos 13 desafios."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 10,
+      "total": 13,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-tiro",
+    "nome": "Ouros no estande de tiro",
+    "nomeNoJogo": "Shooting Range Gold Medals",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Há dois locais: Griffin Shooting Range e Rodgers Ranch. Em cada um, compre o passe de US$ 5."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidos todos.",
+    "progresso": {
+      "meta": 42,
+      "total": 42,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-videogames",
+    "nome": "Videogames",
+    "nomeNoJogo": "Video Games",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Inicie os quatro jogos: três na TV de casa e Bang For Your Buck nos fliperamas. Basta começar cada um."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 4,
+      "total": 4,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-sinuca",
+    "nome": "Oponentes de sinuca",
+    "nomeNoJogo": "Pool Opponents",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vença cinco oponentes diferentes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 5,
+      "total": 7,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-minigolfe",
+    "nome": "Minigolfe",
+    "nomeNoJogo": "Mini Golf",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Jogue em dois destes: King Gator, Frontier e Dino Golf Challenge. Golfe comum não conta."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 2,
+      "total": 3,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-basquete",
+    "nome": "Cestas de basquete",
+    "nomeNoJogo": "Basketball Hoops",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Acerte uma cesta em 90 tabelas diferentes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 90,
+      "total": 100,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-drones",
+    "nome": "Provas de drone",
+    "nomeNoJogo": "Drone Time Trials",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "São 14 lojas Top Fun com 3 provas cada. Bata o tempo nas duas primeiras para abrir a terceira, que só precisa ser concluída."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidas todas.",
+    "progresso": {
+      "meta": 42,
+      "total": 42,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-acrobacias",
+    "nome": "Acrobacias",
+    "nomeNoJogo": "Stunts",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Somam 130 saltos, 202 passagens sob pontes, 40 voos de lado e 25 saltos de paraquedas. Vale qualquer combinação."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 300,
+      "total": 397,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-desafios",
+    "nome": "Desafios",
+    "nomeNoJogo": "Challenges",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Acompanhe em Progress > Challenges. Muitos se completam jogando normalmente, então deixe para o fim."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 70,
+      "total": 80,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-decks-bret",
+    "nome": "Alvos do Bret",
+    "nomeNoJogo": "Bret's Target Decks",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Conclua os 15 conjuntos de alvos de caça. Só com o Jason."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "São exigidos todos.",
+    "progresso": {
+      "meta": 15,
+      "total": 15,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-veiculos-base",
+    "nome": "Veículos base escaneados",
+    "nomeNoJogo": "Base Model Vehicles",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Escaneie com o WAiNK. Barcos e aeronaves contam, e você não precisa ter o veículo. Versões especiais (Standout) não contam."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 200,
+      "total": 277,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-armas-padrao",
+    "nome": "Armas padrão",
+    "nomeNoJogo": "Standard Issue Weapons",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Compre na Ammu-Nation ou pegue de inimigos. Basta ter tido a arma uma vez."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 50,
+      "total": 66,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "req-animais",
+    "nome": "Animais estudados",
+    "nomeNoJogo": "Animals",
+    "categoria": "requisitos-100",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Estude com o binóculo; não precisa caçar. Cada raça de cachorro e gato conta em separado."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 100,
+      "total": 255,
+      "peso": 1,
+      "unidade": ""
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "powerpyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/checklist/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-100-completion-guide-and-checklist/"
+      },
+      {
+        "fonte": "stealthy",
+        "url": "https://stealthygaming.com/gta-6-100-percent-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]
