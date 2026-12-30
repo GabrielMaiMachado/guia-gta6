@@ -1,0 +1,1119 @@
+[
+  {
+    "id": "ativ-sinuca-rusty-anchor",
+    "nome": "Sinuca: Rusty Anchor",
+    "categoria": "atividades",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
+    "comoChegar": [
+      "Vá até a mesa e desafie o jogador do lugar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-sinuca-skeeter-s",
+    "nome": "Sinuca: Skeeter's",
+    "categoria": "atividades",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Vá até a mesa e desafie o jogador do lugar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-sinuca-zotico-s",
+    "nome": "Sinuca: Zotico's",
+    "categoria": "atividades",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Vá até a mesa e desafie o jogador do lugar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-sinuca-the-thirsty-wolf",
+    "nome": "Sinuca: The Thirsty Wolf",
+    "categoria": "atividades",
+    "regiao": "Leonard County",
+    "local": "Belville",
+    "comoChegar": [
+      "Vá até a mesa e desafie o jogador do lugar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-sinuca-jacob-s-tavern",
+    "nome": "Sinuca: Jacob's Tavern",
+    "categoria": "atividades",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Millport",
+    "comoChegar": [
+      "Vá até a mesa e desafie o jogador do lugar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-sinuca-delights-cabaret",
+    "nome": "Sinuca: Delights Cabaret",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Vá até a mesa e desafie o jogador do lugar."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "Fecha depois do capítulo 2 e reabre mais tarde."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-sinuca-kowaachobee-cafe",
+    "nome": "Sinuca: Kowaachobee Cafe",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Buckskin Swamp",
+    "comoChegar": [
+      "Vá até a mesa e desafie o jogador do lugar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-minigolfe-king-gator",
+    "nome": "Minigolfe: King Gator",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Buckskin Swamp",
+    "comoChegar": [
+      "Comece uma partida no marcador."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Um dos campos dos 100% (2 de 3)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-minigolfe-frontier",
+    "nome": "Minigolfe: Frontier",
+    "categoria": "atividades",
+    "regiao": "Leonard County",
+    "local": "Waning Sands",
+    "comoChegar": [
+      "Comece uma partida no marcador."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Um dos campos dos 100% (2 de 3)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-minigolfe-dino-golf-challenge",
+    "nome": "Minigolfe: Dino Golf Challenge",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Frogswater",
+    "comoChegar": [
+      "Comece uma partida no marcador."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Um dos campos dos 100% (2 de 3)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-estande-de-tiro-griffin",
+    "nome": "Estande de tiro: Griffin",
+    "categoria": "atividades",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Compre o passe de US$ 5 com o atendente. Seis provas em três dificuldades."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Foco e cheats de munição",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 18,
+      "total": 18,
+      "peso": null,
+      "unidade": "ouros"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-estande-de-tiro-rodgers-ranch",
+    "nome": "Estande de tiro: Rodgers Ranch",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Nordeste de Port Gellhorn",
+    "comoChegar": [
+      "Compre o passe de US$ 5 com o atendente. Seis provas em quatro dificuldades."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Foco e cheats de munição",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "ouros"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-videogames-da-tv",
+    "nome": "Videogames da TV",
+    "categoria": "atividades",
+    "regiao": "Leonida Keys",
+    "local": "Casa do Jason, Key Lento",
+    "comoChegar": [
+      "Inicie os três: Tenebrae Lux, Street Trash III e Time Jackers Rewind."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Três dos quatro jogos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists diz que o console não está disponível no capítulo 2."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-fliperama-bang-for-your-buck",
+    "nome": "Fliperama: Bang For Your Buck",
+    "categoria": "atividades",
+    "regiao": "Leonida inteira",
+    "local": "Rusty Anchor ou Bargain World, em Port Gellhorn",
+    "comoChegar": [
+      "Vá até a máquina e comece."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "O quarto jogo dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/sports-and-minigames/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-provas-de-drone-vice-city",
+    "nome": "Provas de drone: Vice City",
+    "categoria": "atividades",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet, Balsero, Downtown, Dalton Island e Vice Beach",
+    "comoChegar": [
+      "Três provas por loja Top Fun. Entrada: US$ 250 por loja.",
+      "Bata o tempo nas duas primeiras para abrir a terceira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 15,
+      "total": 15,
+      "peso": null,
+      "unidade": "provas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/drone-trials-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-provas-de-drone-leonida-keys",
+    "nome": "Provas de drone: Leonida Keys",
+    "categoria": "atividades",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay e Capri",
+    "comoChegar": [
+      "Três provas por loja Top Fun. Entrada: US$ 250 por loja.",
+      "Bata o tempo nas duas primeiras para abrir a terceira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 6,
+      "total": 6,
+      "peso": null,
+      "unidade": "provas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/drone-trials-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-provas-de-drone-port-gellhorn",
+    "nome": "Provas de drone: Port Gellhorn",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Buckskin Swamp, Manifest Canyon e Draper Island",
+    "comoChegar": [
+      "Três provas por loja Top Fun. Entrada: US$ 250 por loja.",
+      "Bata o tempo nas duas primeiras para abrir a terceira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 9,
+      "total": 9,
+      "peso": null,
+      "unidade": "provas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/drone-trials-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-provas-de-drone-monte-kalaga",
+    "nome": "Provas de drone: Monte Kalaga",
+    "categoria": "atividades",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Moreau Sawmill e Millport",
+    "comoChegar": [
+      "Três provas por loja Top Fun. Entrada: US$ 250 por loja.",
+      "Bata o tempo nas duas primeiras para abrir a terceira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 6,
+      "total": 6,
+      "peso": null,
+      "unidade": "provas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/drone-trials-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-provas-de-drone-leonard-county",
+    "nome": "Provas de drone: Leonard County",
+    "categoria": "atividades",
+    "regiao": "Leonard County",
+    "local": "Waning Sands",
+    "comoChegar": [
+      "Três provas por loja Top Fun. Entrada: US$ 250 por loja.",
+      "Bata o tempo nas duas primeiras para abrir a terceira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 3,
+      "total": 3,
+      "peso": null,
+      "unidade": "provas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/drone-trials-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-provas-de-drone-ambrosia",
+    "nome": "Provas de drone: Ambrosia",
+    "categoria": "atividades",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Três provas por loja Top Fun. Entrada: US$ 250 por loja.",
+      "Bata o tempo nas duas primeiras para abrir a terceira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 3,
+      "total": 3,
+      "peso": null,
+      "unidade": "provas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/drone-trials-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-corridas-rua-hit-n-run-vc",
+    "nome": "Corridas: rua, Hit 'N Run VC",
+    "categoria": "atividades",
+    "regiao": "Vice City e arredores",
+    "local": "Salton, La Perle, Ocean Beach e Gloriana Key",
+    "comoChegar": [
+      "Fale com o organizador no encontro. Cada corrida abre a próxima."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Até mais de US$ 3.150",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 9,
+      "total": 9,
+      "peso": null,
+      "unidade": "corridas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/races-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-corridas-boone-speedway",
+    "nome": "Corridas: Boone Speedway",
+    "categoria": "atividades",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Chegue perto do local para começar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Prêmio em dinheiro",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 2,
+      "total": 2,
+      "peso": null,
+      "unidade": "corridas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/races-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-corridas-ambrosia-raceway",
+    "nome": "Corridas: Ambrosia Raceway",
+    "categoria": "atividades",
+    "regiao": "Ambrosia",
+    "local": "Norte de Ambrosia",
+    "comoChegar": [
+      "Chegue perto do local para começar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Até US$ 3.150",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 2,
+      "total": 2,
+      "peso": null,
+      "unidade": "corridas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/races-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-corridas-gellhorn-raceway",
+    "nome": "Corridas: Gellhorn Raceway",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Sul de Port Gellhorn",
+    "comoChegar": [
+      "Fale com o fiscal. Termine as cinco Keep it PG para abrir as outras."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Até US$ 6.000",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 11,
+      "total": 11,
+      "peso": null,
+      "unidade": "corridas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/races-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-corridas-thrillbilly-mud-club",
+    "nome": "Corridas: Thrillbilly Mud Club",
+    "categoria": "atividades",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "North Kelly County",
+    "comoChegar": [
+      "Libere com as missões do Billy e vá à tenda de inscrição."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Até US$ 6.000",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 8,
+      "total": 8,
+      "peso": null,
+      "unidade": "corridas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/races-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-corridas-animal-crackers",
+    "nome": "Corridas: Animal Crackers",
+    "categoria": "atividades",
+    "regiao": "Leonida inteira",
+    "local": "Monte Kalaga, Leonard County e Grassrivers",
+    "comoChegar": [
+      "Vença a primeira de cada ponto para abrir a segunda."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 2.500 a 6.300",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 8,
+      "total": 8,
+      "peso": null,
+      "unidade": "corridas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/races-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/racing/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Prêmios de duas corridas divergem: Game-Checklists cita metade do valor do GTA Playbook."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-desafios-de-corrida",
+    "nome": "Desafios de corrida",
+    "categoria": "atividades",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "São 13 provas contra o relógio: oito na área de Port Gellhorn, duas em Vice City e uma em Ambrosia, Monte Kalaga e Leonard County."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dez ouros contam para os 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 10,
+      "total": 13,
+      "peso": null,
+      "unidade": "ouros"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/races-checklist/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-caca-15-conjuntos-do-bret",
+    "nome": "Caça: 15 conjuntos do Bret",
+    "categoria": "atividades",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Cabana do Bret",
+    "comoChegar": [
+      "Só com o Jason. Um conjunto por vez.",
+      "Entregue a caça em estado Pristine ou Good para receber o próximo."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 500 no início, roupa camuflada no 4º e uma caminhonete no fim",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 15,
+      "total": 15,
+      "peso": null,
+      "unidade": "conjuntos"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/hunting/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-pesca-desafios-do-cal",
+    "nome": "Pesca: desafios do Cal",
+    "categoria": "atividades",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento e Gambit Bay",
+    "comoChegar": [
+      "Vara grátis atrás da casa do Jason. São cinco desafios, só com o Jason.",
+      "Pesca não rende dinheiro: você solta o peixe."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu Baited My Tackle, garagem e o '77 Phoenix",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/fishing/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ativ-academias",
+    "nome": "Academias",
+    "categoria": "atividades",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Treine força com os dois personagens. São nove academias."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu Personal Best",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/activities-checklist/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

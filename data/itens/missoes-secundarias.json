@@ -1,0 +1,640 @@
+[
+  {
+    "id": "sec-strangers-freaks",
+    "nome": "Como não travar o Strangers & Freaks",
+    "categoria": "missoes-secundarias",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "O troféu pede oito linhas: Kirk, Kyle, Alvan, Yago, Pilot Pete, Papa Audacity, Freddie e Dr. Merle.",
+      "Salve antes de cada missão do Kyle e faça Race Against Yago assim que aparecer."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": "Moses, Tyrone, Yasmani, Andy, Billy, Eddie e Cal não contam.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-kirk-caca-ao-skunk-ape",
+    "nome": "Kirk: caça ao Skunk Ape",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "Bar Skeeter's, Hamlet",
+    "comoChegar": [
+      "São três missões. Comece pelo panfleto no bar.",
+      "As caçadas só acontecem à noite."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 1.000 e até US$ 10.000 no fim",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome.",
+      "Recompensa final: GTA Top cita um fuzil; Game-Checklists cita dinheiro, conforme a escolha."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-kyle",
+    "nome": "Kyle",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Starlet Motel",
+    "comoChegar": [
+      "São três missões: Check Out McKittrick Farm, Collect Chemicals for Kyle e Buddy? (capítulo 3).",
+      "Salve antes de cada uma."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 400, US$ 1.000 e US$ 5.000",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": "Uma falha pode bloquear a continuação.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-alvan-pessoas-desaparecidas",
+    "nome": "Alvan: pessoas desaparecidas",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Cartazes no Starlet Motel",
+    "comoChegar": [
+      "São duas missões. A segunda só abre depois de encontrar todos os locais da primeira. Salve antes de ligar."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Óculos e armas do esconderijo",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-yago-corridas-de-rua",
+    "nome": "Yago: corridas de rua",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "Salton e Little Cuba",
+    "comoChegar": [
+      "São quatro missões. Race Against Yago tem ampulheta; a última é Brother to Brother."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Até US$ 3.800 e um carro",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": "Race Against Yago é o ponto de maior risco do troféu.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-papa-audacity",
+    "nome": "Papa Audacity",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "Cartaz em Ocean Beach",
+    "comoChegar": [
+      "São seis missões de acrobacia. Começa em The Unknown Stuntman."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma caminhonete e cerca de US$ 25.000 na venda de DacityCoin",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome.",
+      "Game-Checklists diz que Trial by Tire tem prazo; GTA Playbook não cita."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-pilot-pete",
+    "nome": "Pilot Pete",
+    "categoria": "missoes-secundarias",
+    "regiao": "Leonard County",
+    "local": "Sundown Airfield",
+    "comoChegar": [
+      "São cinco missões. As entregas têm hora marcada no jogo. Use o Jason."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 12.000 e quatro de US$ 20.000",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome.",
+      "Game-Checklists marca prazos: 20h, 14h e 8h nas entregas. GTA Playbook não cita."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-freddie",
+    "nome": "Freddie",
+    "categoria": "missoes-secundarias",
+    "regiao": "Leonard County",
+    "local": "Lake Leonida",
+    "comoChegar": [
+      "Uma missão em duas fases: teste as defesas da casa dele."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 10.000",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-dr-merle-the-final-flush",
+    "nome": "Dr. Merle: The Final Flush",
+    "categoria": "missoes-secundarias",
+    "regiao": "Leonida Keys",
+    "local": "Banheiro em Corsair Key",
+    "comoChegar": [
+      "Escaneie o cartaz do banheiro e responda TRUTH.",
+      "Vá ao Frank's Waffles e siga o Dr. Merle à noite."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Fôlego máximo permanente",
+    "contaPara100": "divergente",
+    "trofeu": "divergente",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "fextralife",
+        "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+      },
+      {
+        "fonte": "viceagent",
+        "url": "https://vice-agent.com/easter-eggs/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome.",
+      "Troféu: GTA Playbook e Game-Checklists (página de troféus) contam esta linha; a lista de missões do Game-Checklists não a cita."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-andy",
+    "nome": "Andy",
+    "categoria": "missoes-secundarias",
+    "regiao": "Leonard County",
+    "local": "Belville",
+    "comoChegar": [
+      "São cinco missões, só com a Lucia."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Até US$ 10.000 e o troféu Road to Rehabilitation",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-billy",
+    "nome": "Billy",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Thrillbilly Mud Club",
+    "comoChegar": [
+      "São cinco missões. Também liberam as corridas do Mud Club."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu The Lone Rider",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-tyrone",
+    "nome": "Tyrone",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Só com o Jason. Termina em Spin On This."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 10.000 e o troféu Spin On This!",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-bret-cacadas",
+    "nome": "Bret: caçadas",
+    "categoria": "missoes-secundarias",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Cabana do Bret",
+    "comoChegar": [
+      "Só com o Jason. Veja Caça em Atividades."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu Fair Game",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-kenton-tesouros",
+    "nome": "Kenton: tesouros",
+    "categoria": "missoes-secundarias",
+    "regiao": "Leonida Keys",
+    "local": "Loja Island Dreams, Key Lento",
+    "comoChegar": [
+      "Mergulhos e detector de metais. Pausa no fim do capítulo 1 e volta depois."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu This Was No Boat Accident",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-randy-lista-de-carros",
+    "nome": "Randy: lista de carros",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "São seis trabalhos. Escaneie os carros antes de roubar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Garagem grátis e o troféu Supply & Demand",
+    "contaPara100": "divergente",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-yasmani-joias-e-notas",
+    "nome": "Yasmani: joias e notas",
+    "categoria": "missoes-secundarias",
+    "regiao": "Vice City e arredores",
+    "local": "Little Cuba",
+    "comoChegar": [
+      "São seis trabalhos. Liberam as joalherias e o melhor preço para notas."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e acesso às joalherias",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "sec-moses-carros-roubados",
+    "nome": "Moses: carros roubados",
+    "categoria": "missoes-secundarias",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Entregue os carros pedidos."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e registro de veículos",
+    "contaPara100": "divergente",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Cada missão conta nas 100 tarefas opcionais; nenhuma é exigida pelo nome."
+    ],
+    "verificadoEm": "2026-12-30"
+  }
+]
