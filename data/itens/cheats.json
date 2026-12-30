@@ -9,8 +9,12 @@
       "Salve antes. Para voltar ao normal, feche o jogo por completo, abra de novo e carregue o save anterior ao cheat.",
       "Os 100% não exigem nenhum cheat."
     ],
-    "desde": null,
-    "capitulo": null,
+    "desde": "Depois de terminar a história",
+    "capitulo": 6,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/cheats/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -56,7 +60,11 @@
       "Os códigos são os mesmos no PS5 e no Xbox. Cada um precisa ser liberado antes, em Progress > Cheats."
     ],
     "desde": "Depois de terminar a história",
-    "capitulo": null,
+    "capitulo": 6,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/cheats/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -99,7 +107,11 @@
       "Unlimited Nitrous: → ↓ ↓ → ↓ → → ←. Libera com: 50 saltos com veículo."
     ],
     "desde": "Depois de terminar a história",
-    "capitulo": null,
+    "capitulo": 6,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/cheats/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -143,7 +155,11 @@
       "Vehicle Force: ↓ ↑ ← ← → ↓ ← ↑ ↓. Libera com: derrubar 25 inimigos com veículo."
     ],
     "desde": "Depois de terminar a história",
-    "capitulo": null,
+    "capitulo": 6,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/cheats/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -197,7 +213,11 @@
       "Western Zombie Bobber: ← ↑ → ↓ ← ← ↑ ↓. Libera com: todos os desafios criminais."
     ],
     "desde": "Depois de terminar a história",
-    "capitulo": null,
+    "capitulo": 6,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/cheats/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -233,7 +253,11 @@
       "Cycle Weather: ↓ → ↑ ↓ → ↑ →. Libera com: revelar o mapa inteiro."
     ],
     "desde": "Depois de terminar a história",
-    "capitulo": null,
+    "capitulo": 6,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/cheats/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -282,7 +306,11 @@
       "Hellscape: ↓ ↓ ↑ → → ↑ ← ← ← ←. Libera com: roubar 100 veículos da polícia."
     ],
     "desde": "Depois de terminar a história",
-    "capitulo": null,
+    "capitulo": 6,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/cheats/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

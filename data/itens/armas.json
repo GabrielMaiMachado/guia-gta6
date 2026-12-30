@@ -10,7 +10,11 @@
       "Lança-foguetes H-AT não fica na coleção: guarde no porta-malas."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/weapons/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -49,7 +53,11 @@
       "Naufrágio de um barco espião na ilha leste. Abra a escotilha do convés."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -88,7 +96,11 @@
       "Ao lado de um barco de contrabando encalhado."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -130,7 +142,11 @@
       "Cofre: 0072. Porta da casa de barcos: 0212."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -173,7 +189,11 @@
       "No chão da cabana de caçador, a sudoeste de Hamlet."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -212,7 +232,11 @@
       "Na passarela de madeira entre as construções da mesma cabana."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -251,7 +275,11 @@
       "Na cabana principal do esconderijo. Há guardas."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -290,7 +318,11 @@
       "Estojo em um dos quartos do esconderijo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -329,7 +361,11 @@
       "Estojo dentro de um dos trailers do esconderijo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -351,7 +387,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 2; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -364,7 +402,11 @@
       "Depósito atrás da casa de penhor. Entre pela porta dos fundos."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -405,7 +447,11 @@
       "No esconderijo do ferro-velho."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -440,7 +486,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -475,7 +525,11 @@
       "Casa no noroeste, perto do Mini Mart: 2º andar, atrás da porta do banheiro."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -514,7 +568,11 @@
       "Mergulhe sob a lancha afundada na costa norte."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -553,7 +611,11 @@
       "Atire nas cordas do parapente preso no pinheiro."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -596,7 +658,11 @@
       "No fundo do mar. Leve equipamento de mergulho."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -631,7 +697,11 @@
       "Encontro aleatório: leve o caçador ferido ao hospital."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -670,7 +740,11 @@
       "No trailer coberto de antenas, desça pela escotilha do chão."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -709,7 +783,11 @@
       "No andar de cima. O cofre da sala abre com 1886."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -744,7 +822,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -779,7 +861,11 @@
       "Estojo no depósito. Há uma escotilha no teto."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -814,7 +900,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -849,7 +939,11 @@
       "Atire nas cordas do sofá preso na árvore."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -921,7 +1015,11 @@
       "Escritório do andar de cima."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -943,7 +1041,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 2; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -956,7 +1056,11 @@
       "Na mesa da cozinha, a leste da Brooks Boatworks."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -991,7 +1095,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1026,7 +1134,11 @@
       "Sala do último andar. Há guardas."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1048,7 +1160,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 2; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -1103,7 +1217,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1138,7 +1256,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1173,7 +1295,11 @@
       "No escritório do esconderijo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1210,7 +1336,11 @@
       "Na mesa de cabeceira, à direita da cama."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1245,7 +1375,11 @@
       "Mergulhe até o carro afundado, na margem sudoeste."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1280,7 +1414,11 @@
       "Vagão de trem amarelo, na margem norte do rio."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1315,7 +1453,11 @@
       "Na mata, embaixo de uma plataforma de caça."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1350,7 +1492,11 @@
       "No porta-malas de um carro azul, na estrada com deslizamento."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1385,7 +1531,11 @@
       "No porta-malas do carro dentro de um celeiro, no fim da estrada."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1420,7 +1570,11 @@
       "Entre pela escotilha do galpão e siga o túnel. Vá sozinho."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1457,7 +1611,11 @@
       "No escritório dos fundos. Código do cofre: 8046."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1480,7 +1638,8 @@
     ],
     "confianca": "confirmado",
     "divergencias": [
-      "GTA Playbook diz que está em um estojo sobre a bancada, não no cofre."
+      "GTA Playbook diz que está em um estojo sobre a bancada, não no cofre.",
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
     ],
     "verificadoEm": "2026-12-30"
   },
@@ -1494,7 +1653,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1516,7 +1679,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -1529,7 +1694,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1551,7 +1720,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -1564,7 +1735,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1599,7 +1774,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1634,7 +1813,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1669,7 +1852,11 @@
       "Na sala dos fundos do esconderijo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1704,7 +1891,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1739,7 +1930,11 @@
       "Na mesa do escritório."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1774,7 +1969,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1809,7 +2008,11 @@
       "Na parede, dentro da mansão."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1844,7 +2047,11 @@
       "Porta do escritório: 789987. Cofre: 031462."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1887,7 +2094,11 @@
       "Na gaiola de arame. Tire os paletes com a empilhadeira."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1924,7 +2135,11 @@
       "Garagem do pátio, atrás das pilhas de papel higiênico."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1959,7 +2174,11 @@
       "2º andar. Vá por volta do meio-dia: a porta abre depois que você sai e volta."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -2146,7 +2365,11 @@
       "Vença a caçada na ilha."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/weapons/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -2169,7 +2392,8 @@
     ],
     "confianca": "divergente",
     "divergencias": [
-      "GTA Playbook dá um segundo local, em uma mina; Game-Checklists descreve uma missão secreta e diz que não dá para pegar depois."
+      "GTA Playbook dá um segundo local, em uma mina; Game-Checklists descreve uma missão secreta e diz que não dá para pegar depois.",
+      "Abertura: o GTA Playbook diz capítulo 2 na página de armas, mas cita a ilha entre as paradas do capítulo 1. O guia usa o mais tarde."
     ],
     "verificadoEm": "2026-12-30"
   },
@@ -2329,7 +2553,11 @@
       "Limpe o esconderijo de gangue e pegue a arma."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -2432,7 +2660,11 @@
       "Uma logo na entrada, outra na sala."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

@@ -12,7 +12,8 @@ const Regiao = z.enum(REGIOES);
 export const Item = z.strictObject({
   id, nome: texto, nomeNoJogo: texto.optional(), categoria: id, regiao: Regiao, local: texto.optional(),
   comoChegar: z.array(texto).min(1), desde: texto.nullable(),
-  capitulo: z.number().int().min(1).max(5).nullable(),
+  // 1 a 5; 6 = so depois de terminar a historia; null = capitulo nao confirmado (o site esconde). capituloBase: de onde veio o capitulo.
+  capitulo: z.number().int().min(1).max(6).nullable(), capituloBase: citacao.optional(),
   perdivel: z.boolean(), prazo: z.strictObject({ marco: id, texto }).nullable(), depois: texto.nullable(),
   recompensa: texto.nullable(), contaPara100: triplo, trofeu: triplo, alerta: texto.nullable(),
   // Totais do jogo: meta = quantos os 100% pedem; total = quantos existem. Nao e progresso do jogador.

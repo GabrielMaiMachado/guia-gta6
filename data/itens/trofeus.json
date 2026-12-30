@@ -8,7 +8,11 @@
       "Ganhe os outros 54 troféus."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -42,7 +46,11 @@
       "Complete os 100%. Use a categoria Requisitos dos 100%."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -76,7 +84,11 @@
       "Conclua oito linhas de personagens. Veja a categoria Missões secundárias."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -112,7 +124,11 @@
       "Complete 250 acrobacias. Passar sob pontes é o jeito mais rápido."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -146,7 +162,11 @@
       "Ouro em todas as provas dos dois estandes de tiro (42). Compre antes o passe de US$ 5."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -180,7 +200,11 @@
       "Complete três conjuntos de cartas."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -214,7 +238,11 @@
       "Escaneie 100 locais com o WAiNK."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -282,7 +310,11 @@
       "Experimente uma vez cada um dos nove tipos de atividade. Progress > Activities mostra o que falta."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -316,7 +348,11 @@
       "Vença uma corrida de drone em cada uma das 14 lojas Top Fun."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -352,7 +388,11 @@
       "Vença 20 corridas diferentes. Repetir não conta."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -386,7 +426,11 @@
       "Termine um jogo de fliperama ou de TV."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/activities-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -422,7 +466,11 @@
       "Medite em todos os pontos. O último só aparece depois dos outros e pede os dois personagens."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/achievements-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -458,7 +506,11 @@
       "Complete 50 dos 80 desafios."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -492,7 +544,11 @@
       "Escaneie 100 veículos. Fique perto de uma avenida movimentada."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -526,7 +582,11 @@
       "Revele o mapa inteiro. De avião é mais rápido."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/achievements-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -628,7 +688,11 @@
       "Roube uma operação ilegal de cada uma das nove gangues. Veja Progress > Gangs."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -732,7 +796,11 @@
       "Derrube cinco inimigos em um único uso do Foco. Bom em esconderijos de gangues."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -800,7 +868,11 @@
       "Gaste US$ 100.000 em lojas. Armas, tatuagens e melhorias de carro contam."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1145,7 +1217,11 @@
       "Roube um jato estacionado no aeroporto VCIA e voe cerca de 1 km. Os portões citados são E3 e E4. Salve antes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1180,7 +1256,11 @@
       "Roube um tanque Rhino na base Mile Zero e saia com ele. Salve antes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1250,7 +1330,11 @@
       "Beba um Apple Martini, em pé, no bar do terraço do Ocean View. Outras bebidas não contam."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 4,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1319,7 +1403,11 @@
       "Força no máximo com os dois personagens. Treine em dupla."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/achievements-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1353,7 +1441,11 @@
       "Faça 500 ações que mudam o perfil criminal."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1459,7 +1551,11 @@
       "De moto, chute 10 pedestres em 60 segundos. Ruas cheias de Ocean Beach ajudam."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

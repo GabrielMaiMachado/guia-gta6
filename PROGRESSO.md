@@ -7,8 +7,9 @@ Regras: uma etapa por vez, com testes e commit local. **Push só depois do ok do
 No fim de cada etapa: `npx tsc --noEmit`, `npm run build`, `npm run teste`; testar em 320 e 390 px, no PC, sem internet e atualizando de versão antiga; atualizar este arquivo; dizer sem spoilers o que mudou e o que falta.
 
 - [x] **1. Virar consulta.** Saíram marcações, contadores, barras e backup de progresso. Ficaram os totais do jogo. A primeira abertura pergunta o capítulo. Exportar e importar só para os marcadores do mapa. Dados antigos do navegador preservados.
-  - [ ] PARADA: mostrar ao dono e esperar o ok. Depois publicar e fazer 2, 3 e 4 seguidas.
-- [ ] **2. Fechar brechas de spoiler.** 329 itens com `capitulo: null`: preencher com fonte. Corrigir os que têm capítulo em `desde` e não em `capitulo` (ex.: `vei-bravado-devil-s-rope-gauntlet`). Marcação própria para o que só libera depois da história. Sem base: esconder atrás de "Mostrar itens sem capítulo confirmado", desligado por padrão. Validador reprova as contradições. Testar lista, busca, mapa, garagem e totais. Atenção: a dica no alto da Garagem é buscada sem passar pelo filtro de capítulo.
+  - [x] Ok do dono e publicação em 30/12.
+- [x] **2. Fechar brechas de spoiler.** 325 dos 329 itens sem capítulo agora têm, com a fonte em `capituloBase`. Faltam 4, escondidos atrás de "Mostrar itens sem capítulo confirmado". Capítulo 6 = só depois da história. O validador reprova contradições entre `desde` e `capitulo`.
+  - Quando as fontes divergem sobre a abertura (gangues Kolt, Guardia e parte da San4San; Farm Fix), vale o capítulo mais tarde.
 - [ ] **3. Achar mais rápido.**
   - [ ] Início com busca grande e atalhos: Antes de avançar (em página própria), Dá recompensa, Easter eggs, Carros, Armas, Colecionáveis, Dinheiro, Mapa.
   - [ ] Cartão mostra o que é, onde fica e o que se ganha (ou diz que não há recompensa conhecida). Aberto: passos numerados, o que levar, desde, até, foto com licença, mapa e fontes.

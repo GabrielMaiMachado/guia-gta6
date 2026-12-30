@@ -57,7 +57,11 @@
       "Missões secundárias, Strangers and Freaks, entregas de carros e meditações entram na conta. Missões principais, não."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -275,7 +279,11 @@
       "Complete o assalto em 50 lojas diferentes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -319,7 +327,11 @@
       "Venda drogas a receptadores."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -545,7 +557,11 @@
       "Recupere os tesouros nos pontos de mergulho do Kenton. São sete conjuntos."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "powerpyx",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -585,7 +601,11 @@
       "Complete 15 conjuntos inteiros. Cartas soltas não contam."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -635,7 +655,11 @@
       "Abra a câmera do celular (cima no direcional) e escaneie com R1 (RB). Valem marcos, curiosidades, esculturas, outdoors e pichações No Flusher."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -681,7 +705,11 @@
       "Encontre todos os pontos no fundo do mar."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/underwater-discoveries-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -725,7 +753,11 @@
       "Leia 30. A conta junta 27 publicações e 7 trocas de livros. Há cinco na casa inicial."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "vicepedium",
+      "url": "https://vicepedium.com/en/guides/all-collectibles"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -765,7 +797,11 @@
       "Medite com o Jason e com a Lucia: cada ponto conta uma vez para cada um."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "vicepedium",
+      "url": "https://vicepedium.com/en/guides/all-collectibles"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -811,7 +847,11 @@
       "Encontre e destrua os flamingos espalhados pelo mapa."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -859,7 +899,11 @@
       "Escaneie os cartazes que liberam as duas playlists."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -905,7 +949,11 @@
       "Somam estilos de revistas para os dois personagens, tatuagens de revistas e 34 relógios de luxo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -949,7 +997,11 @@
       "Chegue em primeiro em 30 corridas diferentes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -993,7 +1045,11 @@
       "Ganhe ouro em 10 dos 13 desafios."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1037,7 +1093,11 @@
       "Há dois locais: Griffin Shooting Range e Rodgers Ranch. Em cada um, compre o passe de US$ 5."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1081,7 +1141,11 @@
       "Inicie os quatro jogos: três na TV de casa e Bang For Your Buck nos fliperamas. Basta começar cada um."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/activities-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1129,7 +1193,11 @@
       "Vença cinco oponentes diferentes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/activities-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1173,7 +1241,11 @@
       "Jogue em dois destes: King Gator, Frontier e Dino Golf Challenge. Golfe comum não conta."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/golf/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1221,7 +1293,11 @@
       "Acerte uma cesta em 90 tabelas diferentes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1265,7 +1341,11 @@
       "São 14 lojas Top Fun com 3 provas cada. Bata o tempo nas duas primeiras para abrir a terceira, que só precisa ser concluída."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1309,7 +1389,11 @@
       "Somam 130 saltos, 202 passagens sob pontes, 40 voos de lado e 25 saltos de paraquedas. Vale qualquer combinação."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1357,7 +1441,11 @@
       "Acompanhe em Progress > Challenges. Muitos se completam jogando normalmente, então deixe para o fim."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1449,7 +1537,11 @@
       "Escaneie com o WAiNK. Barcos e aeronaves contam, e você não precisa ter o veículo. Versões especiais (Standout) não contam."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1493,7 +1585,11 @@
       "Compre na Ammu-Nation ou pegue de inimigos. Basta ter tido a arma uma vez."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1537,7 +1633,11 @@
       "Estude com o binóculo; não precisa caçar. Cada raça de cachorro e gato conta em separado."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

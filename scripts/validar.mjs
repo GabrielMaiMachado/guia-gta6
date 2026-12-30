@@ -54,6 +54,14 @@ if (!erros.length) {
     if (i.confianca === 'divergente' && !i.divergencias.length) erro(i.id, 'divergente sem explicar');
     if (i.progresso?.total && i.progresso.meta > i.progresso.total) erro(i.id, 'meta maior que o total');
     if (i.verificadoEm > hoje) erro(i.id, 'data no futuro');
+    // Capitulo: o que o texto diz e o que esconde o item precisam concordar.
+    if (i.capituloBase) citar(i.id, [i.capituloBase]);
+    const citados = [...(i.desde ?? '').matchAll(/cap[ií]tulo (\d)/gi)].map(m => Number(m[1])), depois = /(terminar |fim d|depois d)a hist[oó]ria/i.test(i.desde ?? '');
+    if (i.capitulo === null && i.desde) erro(i.id, 'desde preenchido, mas capitulo vazio');
+    if (i.capitulo === null && i.capituloBase) erro(i.id, 'capituloBase sem capitulo');
+    if (citados.some(c => c !== i.capitulo)) erro(i.id, `desde cita o capitulo ${citados}, mas capitulo e ${i.capitulo}`);
+    if (depois !== (i.capitulo === 6)) erro(i.id, 'so depois da historia: capitulo 6 e desde "Depois de terminar a história" andam juntos');
+    if (i.capitulo === 6 && i.perdivel) erro(i.id, 'depois da historia nada e perdivel');
   }
   for (const c of capitulos) for (const n of [...c.perde, ...c.depois]) { citar(`capitulo ${c.numero}`, n.fontes); if (n.confianca === 'confirmado' && !independentes(n.fontes)) erro(`capitulo ${c.numero}`, 'nota confirmada sem 2 fontes independentes'); }
   if (meta.ultimaChecagem > hoje) erro('meta', 'data no futuro');
@@ -81,4 +89,4 @@ if (!erros.length) {
   }
 }
 if (erros.length) { console.error(`REPROVADO (${erros.length})\n` + erros.join('\n')); process.exit(1); }
-console.log(`Dados validos: ${itens.length} itens, ${fontes.length} fontes, ${lugares.lugares.length} lugares, spoilers ok.`);
+console.log(`Dados validos: ${itens.length} itens, ${fontes.length} fontes, ${lugares.lugares.length} lugares, ${itens.filter(i => i.capitulo === null).length} sem capitulo confirmado, spoilers ok.`);

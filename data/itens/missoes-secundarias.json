@@ -9,7 +9,11 @@
       "Salve antes de cada missão do Kyle e faça Race Against Yago assim que aparecer."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/strangers-and-freaks/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -271,7 +275,11 @@
       "Uma missão em duas fases: teste as defesas da casa dele."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -309,7 +317,11 @@
       "Vá ao Frank's Waffles e siga o Dr. Merle à noite."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

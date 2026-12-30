@@ -12,7 +12,11 @@
       "Depois de registrar, deixe uma vaga livre em uma garagem."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/trackers/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -49,7 +53,11 @@
       "Garagem de baixo. Código: 092319."
     ],
     "desde": "Capítulo 1",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -88,7 +96,11 @@
       "Estacionado na entrada de uma casa."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -119,7 +131,11 @@
       "Garagem de uma mansão. Desligue o alarme na parede e abra o portão."
     ],
     "desde": "Capítulo 1; dá para registrar a partir do 2",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -165,7 +181,11 @@
       "No píer particular."
     ],
     "desde": "Capítulo 1",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -200,7 +220,11 @@
       "Entre no hangar e leve."
     ],
     "desde": "Capítulo 1",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -231,7 +255,11 @@
       "Na pista de pouso."
     ],
     "desde": "Depois de Gone Fishing",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -262,7 +290,11 @@
       "Área sul da base. Faça um save separado antes."
     ],
     "desde": "Depois de Gone Fishing",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -303,7 +335,11 @@
       "Pista norte e hangares. Faça um save separado antes."
     ],
     "desde": "Depois de Gone Fishing",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -338,7 +374,11 @@
       "Procure pela base. Faça um save separado antes."
     ],
     "desde": "Depois de Gone Fishing",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -369,7 +409,11 @@
       "Limpe o local e saia dirigindo. Não tem rastreador."
     ],
     "desde": "Pegue no capítulo 1; registre a partir do 2",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -406,7 +450,11 @@
       "Atrás de uma casa, sem alarme. Entre pela cerca lateral."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -506,7 +554,11 @@
       "Ao lado do hangar da pista. Sem rastreador."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -537,7 +589,11 @@
       "Na pista de pouso."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -634,7 +690,11 @@
       "Embaixo de um toldo. Sem rastreador."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -665,7 +725,11 @@
       "Código da garagem: 360782."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -706,7 +770,11 @@
       "Código: 120113. Há alarme."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -751,7 +819,11 @@
       "Esconderijo de gangue. Sem rastreador; o Moses registra."
     ],
     "desde": "Capítulo 2, para registrar",
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/trackers/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -790,7 +862,11 @@
       "Entre no celeiro. Não precisa do Key Cloner."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -825,7 +901,11 @@
       "Garagem aberta atrás de uma casa."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -856,7 +936,11 @@
       "No paddock."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -887,7 +971,11 @@
       "Garagem do autódromo, pela porta lateral. Registro: US$ 14.000 no Moses."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -918,7 +1006,11 @@
       "Garagem de um trailer. Código: 6156, que está em um computador perto da torre de celular."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -953,7 +1045,11 @@
       "Código da garagem: 2727."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -988,7 +1084,11 @@
       "Sala secreta. Vá com um personagem só, entre 19h e 6h, e puxe a alavanca ao lado da porta grande."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1019,7 +1119,11 @@
       "Escondida no pântano. Não pode ser registrada."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1050,7 +1154,11 @@
       "Suba pela escada da ponte de embarque, dê ré e decole. Salve antes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1441,7 +1549,11 @@
       "Prêmio por escanear toda a arte de rua Ahol."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1476,7 +1588,11 @@
       "Destrancado e sem rastreador. Registro: cerca de US$ 3.650."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1494,7 +1610,9 @@
       }
     ],
     "confianca": "nao-confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -1507,7 +1625,11 @@
       "Garagem dos fundos, depois de limpar o local."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1538,7 +1660,11 @@
       "Atrás do esconderijo, depois de limpar."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1568,7 +1694,11 @@
       "Prêmio pelas 202 passagens sob pontes."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1598,7 +1728,11 @@
       "Prêmio pelos 40 voos de lado."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1628,7 +1762,11 @@
       "Presente por completar saltos com veículo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1690,7 +1828,11 @@
       "Vença os cinco desafios de pesca do Cal."
     ],
     "desde": "Capítulo 1",
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "screenrant",
+      "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

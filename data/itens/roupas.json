@@ -50,7 +50,11 @@
       "É o prêmio do [[segredo da torre de rádio|portal da Vice City de 2002]]. Só com o Jason, entre 19h e 6h."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -91,7 +95,11 @@
       "Nas ruínas, use o bongo e acerte o bloco translúcido enquanto durar o efeito."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -134,7 +142,11 @@
       "Vença The Gentrifier e pegue a máscara na mesa do trailer dele."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -218,7 +230,11 @@
       "Pegue de graça dentro do contêiner."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -253,7 +269,11 @@
       "Mesa de madeira atrás da casa colorida ao norte da Vela Rota Drive."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -284,7 +304,11 @@
       "Hangar de barcos no nordeste, na bancada da parede norte."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -315,7 +339,11 @@
       "Cabana de caçadores, sobre uma gaiola. Vá de barco."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -346,7 +374,11 @@
       "No alto da ponte, em uma bolsa laranja sobre a viga. Suba pelas escadas do lado sul, com o Jason."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -377,7 +409,11 @@
       "Na bancada dos fundos."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -408,7 +444,11 @@
       "Entre pela porta da frente e procure ao lado de um globo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -439,7 +479,11 @@
       "A camiseta está no caminhão amarelo ao lado; o boné, no guarda-sol da frente."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -470,7 +514,11 @@
       "Na van parada do lado de fora."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -501,7 +549,11 @@
       "Em uma mesa da festa na água. Vá de barco."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

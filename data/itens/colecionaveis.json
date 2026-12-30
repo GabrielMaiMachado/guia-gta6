@@ -10,7 +10,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -53,7 +57,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -93,7 +101,11 @@
       "Com 10 escaneadas, você ganha acesso à garagem do esconderijo. Código: 8554013."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/map/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -138,7 +150,11 @@
       "Depois, fale com o gerente do restaurante Peewees em Belville."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -181,7 +197,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/underwater-discoveries-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -224,7 +244,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -264,7 +288,11 @@
       "Venda ao Kenton ou em casas de penhor."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -300,7 +328,11 @@
       "Procure no fundo do mar e venda ao Kenton ou em casas de penhor."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/underwater-discoveries-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -522,7 +554,11 @@
       "Aunt Zola's Soul Food: ao lado do caixa."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -557,7 +593,11 @@
       "TWA Ponya Tattoo, na Del Rio Blvd: na mesa da entrada."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -592,7 +632,11 @@
       "Drip Drops, na Del Rio Blvd: no balcão, atrás do monitor."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -627,7 +671,11 @@
       "Clube Jack of Hearts, 2º andar: em um caixote na cabine de gravação leste."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "vicepedium",
+      "url": "https://vicepedium.com/en/guides/all-collectibles"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -662,7 +710,11 @@
       "Boate The Vault: cartaz vermelho na entrada."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -697,7 +749,11 @@
       "Banco de areia mais ao norte, perto de Belpoint. Vá nadando ou de barco."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -732,7 +788,11 @@
       "Doca ao lado de uma torre de observação. Vá de aerobarco."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -767,7 +827,11 @@
       "Na margem do Emerald River. Dá para chegar de carro."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -802,7 +866,11 @@
       "Siga a estrada para dentro do cânion. O ponto fica junto aos trilhos."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -837,7 +905,11 @@
       "Em frente às ruínas da fábrica de papel Lawton Co., ao lado da roda antiga."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -872,7 +944,11 @@
       "Ao norte do reservatório, no pé da torre de observação."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -907,7 +983,11 @@
       "Siga o rio a noroeste de Tallaloko até o alto da cachoeira."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -942,7 +1022,11 @@
       "Siga a praia para o leste até as pedras."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -977,7 +1061,11 @@
       "Só aparece no mapa depois de todas as outras. Exige os dois personagens."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1292,7 +1380,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1338,7 +1430,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1384,7 +1480,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1430,7 +1530,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1476,7 +1580,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1522,7 +1630,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1568,7 +1680,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1614,7 +1730,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1660,7 +1780,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1706,7 +1830,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1752,7 +1880,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1798,7 +1930,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1844,7 +1980,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1890,7 +2030,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1936,7 +2080,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1982,7 +2130,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -2028,7 +2180,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -2074,7 +2230,11 @@
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

@@ -16,6 +16,8 @@ Trabalhe só nesta pasta. O repositório é público: nada pessoal, senha ou tok
 - Ao borrar um nome novo, proteja-o: `node scripts/termo.mjs "Nome"`. Só o hash é salvo.
 - `id` e nome de arquivo nunca levam nome sensível.
 - Se o conteúdo só aparece a partir de um capítulo, preencha `capitulo`: isso o esconde antes. Na dúvida, use o capítulo mais tarde.
+- `capitulo`: 1 a 5; **6 = só depois de terminar a história**, com `desde` "Depois de terminar a história"; `null` = sem base, e o site esconde atrás de "Mostrar itens sem capítulo confirmado". Não chute. Ponha a fonte do capítulo em `capituloBase`.
+- O mapa inteiro abre no capítulo 1 (GTA Playbook). Lugar do mundo aberto sem missão, ferramenta ou personagem exigido: capítulo 1.
 - Se o validador acusar um falso positivo (nome de rua, por exemplo), mude o texto. Não enfraqueça a regra.
 
 ## Fontes

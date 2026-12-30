@@ -25,7 +25,11 @@ const cap = () => estado.capitulo ?? 1;
 
 /* ---------- filtro anti-spoiler: tudo passa por aqui ---------- */
 const liberado = (c: number | null) => c === null || c <= cap();
-const visiveis = () => itens.filter(i => liberado(i.capitulo));
+// Item sem capitulo confirmado pode ser spoiler: so aparece se a pessoa pedir, ou se ja terminou a historia.
+const visivel = (i: TItem) => i.capitulo === null ? estado.semCapitulo || cap() === TERMINOU : i.capitulo <= cap();
+const visiveis = () => itens.filter(visivel);
+const nomeCap = (n: number | null) => n === null ? 'Não confirmado' : n === TERMINOU ? 'Depois da história' : `Capítulo ${n}`;
+const chaveSemCap = () => cap() === TERMINOU ? '' : `<label class="camada so"><input type="checkbox" data-semcap ${estado.semCapitulo ? 'checked' : ''}><span class="texto">Mostrar itens sem capítulo confirmado<small>${itens.filter(i => i.capitulo === null).length} no guia. Podem ser de capítulos seguintes.</small></span></label>`;
 
 /* ---------- texto ---------- */
 const esc = (s: string) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
@@ -72,7 +76,7 @@ function cartao(i: TItem) {
   <div class="corpo" data-corpo="${i.id}">${abertos.has(i.id) ? visuais(i) : ''}</div>
   ${i.alerta ? `<p class="aviso">${rico(i.alerta)}</p>` : ''}
   <ul class="passos">${i.comoChegar.map(t => `<li>${rico(t)}</li>`).join('')}</ul>
-  <dl>${linha('Onde', esc(i.local ? i.regiao === 'Não informada' ? i.local : `${i.local} (${i.regiao})` : i.regiao))}${linha('Desde', i.desde && rico(i.desde))}${linha('Até', i.prazo && rico(i.prazo.texto))}${linha('Se passar', i.depois && rico(i.depois))}${linha('Recompensa', i.recompensa && rico(i.recompensa))}${linha('Para os 100%', conta)}${linha('No jogo', i.nomeNoJogo ? esc(i.nomeNoJogo) : null)}${linha('Capítulo', i.capitulo ? String(i.capitulo) : 'Início não confirmado')}</dl>
+  <dl>${linha('Onde', esc(i.local ? i.regiao === 'Não informada' ? i.local : `${i.local} (${i.regiao})` : i.regiao))}${linha('Desde', i.desde && rico(i.desde))}${linha('Até', i.prazo && rico(i.prazo.texto))}${linha('Se passar', i.depois && rico(i.depois))}${linha('Recompensa', i.recompensa && rico(i.recompensa))}${linha('Para os 100%', conta)}${linha('No jogo', i.nomeNoJogo ? esc(i.nomeNoJogo) : null)}${linha('Capítulo', nomeCap(i.capitulo) + (i.capituloBase ? ` <small>(${links([i.capituloBase])})</small>` : ''))}</dl>
   ${i.divergencias.length ? `<div class="diverge"><h4>Onde as fontes discordam</h4><ul>${i.divergencias.map(t => `<li>${rico(t)}</li>`).join('')}</ul></div>` : ''}
   <p class="fontes">Fontes: ${links(i.fontes)}. Verificado em ${dataBr(i.verificadoEm)}.</p></details></li>`;
 }
@@ -151,7 +155,7 @@ function lista() {
   for (const i of r) grupos.set(i.categoria, [...grupos.get(i.categoria) ?? [], i]);
   $('#total').textContent = itensN(r.length);
   $('#resultado').innerHTML = [...grupos].map(([c, l]) => { const ab = tudo || gruposAbertos.has(c); return `<details class="grupo" data-cat="${c}" ${ab ? 'open' : ''}><summary>${icone(c)}<h3>${esc(nomeCat(c))} <span class="placar">${l.length}</span></h3></summary><ul class="lista">${ab ? l.map(cartao).join('') : ''}</ul></details>`; }).join('')
-    || '<p class="guia">Nada encontrado. Tire algum filtro, ou o item pode ser de um capítulo que você ainda não alcançou.</p>';
+    || '<p class="guia">Nada encontrado. Tire algum filtro, ou o item pode ser de um capítulo que você ainda não alcançou ou não tem capítulo confirmado.</p>';
 }
 function guia() {
   const v = visiveis(), op = (l: [string, string][], a: string) => l.map(([x, t]) => `<option value="${esc(x)}" ${x === a ? 'selected' : ''}>${esc(t)}</option>`).join('');
@@ -166,8 +170,8 @@ function guia() {
   <div class="chips linha">${chip('perde', 'Perdível')}${chip('cem', 'Conta para 100%')}${chip('rec', 'Dá recompensa')}</div>
   <div class="selects"><select data-f="cat" aria-label="Categoria"><option value="">Categoria</option>${op(cats.map(c => [c.id, c.nome]), filtro.cat)}</select>
   <select data-f="reg" aria-label="Região"><option value="">Região</option>${op(regs.map(r => [r, r]), filtro.reg)}</select>
-  <select data-f="cap" aria-label="Capítulo"><option value="">Capítulo</option>${op(caps.map(c => [String(c), `Capítulo ${c}`]), filtro.cap)}</select></div>
-  <div id="resultado"></div>`;
+  <select data-f="cap" aria-label="Capítulo"><option value="">Capítulo</option>${op(caps.map(c => [String(c), nomeCap(c)]), filtro.cap)}</select></div>
+  <div id="resultado"></div>${chaveSemCap()}`;
   $('#q').addEventListener('input', e => { filtro.q = (e.target as HTMLInputElement).value; lista(); });
   tela.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-f]').forEach(el => el.addEventListener('change', () => {
     (filtro as Record<string, unknown>)[el.dataset.f!] = el instanceof HTMLInputElement ? el.checked : el.value; lista();
@@ -184,7 +188,7 @@ function cobertura() {
 function ajustes() {
   tela.innerHTML = `<div class="topo"><h1>Ajustes</h1></div>
   <label class="cap larga"><span>Estou no</span><select id="cap">${opcoesCap()}</select></label>
-  <p class="guia">Serve só para esconder o que é dos capítulos seguintes.</p>
+  <p class="guia">Serve só para esconder o que é dos capítulos seguintes.</p>${chaveSemCap()}
   <h2>Meus marcadores do mapa</h2><p class="guia">Os marcadores que você cria no mapa ficam só neste aparelho. Exporte para guardar ou levar para outro.</p>
   <div class="botoes"><button id="baixar" class="botao">Exportar arquivo</button><button id="copiar" class="botao leve">Copiar texto</button></div>
   <h2>Importar marcadores</h2><p class="guia">Os importados se somam aos que você já tem. Nada é apagado.</p>
@@ -222,7 +226,7 @@ function ajustes() {
 const TIPOS: [string, string][] = [['', 'Todos'], ['veiculos', 'Carros'], ['moto', 'Motos'], ['aviao', 'Aeronaves'], ['barco', 'Barcos']];
 let tipo = '';
 function garagem() {
-  const todos = visiveis().filter(i => i.categoria === 'veiculos' && i.id !== 'vei-como-guardar'), dica = itens.find(i => i.id === 'vei-como-guardar');
+  const todos = visiveis().filter(i => i.categoria === 'veiculos' && i.id !== 'vei-como-guardar'), dica = visiveis().find(i => i.id === 'vei-como-guardar');
   const l = todos.filter(i => !tipo || tipoVeiculo(i) === tipo).sort((a, b) => Number(!foto(a)) - Number(!foto(b)));
   tela.innerHTML = `<div class="topo"><h1>Garagem</h1><span class="guia" id="placar-gar">${l.length === 1 ? '1 veículo' : `${l.length} veículos`}</span></div>
   <div class="chips linha" role="group" aria-label="Tipo">${TIPOS.filter(([k]) => !k || todos.some(i => tipoVeiculo(i) === k)).map(([k, t]) => `<label class="chip"><input type="radio" name="tipo" value="${k}" ${tipo === k ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div>
@@ -336,7 +340,7 @@ async function telaMapa(alvo?: string) {
   const el = document.querySelector<HTMLElement>('#mapa'); if (!el || el.childElementCount) return;
   mapaVivo = criar(el, { itens: noMapaAgora, lugares: lugaresAgora, nomes: () => camadas.nomes ? lugares.nomes : [], meus: () => Object.entries(estado.pinos), abrir: l => mostrarItem(l), lugar: mostrarLugar, meu: id => mostrarMeu(id), segurar: mostrarPonto, vazio: () => { (document.activeElement as HTMLElement | null)?.blur(); if (!$('#m-achados').hidden) { $<HTMLInputElement>('#m-q').value = ''; buscarNoMapa(); } else previa('', null); } });
   el.dataset.pronto = '1';
-  if (rota) { rota.l = rota.l.filter(i => liberado(i.capitulo)); mapaVivo.rota(rota.de, rota.l); }
+  if (rota) { rota.l = rota.l.filter(visivel); mapaVivo.rota(rota.de, rota.l); }
   if (item) irAoItem(item); else if (regiao.length) mapaVivo.caixa(regiao.map(pontoDe));
   $('#m-perde').addEventListener('change', e => { camadas.perde = (e.target as HTMLInputElement).checked; guardarCamadas(); });
   $('#m-q').addEventListener('input', buscarNoMapa);
@@ -376,6 +380,7 @@ document.addEventListener('click', e => {
   e.preventDefault(); e.stopPropagation();
   const s = document.createElement('span'); s.className = 'revelado'; s.textContent = b.dataset.real!; b.replaceWith(s);
 });
+document.addEventListener('change', e => { const c = e.target as HTMLInputElement; if (c.matches('[data-semcap]')) { estado.semCapitulo = c.checked; salvar(); desenhar(); } });
 document.addEventListener('toggle', e => { const d = e.target as HTMLDetailsElement;
   if (!(d instanceof HTMLDetailsElement)) return;
   if (d.matches('.grupo')) { const c = d.dataset.cat!, ul = d.querySelector('ul')!; if (d.open && !ul.children.length) ul.innerHTML = grupos.get(c)!.map(cartao).join(''); d.open ? gruposAbertos.add(c) : gruposAbertos.delete(c); return; }

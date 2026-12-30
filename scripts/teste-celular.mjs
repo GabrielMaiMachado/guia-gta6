@@ -30,7 +30,7 @@ const salvoEm = p => p.evaluate(k => JSON.parse(localStorage.getItem(k)), K);
 const ir = async (p, t) => { await p.goto(url + '#/' + t); await p.waitForSelector(`body[data-tela="${t}"]`); if (t === 'mapa') await p.waitForSelector('#mapa[data-pronto]'); };
 const abrirGrupos = p => p.evaluate(async () => { document.querySelectorAll('details').forEach(d => { d.open = true; }); await new Promise(r => setTimeout(r, 150)); document.querySelectorAll('details').forEach(d => { d.open = true; }); });
 const nomeNeutro = i => i.nome.replace(/\[\[([^|]+)\|[^\]]+\]\]/g, '$1');
-const porCap = n => itens.filter(i => i.capitulo === null || i.capitulo <= n);
+const porCap = n => itens.filter(i => n === 6 || i.capitulo !== null && i.capitulo <= n);
 const comCap = async (n, w) => { const [c, p] = await novo(w, 844, 'block', { versao: 1, capitulo: n }); await c.route(/\/(mapa|img)\//, r => r.abort()); return [c, p]; };
 
 // Cada bloco usa um navegador limpo, entao podem rodar juntos.
@@ -52,7 +52,7 @@ const blocos = {
   async futuros() {
     await Promise.all([1, 2, 3, 4].map(async n => {
       const [c, p] = await comCap(n); await ir(p, 'guia');
-      const fut = itens.filter(i => i.capitulo > n);
+      const fut = itens.filter(i => i.capitulo === null || i.capitulo > n);
       const vazou = await p.evaluate(async fut => { const q = document.querySelector('#q'), r = []; for (const i of fut) { q.value = i.nome; q.dispatchEvent(new Event('input')); document.querySelectorAll('.grupo').forEach(g => { g.open = true; }); await new Promise(r => setTimeout(r)); if (document.querySelector(`[data-id="${i.id}"]`)) r.push(i.id); } q.value = ''; q.dispatchEvent(new Event('input')); return r; }, fut.map(({ id, nome }) => ({ id, nome: nome.replace(/\[\[([^|]+)\|[^\]]+\]\]/g, '$1') })));
       assert.deepEqual(vazou, []);
       assert.equal(await p.locator('#total').textContent(), `${porCap(n).length} itens`);
@@ -61,9 +61,15 @@ const blocos = {
       assert.deepEqual(ids.filter(x => fut.some(i => i.id === x)), []);
       await ir(p, 'mapa'); const livres = porCap(n).map(i => nomeNeutro(i)), so = fut.map(i => nomeNeutro(i)).filter(x => !livres.includes(x));
       const noMapa = await p.evaluate(so => { const q = document.querySelector('#m-q'), r = []; for (const s of so) { q.value = s; q.dispatchEvent(new Event('input')); for (const b of document.querySelectorAll('#m-achados button span')) if (b.firstChild.textContent === s) r.push(s); } return r.length; }, so);
-      assert.equal(noMapa, 0, 'item futuro na busca do mapa'); await c.close();
+      assert.equal(noMapa, 0, 'item futuro na busca do mapa');
+      await ir(p, 'garagem'); const gar = await p.locator('[data-ficha], .cartao').evaluateAll(l => l.map(x => x.dataset.ficha ?? x.dataset.id)); assert.ok(gar.length); assert.deepEqual(gar.filter(x => fut.some(i => i.id === x)), [], 'item futuro na garagem'); await c.close();
     }));
-    ok('capitulos futuros ocultos na lista, mapa, busca, filtro e totais, em cada capitulo');
+    ok('capitulos futuros e itens sem capitulo ocultos na lista, mapa, busca, garagem, filtro e totais, em cada capitulo');
+  },
+  async semCapitulo() {
+    const [c, p] = await comCap(1); const nulos = itens.filter(i => i.capitulo === null); await ir(p, 'guia'); const total = n => p.waitForFunction(t => document.querySelector('#total').textContent === t, n + ' itens');
+    await total(porCap(1).length); if (nulos.length) { await p.locator('[data-semcap]').check(); await total(porCap(1).length + nulos.length); await p.reload(); await total(porCap(1).length + nulos.length); await p.locator('[data-semcap]').uncheck(); await total(porCap(1).length); }
+    ok('itens sem capitulo so aparecem com a opcao ligada'); await c.close();
   },
   async uso() {
     const [c, p] = await novo(); await ir(p, 'inicio');
@@ -97,7 +103,7 @@ const blocos = {
     await p.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
     await p.waitForFunction(async () => { const k = (await caches.keys()).filter(x => x.startsWith('guia-gta6-')); return k.length === 1 && k[0].includes('nova'); });
     await p.reload(); await p.waitForSelector('.cartao'); await p.selectOption('#cap', '1');
-    await p.waitForFunction(k => JSON.parse(localStorage.getItem(k)).capitulo === 1, K); assert.deepEqual(await salvoEm(p), { ...velho, capitulo: 1 });
+    await p.waitForFunction(k => JSON.parse(localStorage.getItem(k)).capitulo === 1, K); assert.deepEqual(await salvoEm(p), { ...velho, capitulo: 1, semCapitulo: false });
     ok('versao antiga: usa o capitulo salvo e guarda marcacoes, contagens e marcadores');
     await c.setOffline(true); await p.reload(); await p.waitForSelector('.cartao'); await ir(p, 'mapa'); assert.equal((await salvoEm(p)).pinos.mabc.texto, 'meu');
     ok('abre sem internet'); await c.close();
@@ -108,7 +114,7 @@ const blocos = {
     for (const t of ['isto nao e nada', JSON.stringify({ ...antigo, pinos: {} })]) { await p.fill('#colar', t); await p.click('#importar'); assert.deepEqual(await salvoEm(p), meu); }
     await p.setInputFiles('#arq', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(antigo)) });
     await p.waitForFunction(k => Object.keys(JSON.parse(localStorage.getItem(k)).pinos).length === 2, K);
-    assert.deepEqual(await salvoEm(p), { ...meu, pinos: { ...antigo.pinos, ...meu.pinos } });
+    assert.deepEqual(await salvoEm(p), { ...meu, semCapitulo: false, pinos: { ...antigo.pinos, ...meu.pinos } });
     const [d] = await Promise.all([p.waitForEvent('download'), p.click('#baixar')]); assert.deepEqual(Object.keys(JSON.parse(fs.readFileSync(await d.path(), 'utf8'))).sort(), ['pinos', 'tipo', 'versao']);
     ok('exportar e importar so marcadores: soma, aceita backup antigo e recusa o resto'); await c.close();
   },

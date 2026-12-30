@@ -1,10 +1,10 @@
-// O que fica guardado no aparelho: o capitulo escolhido (so serve para esconder spoilers) e os marcadores proprios do mapa.
+// O que fica guardado no aparelho: o capitulo escolhido e a opcao de ver itens sem capitulo (so servem para esconder spoilers) e os marcadores proprios do mapa.
 // A chave e o formato vem da versao antiga, que tambem guardava marcacoes ('marcados' e 'contagens').
 // O guia nao usa mais essas marcacoes, mas nunca as apaga: tudo o que nao e nosso volta como estava.
 export const CHAVE = 'guia-gta6:progresso';
 export interface MeuPino { p: [number, number]; texto: string }
-export interface Estado { capitulo: number | null; pinos: Record<string, MeuPino> }
-export const vazio = (): Estado => ({ capitulo: null, pinos: {} });
+export interface Estado { capitulo: number | null; semCapitulo: boolean; pinos: Record<string, MeuPino> }
+export const vazio = (): Estado => ({ capitulo: null, semCapitulo: false, pinos: {} });
 const obj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
 
 function abrir(texto: string): Record<string, unknown> {
@@ -19,7 +19,7 @@ function lerPinos(v: unknown) {
 }
 export function ler(texto: string): Estado {
   const d = abrir(texto), c = d.capitulo as number;
-  return { capitulo: Number.isInteger(c) && c >= 1 && c <= 6 ? c : null, pinos: lerPinos(d.pinos) };
+  return { capitulo: Number.isInteger(c) && c >= 1 && c <= 6 ? c : null, semCapitulo: d.semCapitulo === true, pinos: lerPinos(d.pinos) };
 }
 // Troca so o capitulo e os marcadores no texto que ja estava salvo.
 export function gravar(salvo: string | null, e: Estado): string {

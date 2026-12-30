@@ -381,7 +381,11 @@
       "Abra a porta na exploração livre."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gamechecklists",
+      "url": "https://game-checklists.com/gta6/properties-checklist/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -422,7 +426,11 @@
       "Vença os cinco desafios de pesca do Cal."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/guides/fishing/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -625,7 +633,11 @@
       "Escaneie toda a arte de rua Ahol."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,

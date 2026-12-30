@@ -9,7 +9,11 @@
       "Bomba adesiva também abre alguns cofres, mas chama a polícia."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -95,7 +99,11 @@
       "Onde está a pista: mesmo mapa da Brooks Boatworks."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -125,7 +133,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 2; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -139,7 +149,11 @@
       "Onde está a pista: mapa na parede do escritório."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -169,7 +183,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 2; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -183,7 +199,11 @@
       "Onde está a pista: parede em frente ao cofre."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -227,7 +247,11 @@
       "Onde está a pista: bloco de notas no escritório."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 2,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -257,7 +281,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 2; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -271,7 +297,11 @@
       "Onde está a pista: computador do térreo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "leonidachronicle",
+      "url": "https://leonidachronicle.net/secret-locations"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -315,7 +345,11 @@
       "Onde está a pista: e-mail no computador da cozinha."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -359,7 +393,11 @@
       "Onde está a pista: bilhete na geladeira do escritório."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -403,7 +441,11 @@
       "Onde está a pista: bilhete na sala dos fundos."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -433,7 +475,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -447,7 +491,11 @@
       "Onde está a pista: mapa no escritório."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -477,7 +525,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -491,7 +541,11 @@
       "Onde está a pista: mapa na parede do Saber Facility."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -521,7 +575,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -535,7 +591,11 @@
       "Onde está a pista: anotação na parede."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -565,7 +625,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 3; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -579,7 +641,11 @@
       "Onde está a pista: e-mail no computador; entre pela escotilha do teto."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -623,7 +689,11 @@
       "Onde está a pista: data no computador e números no alvo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -667,7 +737,11 @@
       "Onde está a pista: e-mail no notebook do contêiner."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -711,7 +785,11 @@
       "Onde está a pista: bandeira perto da saída."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -755,7 +833,11 @@
       "Onde está a pista: bloco de notas."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 5,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -785,7 +867,9 @@
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "Abertura: o RaidDex associa este lugar ao capítulo 5; o GTA Playbook lista como aberto desde o 1. O guia usa o mais tarde."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {
@@ -799,7 +883,11 @@
       "Onde está a pista: bilhete antigo no terraço."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "viceagent",
+      "url": "https://vice-agent.com/easter-eggs/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -847,7 +935,11 @@
       "Onde está a pista: o homem na banheira diz os números."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -887,7 +979,11 @@
       "Onde está a pista: bandeiras do campo de golfe."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -929,7 +1025,11 @@
       "Onde está a pista: dígitos nos cartões-postais."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -973,7 +1073,11 @@
       "Onde está a pista: parede ao lado do quadro verde."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1013,7 +1117,11 @@
       "Onde está a pista: 05 na porta e 21 no porão."
     ],
     "desde": "Depois das missões do Kenton",
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/map/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1053,7 +1161,11 @@
       "Onde está a pista: enigma no computador (senha CLEAVES)."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1097,7 +1209,11 @@
       "Onde está a pista: riscado na prateleira, embaixo da carta."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1181,7 +1297,11 @@
       "Onde está a pista: ímãs da geladeira."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1216,7 +1336,11 @@
       "Código: 7869."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1258,7 +1382,11 @@
       "Onde está a pista: caixa vermelha na bancada."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1326,7 +1454,11 @@
       "Onde está a pista: giz no telhado do banheiro externo."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1372,7 +1504,11 @@
       "Onde está a pista: quatro últimos dígitos do telefone no bilhete."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1404,7 +1540,11 @@
       "Onde está a pista: bilhete roxo na torre."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "raiddex",
+      "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1444,7 +1584,11 @@
       "Onde está a pista: duas fotos enviadas por e-mail."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 3,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/weapons/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1484,7 +1628,11 @@
       "Onde está a pista: e-mails no computador."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/chapters/chapter-1/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
@@ -1519,7 +1667,11 @@
       "Código: 1426 (só a porta dos fundos)."
     ],
     "desde": null,
-    "capitulo": null,
+    "capitulo": 1,
+    "capituloBase": {
+      "fonte": "gtaplaybook",
+      "url": "https://gtaplaybook.com/gta6/robberies/"
+    },
     "perdivel": false,
     "prazo": null,
     "depois": null,
