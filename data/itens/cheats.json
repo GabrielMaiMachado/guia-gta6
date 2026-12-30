@@ -1,0 +1,310 @@
+[
+  {
+    "id": "ch-aviso",
+    "nome": "Leia antes: cheats desligam troféus e saves",
+    "categoria": "cheats",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Qualquer cheat desativa troféus, conquistas e o salvamento até o fim da sessão, inclusive os visuais.",
+      "Salve antes. Para voltar ao normal, feche o jogo por completo, abra de novo e carregue o save anterior ao cheat.",
+      "Os 100% não exigem nenhum cheat."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Desligar o cheat não basta.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/cheats/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/cheats/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/do-gta-6-cheats-turn-off-trophies-and-achievements/"
+      },
+      {
+        "fonte": "beebom",
+        "url": "https://beebom.com/do-cheats-disable-trophies-in-gta-6/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O Beebom, em texto do dia 18/11, dizia que dava para salvar normalmente. GTA Playbook, Game-Checklists e games.gg dizem que não."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ch-como-digitar",
+    "nome": "Como digitar",
+    "categoria": "cheats",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Aperte cima no direcional para abrir o celular.",
+      "Segure L1 e aperte R1 (LB e RB no Xbox). Continue segurando e digite as setas.",
+      "Os códigos são os mesmos no PS5 e no Xbox. Cada um precisa ser liberado antes, em Progress > Cheats."
+    ],
+    "desde": "Depois de terminar a história",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/cheats/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/cheats/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ch-jogador",
+    "nome": "Cheats de jogador",
+    "categoria": "cheats",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "$250,000: ↑ → ↓ ← ↑ ← ↓ →. Libera com: terminar a história.",
+      "Drunk: ↑ ← → ↑ ↑ ← → ↑ ← →. Libera com: gastar US$ 2.500 em bebida.",
+      "Raise Heat Level: ← ↓ → ↓ ↑ ↓ ↑. Libera com: despistar 3 estrelas 25 vezes.",
+      "Raise Wanted Level: ← ↓ → ↓ ↑ → ↑. Libera com: despistar 3 estrelas 50 vezes.",
+      "Unlimited Focus: ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →. Libera com: terminar a história.",
+      "No Fall Damage: ↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓. Libera com: sobreviver a 20 quedas de 12 m.",
+      "Parachute: → ↑ ← ↑ → ↑ ← ↑ →. Libera com: 50 saltos de 300 pés ou mais.",
+      "Body Armor: ↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓. Libera com: 100 treinos na academia.",
+      "Repair Vehicle: → ↓ ↓ → ↓ → → ↓. Libera com: vencer 10 corridas em autódromos.",
+      "Unlimited Nitrous: → ↓ ↓ → ↓ → → ←. Libera com: 50 saltos com veículo."
+    ],
+    "desde": "Depois de terminar a história",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro, Foco, colete, paraquedas e outros",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/cheats/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/cheats/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ch-combate",
+    "nome": "Cheats de armas e combate",
+    "categoria": "cheats",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Max Ammo: ↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←. Libera com: 25 medalhas de bronze no estande.",
+      "Infinite Ammo: ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓. Libera com: 25 medalhas de prata no estande.",
+      "No Reload: ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑. Libera com: 25 medalhas de ouro no estande.",
+      "All Explosive Weapons: → ↑ ← ↑ → ↑ ← ↑ ←. Libera com: lançar 100 granadas.",
+      "Incendiary Ammo: ↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓. Libera com: queimar 100 inimigos.",
+      "Exploding Bottles: ↓ ↑ ← ← → ↓ ↓ ↑ ←. Libera com: lançar 100 molotovs.",
+      "Explosive Shotgun: ↓ ↑ → ↓ ← ↓ ↑ → ↓ ←. Libera com: atingir 100 inimigos com explosão.",
+      "Hauners H-AT: → ↑ ← ↑ → ↑ ← ↑ ↑. Libera com: explodir 100 veículos.",
+      "Attack Force: ↓ ↑ ← ← → ↓ ↓ ↑ ↓. Libera com: terminar a história.",
+      "Exploding Balls: ↓ ↑ ← ← → ↓ ↓ ↑ →. Libera com: atingir 20 inimigos com explosão.",
+      "Vehicle Force: ↓ ↑ ← ← → ↓ ← ↑ ↓. Libera com: derrubar 25 inimigos com veículo."
+    ],
+    "desde": "Depois de terminar a história",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Munição, explosivos e força",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/cheats/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/cheats/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ch-veiculos",
+    "nome": "Cheats de veículos",
+    "categoria": "cheats",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Interstate Ambulance: ← ↑ → ↓ ← → → →. Libera com: descobrir o veículo.",
+      "Airboat 09: ← ↑ → ↓ ← ↓ ↑ →. Libera com: 5 desafios de sobrevivência.",
+      "Bravado Banshee: ← ↑ → ↓ ← → ↑ ←. Libera com: todos os desafios de combate.",
+      "Tuff BMX: ← ↑ → ↓ ← ← ↑ →. Libera com: 5 desafios de fitness.",
+      "Maibatsu Boomazoom: ← ↑ → ↓ ← ← ↑ ←. Libera com: 5 desafios de compras.",
+      "Nagasaki Carbon RS: ← ↑ → ↓ ← ← ↑ ↑. Libera com: todos os desafios de exploração.",
+      "'65 Vapid Dominator: ← ↑ → ↓ ← → ← →. Libera com: todos os desafios de fitness.",
+      "Progen Emerus: ← ↑ → ↓ ← → ↑ →. Libera com: todos os desafios de veículos.",
+      "Inflatable Flamingo: ← ↑ → ↓ ← ↓ ↑ ↓. Libera com: destruir 50 flamingos.",
+      "MTL Pumper: ← ↑ → ↓ ← → → ↑. Libera com: descobrir o veículo.",
+      "Vapid Stanier G2 Taxi: ← ↑ → ↓ ← → → ←. Libera com: 5 desafios de esporte.",
+      "Hauners P-996 Lazer: ← ↑ → ↓ ← ↑ ↑ ↓. Libera com: todos os 80 desafios.",
+      "HVY Bulldozer: ← ↑ → ↓ ← → → ↓. Libera com: descobrir o veículo.",
+      "Lapwing Mallard: ← ↑ → ↓ ← ↑ ↑ ↑. Libera com: 5 desafios de veículos.",
+      "Brimstone Golfer: ← ↑ → ↓ ← → ↑ ↓. Libera com: todos os desafios de esporte.",
+      "Hauners Rhino Tank: ← ↑ → ↓ ← → ← ↑. Libera com: todos os desafios de sobrevivência.",
+      "Maibatsu Sanchez: ← ↑ → ↓ ← ← → ↑. Libera com: 5 desafios criminais.",
+      "Nagasaki Sea Sparrow: ← ↑ → ↓ ← ↑ ↑ →. Libera com: 5 desafios de exploração.",
+      "Speeder 700 GT: ← ↑ → ↓ ← ↓ ↑ ↑. Libera com: 5 desafios de combate.",
+      "Truffade Thrax: ← ↑ → ↓ ← → ↑ ↑. Libera com: todos os desafios de compras.",
+      "Western Zombie Bobber: ← ↑ → ↓ ← ← ↑ ↓. Libera com: todos os desafios criminais."
+    ],
+    "desde": "Depois de terminar a história",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "21 veículos",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/cheats/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/cheats/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ch-tempo",
+    "nome": "Cheats de hora e clima",
+    "categoria": "cheats",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Move Time Forward: ↓ → ↑ ↓ → ↑ ↑. Libera com: achar 10 relógios.",
+      "Pause Time of Day: ↓ → ↑ ↓ → ↑ ←. Libera com: achar 20 relógios.",
+      "Cycle Weather: ↓ → ↑ ↓ → ↑ →. Libera com: revelar o mapa inteiro."
+    ],
+    "desde": "Depois de terminar a história",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Controle de hora e clima",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/cheats/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/cheats/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "ch-filtros",
+    "nome": "Filtros de tela",
+    "categoria": "cheats",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Golden Hour: ↓ ↓ ↑ → → ↑ ← ← ↑ ↑. Libera com: 4 horas de mãos dadas.",
+      "Powdered Sugar: ↓ ↓ ↑ → → ↑ ← ← ↑ →. Libera com: escanear todo o lixo espacial.",
+      "Pinhole: ↓ ↓ ↑ → → ↑ ← ← ↑ ↓. Libera com: limpar 25 operações de gangues em dupla.",
+      "Neon Jungle: ↓ ↓ ↑ → → ↑ ← ← ↑ ←. Libera com: descobrir os 16 veículos Girlypop.",
+      "Yesteryear: ↓ ↓ ↑ → → ↑ ← ← → ↑. Libera com: descobrir a Ridgeway.",
+      "Cataclysm: ↓ ↓ ↑ → → ↑ ← ← → →. Libera com: descobrir o Martha's Vamos.",
+      "Videotape: ↓ ↓ ↑ → → ↑ ← ← → ↓. Libera com: 50 atividades em dupla.",
+      "Dark Mirror: ↓ ↓ ↑ → → ↑ ← ← → ←. Libera com: ganhar US$ 500.000 vendendo veículos.",
+      "Migraine: ↓ ↓ ↑ → → ↑ ← ← ↓ ↑. Libera com: sobreviver 6 minutos com 6 estrelas.",
+      "Dollhouse: ↓ ↓ ↑ → → ↑ ← ← ↓ →. Libera com: 8 horas em dupla.",
+      "Bubblegum: ↓ ↓ ↑ → → ↑ ← ← ↓ ↓. Libera com: achar as 24 cartas dos Vice City Flamingos.",
+      "Fast Forward: ↓ ↓ ↑ → → ↑ ← ← ↓ ←. Libera com: 50 meditações.",
+      "Fisheye: ↓ ↓ ↑ → → ↑ ← ← ← ↑. Libera com: pescar 100 peixes.",
+      "Faded Glory: ↓ ↓ ↑ → → ↑ ← ← ← →. Libera com: roubar 50 lojas em dupla.",
+      "Pixel Art: ↓ ↓ ↑ → → ↑ ← ← ← ↓. Libera com: ganhar US$ 250.000 vendendo colecionáveis.",
+      "Hellscape: ↓ ↓ ↑ → → ↑ ← ← ← ←. Libera com: roubar 100 veículos da polícia."
+    ],
+    "desde": "Depois de terminar a história",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "16 filtros visuais",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/cheats/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/guides/cheats/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

@@ -1,0 +1,1895 @@
+[
+  {
+    "id": "tr-vice-got-a-price",
+    "nome": "Vice Got a Price!",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Ganhe os outros 54 troféus."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de platina",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-a-long-road",
+    "nome": "A Long Road",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Complete os 100%. Use a categoria Requisitos dos 100%."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de ouro",
+    "contaPara100": "sim",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-strangers-freaks",
+    "nome": "Strangers & Freaks",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Conclua oito linhas de personagens. Veja a categoria Missões secundárias."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de prata",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": "É o troféu que exige mais cuidado: não perca Race Against Yago, no capítulo 3.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Game-Checklists diz que dá para perder este troféu; GTA Playbook diz que não."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-cunning-stunts",
+    "nome": "Cunning Stunts",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Complete 250 acrobacias. Passar sob pontes é o jeito mais rápido."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de prata",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-the-shootist",
+    "nome": "The Shootist",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Ouro em todas as provas dos dois estandes de tiro (42). Compre antes o passe de US$ 5."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de prata",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-don-t-touch-my-deck",
+    "nome": "Don't Touch My Deck",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Complete três conjuntos de cartas."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de prata",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-you-wainker",
+    "nome": "You WAiNKer!",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Escaneie 100 locais com o WAiNK."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de prata",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-maximum-withdrawal",
+    "nome": "Maximum Withdrawal",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Roube cinco das oito caixas-fortes e escape."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de prata",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-master-of-none",
+    "nome": "Master of None",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Experimente uma vez cada um dos nove tipos de atividade. Progress > Activities mostra o que falta."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-top-fun",
+    "nome": "Top Fun",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vença uma corrida de drone em cada uma das 14 lojas Top Fun."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "GTA Playbook diz que basta terminar uma prova em cada loja."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-earn-cash-not-kudos",
+    "nome": "Earn Cash, Not Kudos",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vença 20 corridas diferentes. Repetir não conta."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-stick-fiddler",
+    "nome": "Stick Fiddler",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Termine um jogo de fliperama ou de TV."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists pede todas as fases de um jogo; GTA Playbook diz só terminar um jogo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-positive-mental-attitude",
+    "nome": "Positive Mental Attitude",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Medite em todos os pontos. O último só aparece depois dos outros e pede os dois personagens."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "A meditação da sacada, no capítulo 1, não seria necessária segundo estas duas fontes. Outras dizem o contrário. Faça por garantia."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-one-last-thing",
+    "nome": "One Last Thing",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Complete 50 dos 80 desafios."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-whip-it-good",
+    "nome": "Whip It Good",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Escaneie 100 veículos. Fique perto de uma avenida movimentada."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-the-goodtime-state",
+    "nome": "The Goodtime State",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Revele o mapa inteiro. De avião é mais rápido."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-a-classic-blitz-play",
+    "nome": "A Classic Blitz Play",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Roube um carro-forte e escape. Uma caixa-forte também conta."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-sneakthief",
+    "nome": "Sneakthief",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Roube uma joalheria sem ser notado: entre pelos fundos, pegue o código na sala de trás e apague as gravações."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-pest-control",
+    "nome": "Pest Control",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Roube uma operação ilegal de cada uma das nove gangues. Veja Progress > Gangs."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-retail-therapy",
+    "nome": "Retail Therapy",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Roube três lojas seguidas em dupla, sem perder o nível de procurado."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O capítulo de início não foi confirmado: depende de jogar em dupla."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-hot-together",
+    "nome": "Hot Together",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Em dupla, chegue a quatro estrelas e escape por completo."
+    ],
+    "desde": "Depois de Coffee Break",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-gunslinger",
+    "nome": "Gunslinger",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Derrube cinco inimigos em um único uso do Foco. Bom em esconderijos de gangues."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-dime-on-the-dollar",
+    "nome": "Dime on the Dollar",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Venda US$ 250.000 em notas marcadas. O Yasmani paga melhor."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-treat-yo-self",
+    "nome": "Treat Yo Self",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Gaste US$ 100.000 em lojas. Armas, tatuagens e melhorias de carro contam."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-little-boxes",
+    "nome": "Little Boxes",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Compre as oito garagens à venda. Veja Imóveis e garagens."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-on-the-spot",
+    "nome": "On the Spot",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Registre 10 veículos no aplicativo Scooter Bros."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-baited-my-tackle",
+    "nome": "Baited My Tackle",
+    "categoria": "trofeus",
+    "regiao": "Leonida Keys",
+    "local": "Gambit Bay",
+    "comoChegar": [
+      "Vença um desafio de pesca do Cal."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-road-to-rehabilitation",
+    "nome": "Road to Rehabilitation",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Termine as missões da Andy. Só com a Lucia."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-this-was-no-boat-accident",
+    "nome": "This Was No Boat Accident",
+    "categoria": "trofeus",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
+    "comoChegar": [
+      "Termine as missões do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "GTA Playbook diz que não precisa dos sete naufrágios; Game-Checklists diz que precisa."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-the-lone-rider",
+    "nome": "The Lone Rider",
+    "categoria": "trofeus",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Termine as missões do Billy, no Thrillbilly Mud Club."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-supply-demand",
+    "nome": "Supply & Demand",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Termine a lista de carros do Randy."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-spin-on-this",
+    "nome": "Spin On This!",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Termine as missões do Tyrone. Só com o Jason."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-fair-game",
+    "nome": "Fair Game",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cace um animal único para o Bret. Só com o Jason."
+    ],
+    "desde": "Depois de Coffee Break",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-catch-me-if-you-can",
+    "nome": "Catch Me If You Can",
+    "categoria": "trofeus",
+    "regiao": "Vice City e arredores",
+    "local": "Aeroporto VCIA",
+    "comoChegar": [
+      "Roube um jato estacionado no aeroporto VCIA e voe cerca de 1 km. Os portões citados são E3 e E4. Salve antes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-challenging-tank",
+    "nome": "Challenging Tank",
+    "categoria": "trofeus",
+    "regiao": "Leonida Keys",
+    "local": "Mile Zero Air Station",
+    "comoChegar": [
+      "Roube um tanque Rhino na base Mile Zero e saia com ele. Salve antes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-let-s-go-bowling",
+    "nome": "Let's Go Bowling",
+    "categoria": "trofeus",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Kingpin Bowling",
+    "comoChegar": [
+      "No Kingpin Bowling, pegue os três itens de valor e despiste a polícia."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-in-the-beginning",
+    "nome": "In The Beginning…",
+    "categoria": "trofeus",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Beba um Apple Martini, em pé, no bar do terraço do Ocean View. Outras bebidas não contam."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-capital-offense",
+    "nome": "Capital Offense",
+    "categoria": "trofeus",
+    "regiao": "Vice City e arredores",
+    "local": "Southside",
+    "comoChegar": [
+      "Saia dirigindo o Banshee azul pela vitrine da concessionária do sul de Vice City. Precisa do Key Cloner."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-personal-best",
+    "nome": "Personal Best",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Força no máximo com os dois personagens. Treine em dupla."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-actions-speak-louder",
+    "nome": "Actions Speak Louder",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Faça 500 ações que mudam o perfil criminal."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O número 500 não aparece no GTA Playbook."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-bad-luck-i-guess",
+    "nome": "Bad Luck, I Guess",
+    "categoria": "trofeus",
+    "regiao": "Vice City e arredores",
+    "local": "Little Cuba",
+    "comoChegar": [
+      "Só com a Lucia, roube a Payday Loans de Little Cuba e fuja a pé. Usar veículo não conta."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-the-truth-is-out-there",
+    "nome": "The Truth Is Out There",
+    "categoria": "trofeus",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Perto do Starlet Motel",
+    "comoChegar": [
+      "[[Encontro noturno em Kelly County|Encontro com um OVNI]]: vá só, depois das 2h do jogo, e procure um carro com luzes piscando."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-ten-pin",
+    "nome": "Ten Pin",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "De moto, chute 10 pedestres em 60 segundos. Ruas cheias de Ocean Beach ajudam."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-1a",
+    "nome": "[[Troféu da história 1a|Just Like Paradise]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-1b",
+    "nome": "[[Troféu da história 1b|Paradise Lost]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-2a",
+    "nome": "[[Troféu da história 2a|Trust]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-2b",
+    "nome": "[[Troféu da história 2b|T**s Ass Drug Money]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-3a",
+    "nome": "[[Troféu da história 3a|Break the Bank]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-3b",
+    "nome": "[[Troféu da história 3b|Vice City, Baby!]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-4a",
+    "nome": "[[Troféu da história 4a|Family Matters]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-4b",
+    "nome": "[[Troféu da história 4b|DWNFALL]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-4c",
+    "nome": "[[Troféu da história 4c|Hi-Jacked]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-4d",
+    "nome": "[[Troféu da história 4d|Top Of The World, Ma]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-5a",
+    "nome": "[[Troféu da história 5a|Snow Storm]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de bronze",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "tr-historia-5b",
+    "nome": "[[Troféu da história 5b|You Gotta Know When to Get Off]]",
+    "categoria": "trofeus",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Vem sozinho ao avançar na história deste capítulo."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu de ouro",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 1,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/trophies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

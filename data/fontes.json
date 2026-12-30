@@ -86,7 +86,8 @@
     "citaFontes": [
       "powerpyx",
       "keengamer",
-      "outputlag"
+      "outputlag",
+      "beebom"
     ]
   },
   {
@@ -143,5 +144,81 @@
       "powerpyx",
       "beebom"
     ]
+  },
+  {
+    "id": "leonidachronicle",
+    "nome": "Leonida Chronicle",
+    "dominio": "leonidachronicle.net",
+    "citaFontes": []
+  },
+  {
+    "id": "gtascoop",
+    "nome": "GTA Scoop",
+    "dominio": "gtascoop.com",
+    "citaFontes": [
+      "gamesgg",
+      "keengamer",
+      "powerpyx"
+    ]
+  },
+  {
+    "id": "raiddex",
+    "nome": "Raiddex",
+    "dominio": "raiddex.com",
+    "citaFontes": []
+  },
+  {
+    "id": "redbull",
+    "nome": "Red Bull",
+    "dominio": "redbull.com",
+    "citaFontes": []
+  },
+  {
+    "id": "sixshore",
+    "nome": "SixShore",
+    "dominio": "sixshore.com",
+    "citaFontes": [
+      "redbull",
+      "keengamer",
+      "gamesgg",
+      "beebom",
+      "powerpyx"
+    ]
+  },
+  {
+    "id": "fextralife",
+    "nome": "Fextralife Wiki",
+    "dominio": "gta6.wiki.fextralife.com",
+    "citaFontes": []
+  },
+  {
+    "id": "viceagent",
+    "nome": "Vice Agent",
+    "dominio": "vice-agent.com",
+    "citaFontes": []
+  },
+  {
+    "id": "powerupgaming",
+    "nome": "Power Up Gaming",
+    "dominio": "powerupgaming.co.uk",
+    "citaFontes": []
+  },
+  {
+    "id": "neomachi",
+    "nome": "Neomachi",
+    "dominio": "neomachi.com",
+    "citaFontes": []
+  },
+  {
+    "id": "mapmaster",
+    "nome": "MapMaster",
+    "dominio": "mapmaster.io",
+    "citaFontes": []
+  },
+  {
+    "id": "gta6house",
+    "nome": "GTA6 House",
+    "dominio": "gta6.house",
+    "citaFontes": []
   }
 ]

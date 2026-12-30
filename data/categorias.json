@@ -3,84 +3,90 @@
     "id": "requisitos-100",
     "nome": "Requisitos dos 100%",
     "status": "completo",
-    "obs": "Os 35 requisitos. Faltam as listas detalhadas de cada um."
+    "obs": "Os 35 requisitos."
   },
   {
     "id": "preparacao",
     "nome": "Preparação",
-    "status": "parcial",
-    "obs": "Itens perdíveis dos capítulos 1 a 5."
+    "status": "completo",
+    "obs": "Capítulos 1 a 5."
   },
   {
     "id": "missoes-secundarias",
     "nome": "Missões secundárias",
     "status": "parcial",
-    "obs": "Só as perdíveis dos capítulos 1 a 5."
+    "obs": "Todas as linhas que valem troféu e as perdíveis. Faltam trabalhos avulsos."
   },
   {
     "id": "atividades",
     "nome": "Atividades",
     "status": "parcial",
-    "obs": "Só as perdíveis dos capítulos 1 a 5."
+    "obs": "Tudo o que conta para os 100%, menos a lista de 100 tabelas de basquete, 397 acrobacias e 80 desafios."
   },
   {
     "id": "colecionaveis",
     "nome": "Colecionáveis",
     "status": "parcial",
-    "obs": "Só as revistas da casa inicial. Faltam as listas por região."
+    "obs": "Coleções pequenas ponto a ponto. Cartas, flamingos e WAiNK por região, com link para mapa. Faltam pontos exatos de revistas e relógios."
   },
   {
     "id": "armas",
     "nome": "Armas únicas",
     "status": "parcial",
-    "obs": "Só a arma perdível do capítulo 1. Há outras, ainda sem segunda fonte independente."
+    "obs": "A maior parte das armas únicas com local. Os guias falam em 130 no total."
   },
   {
     "id": "roupas",
     "nome": "Roupas e acessórios",
     "status": "parcial",
-    "obs": "Itens perdíveis dos capítulos 1 a 5."
+    "obs": "As principais. Várias têm uma fonte só."
   },
   {
     "id": "itens-unicos",
     "nome": "Itens únicos",
     "status": "parcial",
-    "obs": "Itens perdíveis dos capítulos 1 a 5."
+    "obs": "Só os perdíveis. O resto está em Colecionáveis, Armas e Roupas."
   },
   {
     "id": "dinheiro",
-    "nome": "Dinheiro, cofres e tesouros",
+    "nome": "Cofres, tesouros e dinheiro",
     "status": "parcial",
-    "obs": "Itens perdíveis dos capítulos 1 a 5."
+    "obs": "Cofres de código fixo e receptadores. Faltam cofres sem código fixo."
+  },
+  {
+    "id": "roubos",
+    "nome": "Roubos e esconderijos",
+    "status": "parcial",
+    "obs": "39 operações, 22 bancos, 7 Payday Loans e 35 lojas. Faltam os 91 assaltos comuns, um a um."
   },
   {
     "id": "veiculos",
     "nome": "Veículos raros e grátis",
     "status": "parcial",
-    "obs": "Só os da Ultimate Edition. Há outros, ainda sem segunda fonte independente."
+    "obs": "Os raros e grátis mais citados. O jogo tem cerca de 280 versões especiais."
   },
   {
     "id": "easter-eggs",
     "nome": "Easter eggs",
     "status": "parcial",
-    "obs": "Só um do capítulo 1."
+    "obs": "Os citados por mais guias, com e sem recompensa."
   },
   {
     "id": "imoveis",
     "nome": "Imóveis, garagens e lojas",
-    "status": "falta",
-    "obs": "Ainda não pesquisado."
+    "status": "completo",
+    "obs": "Garagens à venda, grátis e secretas. As da GTA+ e da pré-venda ficaram de fora."
   },
   {
     "id": "trofeus",
     "nome": "Troféus",
-    "status": "falta",
-    "obs": "Lista de 55 troféus a conferir."
+    "status": "completo",
+    "obs": "Os 55 troféus. Os da história ficam borrados."
   },
   {
     "id": "cheats",
-    "nome": "Dicas e cheats",
-    "status": "falta",
-    "obs": "Já se sabe que cheats desativam troféus na sessão. Não use no save principal."
+    "nome": "Cheats",
+    "status": "completo",
+    "obs": "61 códigos, conferidos em duas fontes."
   }
 ]
