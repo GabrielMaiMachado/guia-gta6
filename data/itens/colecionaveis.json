@@ -1,0 +1,2113 @@
+[
+  {
+    "id": "col-flamingos",
+    "nome": "Flamingos por região",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "São 125; os 100% pedem 100. Atire, chute ou bata.",
+      "Contagem do Game-Checklists: Vice City 38, Leonida Keys 32, Port Gellhorn 14, Monte Kalaga 13, Leonard County 13, Ambrosia 5, Grassrivers 4, Lummox County 4, Mariana e Kelly County 1 cada.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cocaína para vender. Com 50, libera o cheat Inflatable Flamingo",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/cocaine-flamingos-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "A ponta do bico indica os verdadeiros. Vicepedium diz bico de ponta branca; GTA Corner diz bico preto e branco.",
+      "As contagens de Leonard e Lummox County foram lidas em resumo, não linha a linha."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-waink",
+    "nome": "WAiNK por região",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "São 108; os 100% pedem 100.",
+      "Vice City 38, Monte Kalaga 21, Leonida Keys 20, Port Gellhorn 16, Grassrivers 6, Leonard County 4, Ambrosia 3.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Troféu You WAiNKer! e requisito dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/waink-scans-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/waink-locations/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-no-flusher",
+    "nome": "Pichações No Flusher",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Vice Beach e Washington Beach",
+    "comoChegar": [
+      "São 15 e fazem parte dos 108 pontos WAiNK.",
+      "Com 10 escaneadas, você ganha acesso à garagem do esconderijo. Código: 8554013."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Caminho para o Truffade Thrax do Andrew Node",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/waink-scans-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/waink-locations/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-andrew-node-thrax/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O código da garagem vem do GTA Scoop e do games.gg."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-peewees",
+    "nome": "Outdoors Peewees",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Escaneie os quatro outdoors com o WAiNK.",
+      "Depois, fale com o gerente do restaurante Peewees em Belville."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Boné e camiseta Mr Enigma x Peewees",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/waink-scans-checklist/"
+      },
+      {
+        "fonte": "neomachi",
+        "url": "https://neomachi.com/en-us/blogs/news/gta-6-unique-clothes"
+      },
+      {
+        "fonte": "grandtheft",
+        "url": "https://grandtheft.fyi/gta-6-collectibles-guide/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Vicepedium descreve o prêmio como um uniforme."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-submarinas",
+    "nome": "Descobertas submarinas por região",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "São 33 e os 100% pedem todas.",
+      "Leonida Keys 29, Port Gellhorn 2, Leonard County 1, Vice City 1.",
+      "A primeira vem na missão Island Dreams.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Tesouros para vender ao Kenton",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/underwater-discoveries-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-ahol",
+    "nome": "Arte de rua Ahol",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "São 112 pinturas, quase todas em Vice City. Escaneie com o WAiNK.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Garagem Diablo Roofing, em Salton, com um Dinka Blista exclusivo",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      },
+      {
+        "fonte": "gtacorner",
+        "url": "https://www.gtacorner.com/collectibles"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O prêmio foi confirmado por Game-Checklists e SixShore."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meteoritos",
+    "nome": "Fragmentos de meteorito",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Venda ao Kenton ou em casas de penhor."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 50 cada",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      },
+      {
+        "fonte": "gtacorner",
+        "url": "https://www.gtacorner.com/collectibles"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Total: Vicepedium diz 303; GTA Corner diz que não há número confirmado."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-dobroes",
+    "nome": "Dobrões de ouro",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Procure no fundo do mar e venda ao Kenton ou em casas de penhor."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      },
+      {
+        "fonte": "gtacorner",
+        "url": "https://www.gtacorner.com/collectibles"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Total: Vicepedium diz 99; GTA Corner diz que não há número confirmado."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-mural-1",
+    "nome": "Mural 1010, nº 1: Loophole Architecture",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Rockridge",
+    "comoChegar": [
+      "No Parlor Apartments, suba de elevador até o último andar, saia pela porta vermelha e fotografe o teto redondo do outro lado da rua."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Abra a postagem do Snapmatic antes de fotografar qualquer mural.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/1010-murals-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "A lista dos cinco locais vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-mural-2",
+    "nome": "Mural 1010, nº 2: Compliance Theater",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Terraço ao lado do Piker Financial Center. Suba pelo elevador ou de helicóptero e fotografe o teto pintado do alto da antena sul."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/1010-murals-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "A lista dos cinco locais vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-mural-3",
+    "nome": "Mural 1010, nº 3: Extraction Service",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "New Quay Plaza: elevador do saguão, corredor e escada externa. Do canto noroeste do terraço, aponte para baixo, a oeste."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/1010-murals-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "A lista dos cinco locais vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-mural-4",
+    "nome": "Mural 1010, nº 4: Privatized Pains Socialized Gains",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Vice Beach",
+    "comoChegar": [
+      "Fica embaixo do estacionamento público. Do Effluvia Bar, ande a noroeste até a calçada da Barlow St e fotografe a sudeste."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/1010-murals-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "A lista dos cinco locais vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-mural-5",
+    "nome": "Mural 1010, nº 5: You Signed the Terms & Conditions",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Crosstown",
+    "comoChegar": [
+      "É pintado em um vagão do trem elevado, na Crosstown Station. Fique na marca redonda da calçada e fotografe com o trem parado."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/1010-murals-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "A lista dos cinco locais vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-playlist-1",
+    "nome": "Cartaz de playlist nº 1",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Aunt Zola's Soul Food: ao lado do caixa."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/playlists-checklist/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-playlist-2",
+    "nome": "Cartaz de playlist nº 2",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "TWA Ponya Tattoo, na Del Rio Blvd: na mesa da entrada."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/playlists-checklist/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-playlist-3",
+    "nome": "Cartaz de playlist nº 3",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Drip Drops, na Del Rio Blvd: no balcão, atrás do monitor."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/playlists-checklist/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-playlist-4",
+    "nome": "Cartaz de playlist nº 4",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Crosstown",
+    "comoChegar": [
+      "Clube Jack of Hearts, 2º andar: em um caixote na cabine de gravação leste."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/playlists-checklist/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-playlist-5",
+    "nome": "Cartaz de playlist nº 5",
+    "categoria": "colecionaveis",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Boate The Vault: cartaz vermelho na entrada."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Rádio The Vault",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/playlists-checklist/"
+      },
+      {
+        "fonte": "vicepedium",
+        "url": "https://vicepedium.com/en/guides/all-collectibles"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-1",
+    "nome": "Meditação: banco de areia de Capri",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "local": "Capri",
+    "comoChegar": [
+      "Banco de areia mais ao norte, perto de Belpoint. Vá nadando ou de barco."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-2",
+    "nome": "Meditação: doca do Buckskin Swamp",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Buckskin Swamp",
+    "comoChegar": [
+      "Doca ao lado de uma torre de observação. Vá de aerobarco."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-3",
+    "nome": "Meditação: Camp Moonflower",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Camp Moonflower",
+    "comoChegar": [
+      "Na margem do Emerald River. Dá para chegar de carro."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-4",
+    "nome": "Meditação: trilhos do Manifest Canyon",
+    "categoria": "colecionaveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Manifest Canyon",
+    "comoChegar": [
+      "Siga a estrada para dentro do cânion. O ponto fica junto aos trilhos."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-5",
+    "nome": "Meditação: roda d'água de Moreau",
+    "categoria": "colecionaveis",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Moreau",
+    "comoChegar": [
+      "Em frente às ruínas da fábrica de papel Lawton Co., ao lado da roda antiga."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-6",
+    "nome": "Meditação: mirante da mina",
+    "categoria": "colecionaveis",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Kalaga Reservoir",
+    "comoChegar": [
+      "Ao norte do reservatório, no pé da torre de observação."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-7",
+    "nome": "Meditação: cachoeira Tallaloko",
+    "categoria": "colecionaveis",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Tallaloko",
+    "comoChegar": [
+      "Siga o rio a noroeste de Tallaloko até o alto da cachoeira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-8",
+    "nome": "Meditação: pedras de Waning Sands",
+    "categoria": "colecionaveis",
+    "regiao": "Leonard County",
+    "local": "Waning Sands",
+    "comoChegar": [
+      "Siga a praia para o leste até as pedras."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-meditacao-9",
+    "nome": "Meditação: círculo de pedras no topo",
+    "categoria": "colecionaveis",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Topo do Monte Kalaga",
+    "comoChegar": [
+      "Só aparece no mapa depois de todas as outras. Exige os dois personagens."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": "Deixe por último.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/meditation-spots-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-kenton-1",
+    "nome": "Kenton: Nuestra Señora de la Noche",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Galeão nos Leonida Straits, ao largo da ponta sul de Key Lento.",
+      "Leve equipamento de mergulho e o detector de metais do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 7,
+      "total": 7,
+      "peso": null,
+      "unidade": "peças"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/kentons-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-kenton-2",
+    "nome": "Kenton: Nuestra Señora de la Ética Laxa",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Ao sul do primeiro naufrágio, perto de Abismo Key.",
+      "Leve equipamento de mergulho e o detector de metais do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 5,
+      "total": 5,
+      "peso": null,
+      "unidade": "peças"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/kentons-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-kenton-3",
+    "nome": "Kenton: Urca de Cinco Torres",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Logo a leste da ilhota em forma de gancho, a sudeste de Key Lento.",
+      "Leve equipamento de mergulho e o detector de metais do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 6,
+      "total": 6,
+      "peso": null,
+      "unidade": "peças"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/kentons-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-kenton-4",
+    "nome": "Kenton: Nuestra Señora Lujuriosa",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "A sudoeste da mesma ilhota, a um nado curto do Cinco Torres.",
+      "Leve equipamento de mergulho e o detector de metais do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 6,
+      "total": 6,
+      "peso": null,
+      "unidade": "peças"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/kentons-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-kenton-5",
+    "nome": "Kenton: Urca de Santa Sierra",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "O naufrágio mais distante, a leste de Key Lento.",
+      "Leve equipamento de mergulho e o detector de metais do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 6,
+      "total": 6,
+      "peso": null,
+      "unidade": "peças"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/kentons-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-kenton-6",
+    "nome": "Kenton: Belpoint Strait",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Fundo do mar, sem naufrágio, na ponta sul de Belpoint. É fundo.",
+      "Leve equipamento de mergulho e o detector de metais do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 5,
+      "total": 5,
+      "peso": null,
+      "unidade": "peças"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/kentons-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-kenton-7",
+    "nome": "Kenton: Bobcat Dive Site",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Sem naufrágio, a oeste de Bobcat Key.",
+      "Leve equipamento de mergulho e o detector de metais do Kenton."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 6,
+      "total": 6,
+      "peso": null,
+      "unidade": "peças"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/kentons-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-vice-city-flamingos",
+    "nome": "Cartas: Vice City Flamingos",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Libera o filtro Bubblegum e conta para os 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-vice-city-narcos",
+    "nome": "Cartas: Vice City Narcos",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-vice-city-manatees",
+    "nome": "Cartas: Vice City Manatees",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-vice-city-club-de-futbol",
+    "nome": "Cartas: Vice City Club De Futbol",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 30,
+      "total": 30,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-liberty-city-swingers",
+    "nome": "Cartas: Liberty City Swingers",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-liberty-city-penetrators",
+    "nome": "Cartas: Liberty City Penetrators",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-liberty-city-wrath",
+    "nome": "Cartas: Liberty City Wrath",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-los-santos-corkers",
+    "nome": "Cartas: Los Santos Corkers",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-los-santos-panic",
+    "nome": "Cartas: Los Santos Panic",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-los-santos-pounders",
+    "nome": "Cartas: Los Santos Pounders",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-backyard-wrestling",
+    "nome": "Cartas: Backyard Wrestling",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 12,
+      "total": 12,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-america-s-next-top-hooker",
+    "nome": "Cartas: America's Next Top Hooker",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 24,
+      "total": 24,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-delights-dancers",
+    "nome": "Cartas: Delights Dancers",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 18,
+      "total": 18,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-jack-of-hearts-dancers",
+    "nome": "Cartas: Jack of Hearts Dancers",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 36,
+      "total": 36,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-nine1nine-dancers",
+    "nome": "Cartas: Nine1Nine Dancers",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 36,
+      "total": 36,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-the-legends-of-ratface",
+    "nome": "Cartas: The Legends of Ratface",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 36,
+      "total": 36,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-right-wing-america-s-hero",
+    "nome": "Cartas: Right Wing: America's Hero",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 36,
+      "total": 36,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "col-cartas-ed-comics-universe",
+    "nome": "Cartas: Ed Comics Universe",
+    "categoria": "colecionaveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Cartas ficam em caixas amarelas, em caixas de ferramentas e sobre móveis.",
+      "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": {
+      "meta": 36,
+      "total": 36,
+      "peso": null,
+      "unidade": "cartas"
+    },
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/card-sets-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/collectibles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/map/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O tamanho do conjunto vem do Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  }
+]
