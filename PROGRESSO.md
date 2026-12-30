@@ -21,7 +21,7 @@ Atualizado em 30/12/2026. Sem spoilers: nomes sensíveis nunca entram aqui nem n
 - [x] Dinheiro, cofres, tesouros e roubos
 - [x] Atividades, missões secundárias, imóveis, garagens e lojas
 - [x] Easter eggs
-- [ ] `CLAUDE.md` com as regras
+- [x] `CLAUDE.md` com as regras
 - [ ] Comando `/atualizar`, criado e testado
 - [ ] Revisão final de spoilers
 
