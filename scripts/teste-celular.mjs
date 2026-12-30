@@ -113,6 +113,14 @@ const blocos = {
     assert.ok(alvo, 'nenhum pino tocavel'); await p.touchscreen.tap(...alvo); await p.waitForTimeout(500); assert.ok(await f.evaluate(d => d.open) || await p.locator('.leaflet-marker-icon').count() > 0); assert.deepEqual(falhas, []);
     ok('mapa com pinos, filtro por categoria e nenhum arquivo ausente'); await c.close();
   },
+  async semRede() {
+    const [c, p] = await novo(); await ir(p, 'inicio');
+    await p.evaluate(() => navigator.serviceWorker.ready.then(s => new Promise(ok => { navigator.serviceWorker.addEventListener('message', ok, { once: true }); s.active.postMessage('midia'); })));
+    await c.setOffline(true); await p.reload(); await ir(p, 'mapa'); await p.locator('#m-tudo').tap();
+    await p.waitForFunction(() => { const l = [...document.querySelectorAll('.leaflet-tile')]; return l.length > 3 && l.filter(i => i.naturalWidth > 1).length > 3; });
+    await ir(p, 'garagem'); await p.waitForFunction(() => document.querySelector('.vitrine img')?.naturalWidth > 1);
+    ok('mapa e fotos abrem sem internet'); await c.close();
+  },
   async aviso() {
     const [c, p] = await novo(); const ult = Date.parse(ler('meta.json').ultimaChecagem + 'T12:00:00');
     await p.clock.setFixedTime(ult + 9 * 864e5); await ir(p, 'inicio'); assert.equal(await p.locator('#velho').count(), 0);
