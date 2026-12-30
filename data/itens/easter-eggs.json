@@ -1050,5 +1050,41 @@
     "confianca": "nao-confirmado",
     "divergencias": [],
     "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "egg-escritorio-de-golpes",
+    "nome": "Escritório de golpes por telefone",
+    "categoria": "easter-eggs",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Sala com cabines, celulares ligados em rede e um quadro de ganhos. Não há ninguém e nada reage."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "dexerto",
+        "url": "https://dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108"
+      },
+      {
+        "fonte": "gamerant",
+        "url": "https://gamerant.com/gta-6-hidden-scam-call-center/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "Os dois sites partem do mesmo vídeo, então contam como uma fonte. Nenhum dá o ponto exato."
+    ],
+    "verificadoEm": "2026-12-30"
   }
 ]

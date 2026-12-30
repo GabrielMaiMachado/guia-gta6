@@ -1,0 +1,35 @@
+[
+  {
+    "id": "prep-relacao-cai-mais-rapido",
+    "nome": "A relação da dupla cai mais rápido",
+    "categoria": "preparacao",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Uma atualização reduziu os pontos de várias atividades e o tempo até cair: de 6 para 3 horas do jogo.",
+      "O tempo para em casa e recomeça quando você responde ao contato do parceiro. Responda logo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamerant",
+        "url": "https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "Vem de um único dataminer e não está nas notas oficiais."
+    ],
+    "verificadoEm": "2026-12-30"
+  }
+]

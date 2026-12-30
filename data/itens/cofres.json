@@ -1319,7 +1319,7 @@
     "id": "cofre-cofre-casa-abandonada",
     "nome": "Cofre: Casa abandonada",
     "categoria": "dinheiro",
-    "regiao": "Não informada",
+    "regiao": "Port Gellhorn e Kelly County",
     "local": "Emerald Springs",
     "comoChegar": [
       "Código: 23554.",
@@ -1349,10 +1349,16 @@
       {
         "fonte": "keengamer",
         "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "vice",
+        "url": "https://vice.com/en/article/gta-6-hot-dog-glitch"
       }
     ],
     "confianca": "confirmado",
-    "divergencias": [],
+    "divergencias": [
+      "A região vem do VICE: Emerald Springs fica no norte de Kelly County."
+    ],
     "verificadoEm": "2026-12-30"
   },
   {

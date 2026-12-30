@@ -220,5 +220,23 @@
     "nome": "GTA6 House",
     "dominio": "gta6.house",
     "citaFontes": []
+  },
+  {
+    "id": "dexerto",
+    "nome": "Dexerto",
+    "dominio": "dexerto.com",
+    "citaFontes": []
+  },
+  {
+    "id": "gamerant",
+    "nome": "Game Rant",
+    "dominio": "gamerant.com",
+    "citaFontes": []
+  },
+  {
+    "id": "vice",
+    "nome": "VICE",
+    "dominio": "vice.com",
+    "citaFontes": []
   }
 ]
