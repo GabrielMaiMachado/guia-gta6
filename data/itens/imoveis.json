@@ -1,0 +1,813 @@
+[
+  {
+    "id": "imo-resumo",
+    "nome": "O que dá para comprar",
+    "categoria": "imoveis",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Só garagens estão à venda: são oito, por US$ 200.000 no total ou US$ 160.000 com o BuckMe Gold.",
+      "Casas mudam com a história e não podem ser compradas. Também não há negócios à venda."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O desconto do BuckMe Gold depende de US$ 100.000 na Family Savings, segundo a GTABase, citada pelo SixShore."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-mitchel-auto-center",
+    "nome": "Garagem Mitchel Auto Center",
+    "categoria": "imoveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 5.000.",
+      "Com o BuckMe Gold, sai por US$ 4.000."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-persistence-road",
+    "nome": "Garagem Persistence Road",
+    "categoria": "imoveis",
+    "regiao": "Leonard County",
+    "local": "Belville",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 9.500.",
+      "Com o BuckMe Gold, sai por US$ 7.600."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-7th-avenue",
+    "nome": "Garagem 7th Avenue",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Salton",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 15.000.",
+      "Com o BuckMe Gold, sai por US$ 12.000."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-store-n-bolt",
+    "nome": "Garagem Store n' Bolt",
+    "categoria": "imoveis",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 21.000.",
+      "Com o BuckMe Gold, sai por US$ 16.800."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-wyatt-motors",
+    "nome": "Garagem Wyatt Motors",
+    "categoria": "imoveis",
+    "regiao": "Ambrosia",
+    "local": "Allied Crystal",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 27.000.",
+      "Com o BuckMe Gold, sai por US$ 21.600."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-vela-rota-drive",
+    "nome": "Garagem Vela Rota Drive",
+    "categoria": "imoveis",
+    "regiao": "Leonida Keys",
+    "local": "Capri",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 30.000.",
+      "Com o BuckMe Gold, sai por US$ 24.000."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-bonita-court",
+    "nome": "Garagem Bonita Court",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Vice Beach",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 42.500.",
+      "Com o BuckMe Gold, sai por US$ 34.000."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-atlantic-court",
+    "nome": "Garagem Atlantic Court",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Compre no aplicativo Vice City Real Estate por US$ 50.000.",
+      "Com o BuckMe Gold, sai por US$ 40.000."
+    ],
+    "desde": "Depois de Daily Driver",
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "contaPara100": "nao",
+    "trofeu": "sim",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Preço: alguns guias mostram só o valor com desconto. Confira no aplicativo."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-mcclane",
+    "nome": "Garagem McClane",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Abra a porta na exploração livre."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists liga esta garagem à missão Unwanted Attention."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-scuttlebutt-drive",
+    "nome": "Garagem Scuttlebutt Drive",
+    "categoria": "imoveis",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
+    "comoChegar": [
+      "Vença os cinco desafios de pesca do Cal."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-station",
+    "nome": "Garagem Station",
+    "categoria": "imoveis",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Vem com a missão Daily Driver."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-del-rio-boulevard",
+    "nome": "Garagem Del Rio Boulevard",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Digite 92665 no teclado. O código vem do notebook do apartamento."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Pegue antes de fechar o capítulo 3.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-southside-storage",
+    "nome": "Garagem Southside Storage",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Salton",
+    "comoChegar": [
+      "Fotografe os cinco murais 1010 e digite 1010."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-domestic-timbers",
+    "nome": "Garagem Domestic Timbers",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Termine a lista de carros do Randy."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-diablo-roofing",
+    "nome": "Garagem Diablo Roofing",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Salton",
+    "comoChegar": [
+      "Escaneie toda a arte de rua Ahol."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-thompson-court",
+    "nome": "Garagem Thompson Court",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Vem durante a história."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, duas vagas",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-ne-15th-street",
+    "nome": "Garagem NE 15th Street",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Stockyard",
+    "comoChegar": [
+      "Vem durante a história."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, duas vagas",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-pegassi-residences",
+    "nome": "Garagem Pegassi Residences",
+    "categoria": "imoveis",
+    "regiao": "Vice City e arredores",
+    "local": "Tequesta Retreat",
+    "comoChegar": [
+      "Vem durante a história."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, três vagas",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "imo-garagem-paradise",
+    "nome": "Garagem Paradise",
+    "categoria": "imoveis",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay",
+    "comoChegar": [
+      "Vem com a Ultimate Edition."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Grátis, uma vaga",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/properties-checklist/"
+      },
+      {
+        "fonte": "redbull",
+        "url": "https://www.redbull.com/us-en/gta-6-garages"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

@@ -1,0 +1,1915 @@
+[
+  {
+    "id": "vei-como-guardar",
+    "nome": "Como guardar um veículo",
+    "categoria": "veiculos",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Escaneie com o WAiNK antes de levar: ele mostra se há rastreador.",
+      "Sem rastreador: registre com o Moses, em Port Gellhorn, a partir do capítulo 2. Ele muda a pintura.",
+      "Rastreador comum: qualquer Pay 'n' Spray, a partir do capítulo 3. Mantém a pintura.",
+      "Rastreador avançado: precisa do Key Cloner e do trabalho Mamba GT do Randy.",
+      "Depois de registrar, deixe uma vaga livre em uma garagem."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Sem registro, o carro some quando você se afasta. Carros achados no capítulo 1 não passam para o 2.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/trackers/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Carros de polícia e barcos não podem ser registrados."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-invetero-spiderweb-coquette",
+    "nome": "Invetero Spiderweb Coquette",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Casa de festas, sudeste de Key Lento",
+    "comoChegar": [
+      "Garagem de baixo. Código: 092319."
+    ],
+    "desde": "Capítulo 1",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-turbo-ruiner",
+    "nome": "Turbo Ruiner",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Perto da casa do Jason",
+    "comoChegar": [
+      "Estacionado na entrada de uma casa."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro com nitro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-maibatsu-penumbra-ff-97",
+    "nome": "Maibatsu Penumbra FF '97",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Vespucci Island",
+    "comoChegar": [
+      "Garagem de uma mansão. Desligue o alarme na parede e abra o portão."
+    ],
+    "desde": "Capítulo 1; dá para registrar a partir do 2",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/paul-walker-car/"
+      },
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      },
+      {
+        "fonte": "gtatop",
+        "url": "https://gta-top.com/en/gta-6/easter-eggs"
+      },
+      {
+        "fonte": "viceagent",
+        "url": "https://vice-agent.com/easter-eggs/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Registrar na Pay 'n' Spray custa US$ 6.750 e mantém a pintura; o Moses apaga.",
+      "Uma página do GTA Playbook descreve outro Penumbra azul em Leonard County."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-buckingham-maverick",
+    "nome": "Buckingham Maverick",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Southwind, perto da Sherwin Boatworks",
+    "comoChegar": [
+      "No píer particular."
+    ],
+    "desde": "Capítulo 1",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Helicóptero",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      },
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-mammoth-dodo",
+    "nome": "Mammoth Dodo",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Hangar da Sherwin Boatworks, Southwind",
+    "comoChegar": [
+      "Entre no hangar e leve."
+    ],
+    "desde": "Capítulo 1",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Hidroavião",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-duster",
+    "nome": "Duster",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Southpoint Airfield",
+    "comoChegar": [
+      "Na pista de pouso."
+    ],
+    "desde": "Depois de Gone Fishing",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Avião agrícola",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-hauners-rhino",
+    "nome": "Hauners Rhino",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Mile Zero Air Station",
+    "comoChegar": [
+      "Área sul da base. Faça um save separado antes."
+    ],
+    "desde": "Depois de Gone Fishing",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Tanque",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Entrar na base traz a polícia.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      },
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Nível de procurado: Leonida Chronicle diz três estrelas ao entrar no tanque; Screen Rant diz que pode chegar a seis."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-hauners-p-996-lazer",
+    "nome": "Hauners P-996 Lazer",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Mile Zero Air Station",
+    "comoChegar": [
+      "Pista norte e hangares. Faça um save separado antes."
+    ],
+    "desde": "Depois de Gone Fishing",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Caça",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Entrar na base traz a polícia.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      },
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-buzzard",
+    "nome": "Buzzard",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Mile Zero Air Station",
+    "comoChegar": [
+      "Procure pela base. Faça um save separado antes."
+    ],
+    "desde": "Depois de Gone Fishing",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Helicóptero de ataque",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Entrar na base traz a polícia.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "screenrant",
+        "url": "https://screenrant.com/gta-6-secret-weapons-vehicles-chapter-1/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-progen-purple-drank-emerus",
+    "nome": "Progen Purple Drank Emerus",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Chatfield Storage, Waxman Island",
+    "comoChegar": [
+      "Limpe o local e saia dirigindo. Não tem rastreador."
+    ],
+    "desde": "Pegue no capítulo 1; registre a partir do 2",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Supercarro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Registro: US$ 29.900, segundo o Game-Checklists."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-charred-toros",
+    "nome": "Charred Toros",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle, NW 10th Ave",
+    "comoChegar": [
+      "Atrás de uma casa, sem alarme. Entre pela cerca lateral."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "SUV",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-72-declasse-tulip",
+    "nome": "'72 Declasse Tulip",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Você recebe durante a história e ele fica na vaga do Jason até ser vendido."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/72-tulip/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-declasse-ghosts-exposed-parkland",
+    "nome": "Declasse Ghosts Exposed Parkland",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Casa de Halloween, Capri",
+    "comoChegar": [
+      "Destrancada, sem alarme nem rastreador."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Perua",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-lapwing-stolen-valor-300-h",
+    "nome": "Lapwing Stolen Valor 300-H",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Bobcat Key",
+    "comoChegar": [
+      "Ao lado do hangar da pista. Sem rastreador."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Avião leve",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-lapwing-blazing-mallard",
+    "nome": "Lapwing Blazing Mallard",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Bobcat Key",
+    "comoChegar": [
+      "Na pista de pouso."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Avião agrícola",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-annis-pixel-elegy",
+    "nome": "Annis Pixel Elegy",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Obra em Capri",
+    "comoChegar": [
+      "Contêiner amarelo. Tire o banheiro químico e a caixa e use a ferramenta de corte."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-progen-seaspray-emerus",
+    "nome": "Progen Seaspray Emerus",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Mansão no noroeste de Capri",
+    "comoChegar": [
+      "Desligue o painel da parede e clone a chave."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Supercarro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-mer-can-blast",
+    "nome": "Mer-Can Blast",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Labirinto de milho, a leste de Capri",
+    "comoChegar": [
+      "Embaixo de um toldo. Sem rastreador."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Off-road",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-applesauce-bobcat",
+    "nome": "Applesauce Bobcat",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Red Apple Orchard, Manifest Canyon",
+    "comoChegar": [
+      "Código da garagem: 360782."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Caminhonete",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Game-Checklists chama o modelo de Declasse Rancher."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-emancipator-stallion",
+    "nome": "Emancipator Stallion",
+    "categoria": "veiculos",
+    "regiao": "Ambrosia",
+    "local": "Garagem de madeira a oeste de Ambrosia",
+    "comoChegar": [
+      "Código: 120113. Há alarme."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "GTA Scoop situa a garagem em Frogswater. O registro custa cerca de US$ 10.000."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-bravado-devil-s-rope-gauntlet",
+    "nome": "Bravado Devil's Rope Gauntlet",
+    "categoria": "veiculos",
+    "regiao": "Ambrosia",
+    "local": "Hog Stars Garage, Ambrosia",
+    "comoChegar": [
+      "Esconderijo de gangue. Sem rastreador; o Moses registra."
+    ],
+    "desde": "Capítulo 2, para registrar",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/trackers/"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-revenant-gauntlet",
+    "nome": "Revenant Gauntlet",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Celeiro vermelho em Frogswater",
+    "comoChegar": [
+      "Entre no celeiro. Não precisa do Key Cloner."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-driveshaft-gauntlet",
+    "nome": "DriveShaft Gauntlet",
+    "categoria": "veiculos",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "A nordeste de Grayson",
+    "comoChegar": [
+      "Garagem aberta atrás de uma casa."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-status-rsx",
+    "nome": "Status RSX",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Gellhorn International Raceway",
+    "comoChegar": [
+      "No paddock."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-drifter-elegy",
+    "nome": "Drifter Elegy",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Gellhorn International Raceway",
+    "comoChegar": [
+      "Garagem do autódromo, pela porta lateral. Registro: US$ 14.000 no Moses."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-nancy-s-crawler",
+    "nome": "Nancy's Crawler",
+    "categoria": "veiculos",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Moreau",
+    "comoChegar": [
+      "Garagem de um trailer. Código: 6156, que está em um computador perto da torre de celular."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Off-road",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-declasse-vamos",
+    "nome": "Declasse Vamos",
+    "categoria": "veiculos",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Grayson",
+    "comoChegar": [
+      "Código da garagem: 2727."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-western-malibu-zombie-bobber",
+    "nome": "Western Malibu Zombie Bobber",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Turtle Head Power Station",
+    "comoChegar": [
+      "Sala secreta. Vá com um personagem só, entre 19h e 6h, e puxe a alavanca ao lado da porta grande."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Moto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-lancha-cold-case-l35p",
+    "nome": "Lancha Cold Case L35P",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Pântano perto de Watson Bay",
+    "comoChegar": [
+      "Escondida no pântano. Não pode ser registrada."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Barco da polícia",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-jato-de-passageiros",
+    "nome": "Jato de passageiros",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Aeroporto VCIA, portões E3 e E4",
+    "comoChegar": [
+      "Suba pela escada da ponte de embarque, dê ré e decole. Salve antes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Avião e troféu Catch Me If You Can",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-truffade-thrax-do-andrew-node",
+    "nome": "Truffade Thrax do Andrew Node",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Mansão em Starfish Island",
+    "comoChegar": [
+      "Escaneie 10 pichações No Flusher.",
+      "Garagem do esconderijo: 8554013. Lá está o caminho para a mansão."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Supercarro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/vehicles/"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-andrew-node-thrax/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Registro: US$ 70.000 na Pay 'n' Spray."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-progen-black-widow-emerus",
+    "nome": "Progen Black Widow Emerus",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Port Vice City",
+    "comoChegar": [
+      "Contêiner amarelo Scoop, com a ferramenta de corte. Registro: US$ 29.900."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Supercarro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/vehicles/"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-cuban-hermes",
+    "nome": "Cuban Hermes",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Draper Island Docks",
+    "comoChegar": [
+      "Contêiner amarelo Scoop, com a ferramenta de corte."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-easter-eggs-and-secrets/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-invetero-oubliette-coquette",
+    "nome": "Invetero Oubliette Coquette",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Contêiner Scoop, com a ferramenta de corte."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-burning-cypher",
+    "nome": "Burning Cypher",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Contêiner, com a ferramenta de corte."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/vehicles/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-banshee-azul",
+    "nome": "Banshee azul",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Sunrise Premium Autos, Southside",
+    "comoChegar": [
+      "Use o Key Cloner e saia pela vitrine."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro e troféu Capital Offense",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/achievements-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-gold-rope-infernus",
+    "nome": "Gold Rope Infernus",
+    "categoria": "veiculos",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Precisa do Key Cloner."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "divergente",
+    "divergencias": [
+      "Local: Leonida Chronicle diz garagem aberta à beira do lago, no fim da Reservoir St; GTA Scoop diz garagem de casa ao norte de Ambrosia."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-yago-s-elegy-90",
+    "nome": "Yago's Elegy '90",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Atrás do restaurante do Yago, Little Cuba",
+    "comoChegar": [
+      "Vem pelas missões do Yago."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/vehicles/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Missão: Game-Checklists diz Bumper to Bumper; GTA Playbook diz Brother to Brother."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-vapid-sandking-xl-do-papa-audacity",
+    "nome": "Vapid Sandking XL do Papa Audacity",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Prêmio da missão Quit Your Job, Sell Your House."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Caminhonete",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/side-missions-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-declasse-64-mamba-gt",
+    "nome": "Declasse '64 Mamba GT",
+    "categoria": "veiculos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Gellhorn International Raceway",
+    "comoChegar": [
+      "Garagem dos boxes, no trabalho do Randy."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/vehicles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/trackers/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-dinka-ahol-blista",
+    "nome": "Dinka Ahol Blista",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Diablo Roofing, Salton",
+    "comoChegar": [
+      "Prêmio por escanear toda a arte de rua Ahol."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      },
+      {
+        "fonte": "sixshore",
+        "url": "https://sixshore.com/gta-6/guides/safehouses/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-nightlight-schafter",
+    "nome": "Nightlight Schafter",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Atrás da Casa Guardia, Little Cuba",
+    "comoChegar": [
+      "Destrancado e sem rastreador. Registro: cerca de US$ 3.650."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-gunrunner-kamacho",
+    "nome": "Gunrunner Kamacho",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Leonida Carrier Warehouse, Balsero",
+    "comoChegar": [
+      "Garagem dos fundos, depois de limpar o local."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Off-road",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-monarch-avarus",
+    "nome": "Monarch Avarus",
+    "categoria": "veiculos",
+    "regiao": "Ambrosia",
+    "local": "Biker Hideout",
+    "comoChegar": [
+      "Atrás do esconderijo, depois de limpar."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Moto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-buckingham-black-dragon-maverick",
+    "nome": "Buckingham Black Dragon Maverick",
+    "categoria": "veiculos",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Prêmio pelas 202 passagens sob pontes."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Helicóptero",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-lapwing-black-dragon-mallard",
+    "nome": "Lapwing Black Dragon Mallard",
+    "categoria": "veiculos",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Prêmio pelos 40 voos de lado."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Avião",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-maibatsu-berserker-sanchez",
+    "nome": "Maibatsu Berserker Sanchez",
+    "categoria": "veiculos",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Presente por completar saltos com veículo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Moto",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-caminhonete-rebel-do-bret",
+    "nome": "Caminhonete Rebel do Bret",
+    "categoria": "veiculos",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Cabana do Bret",
+    "comoChegar": [
+      "Conclua os 15 conjuntos de alvos."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Caminhonete",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/hunting/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-77-phoenix-do-jason",
+    "nome": "'77 Phoenix do Jason",
+    "categoria": "veiculos",
+    "regiao": "Leonida Keys",
+    "local": "Scuttlebutt Drive, Key Lento",
+    "comoChegar": [
+      "Vença os cinco desafios de pesca do Cal."
+    ],
+    "desde": "Capítulo 1",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/guides/fishing/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-tsunami-zorrusso",
+    "nome": "Tsunami Zorrusso",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Peacock Estates",
+    "comoChegar": [
+      "Garagem de mansão na Palladia Lane. Tem rastreador avançado. Registro: US$ 87.400."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "leonidachronicle",
+        "url": "https://leonidachronicle.net/secret-locations"
+      },
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-bulletproof-cars/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-dragon-gate-furia",
+    "nome": "Dragon Gate Furia",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Y Hotel, Ocean Beach",
+    "comoChegar": [
+      "Com o manobrista. Tem rastreador."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-jato-shamal",
+    "nome": "Jato Shamal",
+    "categoria": "veiculos",
+    "regiao": "Leonard County",
+    "local": "Chateau Cellerica, Belville",
+    "comoChegar": [
+      "Termine as cinco missões da Andy, com a Lucia."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Avião",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtascoop",
+        "url": "https://gtascoop.com/guides/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [
+      "Lido só no índice do GTA Scoop."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-colecao-classica-do-wyman",
+    "nome": "Coleção clássica do Wyman",
+    "categoria": "veiculos",
+    "regiao": "Grassrivers",
+    "local": "Ferro-velho do Wyman",
+    "comoChegar": [
+      "Escaneie as peças com o WAiNK e pague a taxa pelo BuckMe.",
+      "Comece antes do capítulo 4: a taxa pode ficar difícil de pagar."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cinco carros",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/ultimate-edition-vehicles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/vehicles/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-95-grotti-cheetah",
+    "nome": "'95 Grotti Cheetah",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Estacionamento em Tequesta Retreat",
+    "comoChegar": [
+      "Nível B1."
+    ],
+    "desde": null,
+    "capitulo": 5,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Supercarro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": true,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/ultimate-edition-vehicles/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "vei-vapid-stanier-55",
+    "nome": "Vapid Stanier '55",
+    "categoria": "veiculos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean View Hotel, Ocean Beach",
+    "comoChegar": [
+      "Faz parte do pacote de pré-venda Vintage Vice City."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/ultimate-edition-vehicles/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/vehicles/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]
