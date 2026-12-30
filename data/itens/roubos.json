@@ -1,0 +1,3513 @@
+[
+  {
+    "id": "roubo-dicas",
+    "nome": "Quando dá para roubar de novo",
+    "categoria": "roubos",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Lojas de assalto comum reabrem depois de uma noite de sono.",
+      "Caixas eletrônicos que dá para rebocar enchem de novo em um dia do jogo: US$ 6.300 a 22.500 cada.",
+      "Carros-fortes rendem de US$ 6.300 a 9.720 e aparecem a partir do capítulo 2."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-lombank-downtown",
+    "nome": "Caixa-forte: Lombank Downtown",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 135.000 a 205.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-lombank-ocean-beach-sul",
+    "nome": "Caixa-forte: Lombank Ocean Beach, sul",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 135.000 a 205.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-fleeca-downtown",
+    "nome": "Caixa-forte: Fleeca Downtown",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 100.000 a 150.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-fleeca-vcia",
+    "nome": "Caixa-forte: Fleeca VCIA",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Aeroporto VCIA",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 100.000 a 150.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-shorefront-ocean-beach",
+    "nome": "Caixa-forte: Shorefront Ocean Beach",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 95.000 a 140.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-lombank-ocean-beach-norte",
+    "nome": "Caixa-forte: Lombank Ocean Beach, norte",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 75.000 a 135.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-fleeca-ocean-beach",
+    "nome": "Caixa-forte: Fleeca Ocean Beach",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 75.000 a 135.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-caixa-forte-fleeca-tequesta",
+    "nome": "Caixa-forte: Fleeca Tequesta",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Tequesta",
+    "comoChegar": [
+      "Roube a caixa-forte. A polícia chega rápido, com quatro estrelas."
+    ],
+    "desde": null,
+    "capitulo": 4,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 65.000 a 110.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-fleeca-key-lento",
+    "nome": "Banco: Fleeca, Key Lento",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-shorefront-watson-bay",
+    "nome": "Banco: Shorefront, Watson Bay",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-gibson-brothers-capri",
+    "nome": "Banco: Gibson Brothers, Capri",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "local": "Capri",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 10.000 a 30.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-lombank-peacock-bay",
+    "nome": "Banco: Lombank, Peacock Bay",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Peacock Bay",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-fleeca-peacock-bay",
+    "nome": "Banco: Fleeca, Peacock Bay",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Peacock Bay",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-fleeca-washington-beach",
+    "nome": "Banco: Fleeca, Washington Beach",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Washington Beach",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 10.000 a 30.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-lombank-ocean-beach",
+    "nome": "Banco: Lombank, Ocean Beach",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 15.000 a 45.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-fleeca-ocean-beach",
+    "nome": "Banco: Fleeca, Ocean Beach",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-shorefront-ocean-beach",
+    "nome": "Banco: Shorefront, Ocean Beach",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-shorefront-downtown",
+    "nome": "Banco: Shorefront, Downtown",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-shorefront-rockridge",
+    "nome": "Banco: Shorefront, Rockridge",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Rockridge",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-lombank-bayside",
+    "nome": "Banco: Lombank, Bayside",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Bayside",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 15.000 a 45.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-druthers-state-bank-belville",
+    "nome": "Banco: Druthers State Bank, Belville",
+    "categoria": "roubos",
+    "regiao": "Leonard County",
+    "local": "Belville",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 15.000 a 45.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "banco-banco-shorefront-ambrosia",
+    "nome": "Banco: Shorefront, Ambrosia",
+    "categoria": "roubos",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Pegue o caixa e o cofre para completar."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/bank-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "payday-little-cuba",
+    "nome": "Payday Loan: Little Cuba",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 15.000 a 25.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/payday-loan-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "payday-rockridge",
+    "nome": "Payday Loan: Rockridge",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/payday-loan-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "payday-southside",
+    "nome": "Payday Loan: Southside",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/payday-loan-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "payday-quick-buck-la-perle",
+    "nome": "Payday Loan: Quick Buck, La Perle",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/payday-loan-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "payday-payline-loans-247-hamlet",
+    "nome": "Payday Loan: Payline Loans 247, Hamlet",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/payday-loan-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "payday-quick-buck-hamlet",
+    "nome": "Payday Loan: Quick Buck, Hamlet",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/payday-loan-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "payday-cash-flow-port-gellhorn",
+    "nome": "Payday Loan: Cash Flow, Port Gellhorn",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Pegue o balcão e o cofre da sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 2.000 a 10.000 em notas marcadas",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      },
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/payday-loan-jobs-checklist/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-fishing-shacks",
+    "nome": "Operação: Fishing Shacks",
+    "categoria": "roubos",
+    "regiao": "Grassrivers",
+    "local": "Wetman Bay",
+    "comoChegar": [
+      "Esconderijo dos Kingfishers. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-sunrise-rv-park",
+    "nome": "Operação: Sunrise RV Park",
+    "categoria": "roubos",
+    "regiao": "Grassrivers",
+    "comoChegar": [
+      "Esconderijo dos Kingfishers. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-manatee-motel",
+    "nome": "Operação: Manatee Motel",
+    "categoria": "roubos",
+    "regiao": "Grassrivers",
+    "comoChegar": [
+      "Esconderijo dos Kingfishers. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-kingpin-bowling",
+    "nome": "Operação: Kingpin Bowling",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo da Kolt & Associates. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-june-warehouse",
+    "nome": "Operação: June Warehouse",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo da Kolt & Associates. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-la-cascara-motel",
+    "nome": "Operação: La Cascara Motel",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo da Kolt & Associates. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-brooks-boatworks",
+    "nome": "Operação: Brooks Boatworks",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo da Kolt & Associates. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-stash-house",
+    "nome": "Operação: Stash House",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo da Kolt & Associates. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-m7-compound-nova-auto",
+    "nome": "Operação: M7 Compound (Nova Auto)",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Esconderijo da M7. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-weed-grow",
+    "nome": "Operação: Weed Grow",
+    "categoria": "roubos",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Lago Tallaloko",
+    "comoChegar": [
+      "Esconderijo da M7. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-palmer-fishing-warehouse",
+    "nome": "Operação: Palmer Fishing Warehouse",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Esconderijo da La Polilla Negra. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-watson-bay-safehouse",
+    "nome": "Operação: Watson Bay Safehouse",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay",
+    "comoChegar": [
+      "Esconderijo da La Polilla Negra. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-farm-fix-meth-lab",
+    "nome": "Operação: Farm Fix Meth Lab",
+    "categoria": "roubos",
+    "regiao": "Leonard County",
+    "local": "Belville",
+    "comoChegar": [
+      "Esconderijo da Final Chapter. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-biker-hideout",
+    "nome": "Operação: Biker Hideout",
+    "categoria": "roubos",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Esconderijo da Final Chapter. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-hog-stars-garage",
+    "nome": "Operação: Hog Stars Garage",
+    "categoria": "roubos",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Esconderijo da Final Chapter. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-irons-building-supply",
+    "nome": "Operação: Irons Building Supply",
+    "categoria": "roubos",
+    "regiao": "Ambrosia",
+    "comoChegar": [
+      "Esconderijo da Final Chapter. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-sound4sound-studio",
+    "nome": "Operação: Sound4Sound Studio",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Stockyard",
+    "comoChegar": [
+      "Esconderijo da San4San. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-la-perle-trap-house",
+    "nome": "Operação: La Perle Trap House",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Esconderijo da San4San. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-illegal-sneaker-trade",
+    "nome": "Operação: Illegal Sneaker Trade",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Esconderijo da San4San. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-janjak-s-garage",
+    "nome": "Operação: Janjak's Garage",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Esconderijo da San4San. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-parlor-apartments",
+    "nome": "Operação: Parlor Apartments",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Rockridge",
+    "comoChegar": [
+      "Esconderijo da San4San. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-southside-trap-house",
+    "nome": "Operação: Southside Trap House",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Southside",
+    "comoChegar": [
+      "Esconderijo da PTT Youngin$. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-kamar-devon-community-center",
+    "nome": "Operação: Kamar Devon Community Center",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Southside",
+    "comoChegar": [
+      "Esconderijo da PTT Youngin$. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-saber-shipping-yard",
+    "nome": "Operação: Saber Shipping Yard",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Little Cuba",
+    "comoChegar": [
+      "Esconderijo dos Guardia Brothers. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-casa-guardia",
+    "nome": "Operação: Casa Guardia",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Little Cuba",
+    "comoChegar": [
+      "Esconderijo dos Guardia Brothers. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-saber-shipping-facility",
+    "nome": "Operação: Saber Shipping Facility",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Esconderijo dos Guardia Brothers. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-exotic-animals-front",
+    "nome": "Operação: Exotic Animals Front",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-industrial-weed-grow",
+    "nome": "Operação: Industrial Weed Grow",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-mill-station-radar-base",
+    "nome": "Operação: Mill Station Radar Base",
+    "categoria": "roubos",
+    "regiao": "Grassrivers",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-slator-towing-inc",
+    "nome": "Operação: Slator Towing Inc",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-leonida-carrier-warehouse",
+    "nome": "Operação: Leonida Carrier Warehouse",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-cigar-import-front",
+    "nome": "Operação: Cigar Import Front",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-chatfield-storage",
+    "nome": "Operação: Chatfield Storage",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Waxman Island",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-ocean-beach-lab",
+    "nome": "Operação: Ocean Beach Lab",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-vespucci-mansion",
+    "nome": "Operação: Vespucci Mansion",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Vespucci Island",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/weapons/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-gas-station-meth-front",
+    "nome": "Operação: Gas Station Meth Front",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-walker-farm",
+    "nome": "Operação: Walker Farm",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-backroom-weed-front",
+    "nome": "Operação: Backroom Weed Front",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "op-operacao-carter-mining-boathouse",
+    "nome": "Operação: Carter Mining Boathouse",
+    "categoria": "roubos",
+    "regiao": "Monte Kalaga e Lummox County",
+    "comoChegar": [
+      "Esconderijo independente. Limpe tudo e pegue todos os itens de valor marcados."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens de valor",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/gang-operations-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-the-siren-s-chest",
+    "nome": "Joalheria: The Siren's Chest",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "local": "Key Lento",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-victoria-lee",
+    "nome": "Joalheria: Victoria Lee",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "local": "Capri",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-timeless-peculiars",
+    "nome": "Penhor: Timeless Peculiars",
+    "categoria": "roubos",
+    "regiao": "Leonida Keys",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-hamlet-pawn",
+    "nome": "Penhor: Hamlet Pawn",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-joyeria-empenos",
+    "nome": "Penhor: Joyeria Empenos",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-ernesto-s-pawn",
+    "nome": "Penhor: Ernesto's Pawn",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-pawn-city",
+    "nome": "Penhor: Pawn City",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-fast-cash",
+    "nome": "Penhor: Fast Cash",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-dorado-pawn-shop",
+    "nome": "Penhor: Dorado Pawn Shop",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-white-sand-jewelry-pawn",
+    "nome": "Penhor: White Sand Jewelry Pawn",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-down-town-pawn",
+    "nome": "Penhor: Down Town Pawn",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-vice-city-pawn",
+    "nome": "Penhor: Vice City Pawn",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-pawn-stash",
+    "nome": "Penhor: Pawn Stash",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-casa-de-empeno",
+    "nome": "Penhor: Casa De Empeno",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-donovan-banks-co",
+    "nome": "Joalheria: Donovan Banks & Co.",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Peacock Bay",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-plush",
+    "nome": "Joalheria: Plush",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Tequesta",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-icegem",
+    "nome": "Joalheria: Icegem",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-richardson",
+    "nome": "Joalheria: Richardson",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-all-that-glitters",
+    "nome": "Joalheria: All That Glitters",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-peacock",
+    "nome": "Joalheria: Peacock",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Downtown",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-the-jewelry-place",
+    "nome": "Joalheria: The Jewelry Place",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-crown-jewels",
+    "nome": "Joalheria: Crown Jewels",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-blanc-giroux",
+    "nome": "Joalheria: Blanc & Giroux",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Decor District",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-roval",
+    "nome": "Joalheria: Roval",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Decor District",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-covgari",
+    "nome": "Joalheria: Covgari",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Decor District",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-ayoka",
+    "nome": "Joalheria: Ayoka",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-marshal-s",
+    "nome": "Joalheria: Marshal's",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-rococo-rich",
+    "nome": "Joalheria: Rococo Rich",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-legendary-custom",
+    "nome": "Joalheria: Legendary Custom",
+    "categoria": "roubos",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-brilliant-cuts",
+    "nome": "Joalheria: Brilliant Cuts",
+    "categoria": "roubos",
+    "regiao": "Leonard County",
+    "local": "Belville",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-skala",
+    "nome": "Joalheria: Skala",
+    "categoria": "roubos",
+    "regiao": "Leonard County",
+    "local": "Waning Sands",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-joalheria-kowalski",
+    "nome": "Joalheria: Kowalski",
+    "categoria": "roubos",
+    "regiao": "Leonard County",
+    "local": "Waning Sands",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/robberies/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-buck-s-jewelry-pawn",
+    "nome": "Penhor: Buck's Jewelry & Pawn",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-avery-pawn",
+    "nome": "Penhor: Avery Pawn",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "loja-penhor-florence-co",
+    "nome": "Penhor: Florence & Co.",
+    "categoria": "roubos",
+    "regiao": "Port Gellhorn e Kelly County",
+    "comoChegar": [
+      "Complete o roubo, com o cofre incluído."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e itens",
+    "contaPara100": "sim",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/smash-n-grabs-checklist/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]

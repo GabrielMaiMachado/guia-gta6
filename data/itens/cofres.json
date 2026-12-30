@@ -1,0 +1,1791 @@
+[
+  {
+    "id": "cofre-aviso",
+    "nome": "Antes de tentar um código",
+    "categoria": "dinheiro",
+    "regiao": "Leonida inteira",
+    "comoChegar": [
+      "Os códigos desta lista são fixos. Lojas, casas de penhor, joalherias e a maioria dos bancos mudam o código a cada roubo.",
+      "Bomba adesiva também abre alguns cofres, mas chama a polícia."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": null,
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-kingpin-bowling",
+    "nome": "Cofre: Kingpin Bowling",
+    "categoria": "dinheiro",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Código: 0300.",
+      "Onde está a pista: mapa na parede da Brooks Boatworks."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 3.710, segundo o GTA Playbook",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Início: uma página do GTA Playbook diz capítulo 2, outra diz capítulo 1."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-la-cascara-motel",
+    "nome": "Cofre: La Cascara Motel",
+    "categoria": "dinheiro",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Código: 6969.",
+      "Onde está a pista: mesmo mapa da Brooks Boatworks."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-brooks-boatworks",
+    "nome": "Cofre: Brooks Boatworks",
+    "categoria": "dinheiro",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Código: 6823.",
+      "Onde está a pista: mapa na parede do escritório."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-nova-auto-junkyard",
+    "nome": "Cofre: Nova Auto Junkyard",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Código: 7777.",
+      "Onde está a pista: parede em frente ao cofre."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-sunrise-rv-park",
+    "nome": "Cofre: Sunrise RV Park",
+    "categoria": "dinheiro",
+    "regiao": "Grassrivers",
+    "local": "Cottonmouth Lake",
+    "comoChegar": [
+      "Código: 6769.",
+      "Onde está a pista: bloco de notas no escritório."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-palmer-fishing-warehouse",
+    "nome": "Cofre: Palmer Fishing Warehouse",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay e Bobcat Key",
+    "comoChegar": [
+      "Código: 1886.",
+      "Onde está a pista: computador do térreo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-watson-bay-safehouse",
+    "nome": "Cofre: Watson Bay Safehouse",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay",
+    "comoChegar": [
+      "Código: 1819.",
+      "Onde está a pista: e-mail no computador da cozinha."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-janjak-s-garage",
+    "nome": "Cofre: Janjak's Garage",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Código: 4444.",
+      "Onde está a pista: bilhete na geladeira do escritório."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-illegal-sneaker-trade",
+    "nome": "Cofre: Illegal Sneaker Trade",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Drip Drops, La Perle",
+    "comoChegar": [
+      "Código: 4124.",
+      "Onde está a pista: bilhete na sala dos fundos."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-saber-shipping-yard",
+    "nome": "Cofre: Saber Shipping Yard",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Little Cuba",
+    "comoChegar": [
+      "Código: 8046.",
+      "Onde está a pista: mapa no escritório."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-casa-guardia",
+    "nome": "Cofre: Casa Guardia",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Little Cuba",
+    "comoChegar": [
+      "Código: 1965.",
+      "Onde está a pista: mapa na parede do Saber Facility."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-saber-shipping-facility",
+    "nome": "Cofre: Saber Shipping Facility",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Código: 1122.",
+      "Onde está a pista: anotação na parede."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-leonida-carrier-warehouse",
+    "nome": "Cofre: Leonida Carrier Warehouse",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Código: 9256.",
+      "Onde está a pista: e-mail no computador; entre pela escotilha do teto."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 18.359, segundo o GTA Playbook",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-black-eagle",
+    "nome": "Cofre: Black Eagle",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Código: 031462 no cofre; 789987 na porta.",
+      "Onde está a pista: data no computador e números no alvo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Pistola Kalinga .50",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-chatfield-storage",
+    "nome": "Cofre: Chatfield Storage",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Waxman Island",
+    "comoChegar": [
+      "Código: 5800.",
+      "Onde está a pista: e-mail no notebook do contêiner."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-biker-hideout-thirsty-wolf",
+    "nome": "Cofre: Biker Hideout (Thirsty Wolf)",
+    "categoria": "dinheiro",
+    "regiao": "Ambrosia",
+    "local": "A leste de Ambrosia",
+    "comoChegar": [
+      "Código: 1982.",
+      "Onde está a pista: bandeira perto da saída."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-farm-fix",
+    "nome": "Cofre: Farm Fix",
+    "categoria": "dinheiro",
+    "regiao": "Leonard County",
+    "local": "Norte de Belville",
+    "comoChegar": [
+      "Código: 2121.",
+      "Onde está a pista: bloco de notas."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-marbelle-hotel",
+    "nome": "Cofre: Marbelle Hotel",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Crosstown",
+    "comoChegar": [
+      "Código: 955214.",
+      "Onde está a pista: bilhete antigo no terraço."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro e relógio",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": "Suba primeiro: o hotel muda com a neblina.",
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      },
+      {
+        "fonte": "fextralife",
+        "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-big-day-motel-quarto-115",
+    "nome": "Cofre: Big Day Motel, quarto 115",
+    "categoria": "dinheiro",
+    "regiao": "Ambrosia",
+    "local": "Norte de Ambrosia",
+    "comoChegar": [
+      "Código: 4242.",
+      "Onde está a pista: o homem na banheira diz os números."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carta Quinton Allen (Silver)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-mount-hailes-club",
+    "nome": "Cofre: Mount Hailes Club",
+    "categoria": "dinheiro",
+    "regiao": "Leonard County",
+    "local": "Waning Sands",
+    "comoChegar": [
+      "Código: 1818.",
+      "Onde está a pista: bandeiras do campo de golfe."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 9.000",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O valor varia: games.gg e KeenGamer citam de US$ 2.700 a US$ 13.000."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-trailer-do-cottonmouth-lake",
+    "nome": "Cofre: Trailer do Cottonmouth Lake",
+    "categoria": "dinheiro",
+    "regiao": "Grassrivers",
+    "local": "Cottonmouth Lake",
+    "comoChegar": [
+      "Código: 44017.",
+      "Onde está a pista: dígitos nos cartões-postais."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 217 e carta Laki Maivia (Bronze)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-iate-naufragado",
+    "nome": "Cofre: Iate naufragado",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "Belpoint",
+    "comoChegar": [
+      "Código: 731997.",
+      "Onde está a pista: parede ao lado do quadro verde."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Relógio Ark Royal e dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-navio-de-carga-afundado",
+    "nome": "Cofre: Navio de carga afundado",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "Leonida Bay",
+    "comoChegar": [
+      "Código: 0521.",
+      "Onde está a pista: 05 na porta e 21 no porão."
+    ],
+    "desde": "Depois das missões do Kenton",
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-posto-de-pelican-valley",
+    "nome": "Cofre: Posto de Pelican Valley",
+    "categoria": "dinheiro",
+    "regiao": "Grassrivers",
+    "local": "Pelican Valley",
+    "comoChegar": [
+      "Código: 0072; porta da casa de barcos: 0212.",
+      "Onde está a pista: enigma no computador (senha CLEAVES)."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 10.000 e Crabshack VF5",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-wash-house",
+    "nome": "Cofre: Wash House",
+    "categoria": "dinheiro",
+    "regiao": "Leonard County",
+    "local": "Belville",
+    "comoChegar": [
+      "Código: 62412.",
+      "Onde está a pista: riscado na prateleira, embaixo da carta."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 150",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-bunker-de-sharktooth-island",
+    "nome": "Cofre: Bunker de Sharktooth Island",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "Sharktooth Island",
+    "comoChegar": [
+      "Código: 2975; porta: 010317.",
+      "Onde está a pista: documentos dentro do bunker."
+    ],
+    "desde": "Capítulo 3",
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Dinheiro",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-247-de-ocean-beach",
+    "nome": "Cofre: 247 de Ocean Beach",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Código: 1739.",
+      "Onde está a pista: ímãs da geladeira."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 1.500 a 2.600, H&L .38 e uma carta",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-uncle-jack-s-liquor",
+    "nome": "Cofre: Uncle Jack's Liquor",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Bayside",
+    "comoChegar": [
+      "Código: 7869."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Carta Vanessa (Gold)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "O KeenGamer se contradiz: em outra tabela, lista este como aleatório."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-deposito-de-ocean-beach",
+    "nome": "Cofre: Depósito de Ocean Beach",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Ocean Beach",
+    "comoChegar": [
+      "Código: 02605.",
+      "Onde está a pista: caixa vermelha na bancada."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 1.094 e carta Maleek Rivers (Gold)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-payline-loans-247",
+    "nome": "Cofre: Payline Loans 247",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Hamlet",
+    "comoChegar": [
+      "Código: 1046.",
+      "Onde está a pista: cartões na sala de apostas."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 5.000 a 15.000",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-casa-abandonada",
+    "nome": "Cofre: Casa abandonada",
+    "categoria": "dinheiro",
+    "regiao": "Não informada",
+    "local": "Emerald Springs",
+    "comoChegar": [
+      "Código: 23554.",
+      "Onde está a pista: giz no telhado do banheiro externo."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "US$ 552 e carta Quinton Allen (Gold)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-royal-bay-marina",
+    "nome": "Cofre: Royal Bay Marina",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "Watson Bay",
+    "comoChegar": [
+      "Código: 0135.",
+      "Onde está a pista: quatro últimos dígitos do telefone no bilhete."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Cerca de US$ 2.000 e carta Leroy Rook (Bronze)",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      }
+    ],
+    "confianca": "nao-confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-cabana-de-vigia-do-monte-kalaga",
+    "nome": "Cofre: Cabana de vigia do Monte Kalaga",
+    "categoria": "dinheiro",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Monte Kalaga",
+    "comoChegar": [
+      "Código: 69185.",
+      "Onde está a pista: bilhete roxo na torre."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Um diário",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "raiddex",
+        "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-cabana-do-lago-tallaloko",
+    "nome": "Cofre: Cabana do Lago Tallaloko",
+    "categoria": "dinheiro",
+    "regiao": "Monte Kalaga e Lummox County",
+    "local": "Lago Tallaloko",
+    "comoChegar": [
+      "Código: 7304.",
+      "Onde está a pista: duas fotos enviadas por e-mail."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Faca Tallaloko e US$ 67.200",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "fextralife",
+        "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+      },
+      {
+        "fonte": "gtatop",
+        "url": "https://gta-top.com/en/gta-6/easter-eggs"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-laboratorio-submarino-burg",
+    "nome": "Cofre: Laboratório submarino BURG",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "A oeste de Mile Zero",
+    "comoChegar": [
+      "Código: 80085.",
+      "Onde está a pista: e-mails no computador."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Não informada",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-cofre-porta-do-cigar-import-front",
+    "nome": "Cofre: Porta do Cigar Import Front",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Código: 1426 (só a porta dos fundos)."
+    ],
+    "desde": null,
+    "capitulo": null,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Acesso ao esconderijo",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "gamesgg",
+        "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "cofre-yasmani",
+    "nome": "Códigos dos trabalhos do Yasmani",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Joalherias",
+    "comoChegar": [
+      "Casa De Empeno 1680, Richardson 6815, Donovan Banks 0104.",
+      "Rococo Rich 5853, Icegem 2532, Blanc & Giroux 1632.",
+      "Roval 7256, Covgari 0502, Kowalski 1282, Skala 2407.",
+      "Valem durante o trabalho de cada loja."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Joias dos trabalhos",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      },
+      {
+        "fonte": "keengamer",
+        "url": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [
+      "Kowalski e Skala aparecem só no GTA Playbook."
+    ],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "rec-receptador-brian",
+    "nome": "Receptador: Brian",
+    "categoria": "dinheiro",
+    "regiao": "Leonida Keys",
+    "local": "Sul de Key Lento",
+    "comoChegar": [
+      "Drogas, joias e notas, por preços baixos. Só no capítulo 1."
+    ],
+    "desde": null,
+    "capitulo": 1,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Compra itens roubados",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/fences-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "rec-receptador-dunk",
+    "nome": "Receptador: Dunk",
+    "categoria": "dinheiro",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Drogas e joias por pouco; notas por muito pouco. Fica fora em parte da história."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Compra itens roubados",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/fences-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "rec-receptador-moses",
+    "nome": "Receptador: Moses",
+    "categoria": "dinheiro",
+    "regiao": "Port Gellhorn e Kelly County",
+    "local": "Port Gellhorn",
+    "comoChegar": [
+      "Carros sem rastreador."
+    ],
+    "desde": null,
+    "capitulo": 2,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Compra itens roubados",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/fences-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "rec-receptador-tyrone",
+    "nome": "Receptador: Tyrone",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "La Perle",
+    "comoChegar": [
+      "Melhor preço para drogas; médio para joias e notas."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Compra itens roubados",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/fences-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "rec-receptador-yasmani",
+    "nome": "Receptador: Yasmani",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Little Cuba",
+    "comoChegar": [
+      "Melhor preço para joias e notas; médio para drogas."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Compra itens roubados",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/fences-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  },
+  {
+    "id": "rec-receptador-randy",
+    "nome": "Receptador: Randy",
+    "categoria": "dinheiro",
+    "regiao": "Vice City e arredores",
+    "local": "Balsero",
+    "comoChegar": [
+      "Carros caros, com rastreador avançado."
+    ],
+    "desde": null,
+    "capitulo": 3,
+    "perdivel": false,
+    "prazo": null,
+    "depois": null,
+    "recompensa": "Compra itens roubados",
+    "contaPara100": "nao",
+    "trofeu": "nao",
+    "alerta": null,
+    "progresso": null,
+    "soUltimate": false,
+    "spoiler": 0,
+    "fontes": [
+      {
+        "fonte": "gamechecklists",
+        "url": "https://game-checklists.com/gta6/fences-checklist/"
+      },
+      {
+        "fonte": "gtaplaybook",
+        "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+      }
+    ],
+    "confianca": "confirmado",
+    "divergencias": [],
+    "verificadoEm": "2026-12-30"
+  }
+]
