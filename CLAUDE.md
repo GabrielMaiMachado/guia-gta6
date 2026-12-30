@@ -1,7 +1,13 @@
 # Guia 100% de GTA 6
 
-Site pessoal em português do Brasil, usado no celular. O dono é iniciante: explique clique por clique o que depender dele.
+Site em português do Brasil, usado no celular e no PC por poucas pessoas, cada uma no próprio aparelho. O dono é iniciante: explique clique por clique o que depender dele.
 Trabalhe só nesta pasta. O repositório é público: nada pessoal, senha ou token.
+
+## Objetivo: consulta
+- O guia serve para descobrir o que existe, onde fica, como pegar e o que se ganha. **Não é checklist**: nada de caixas de marcar, "já fiz", barras, contadores "x de y" ou backup de progresso.
+- Totais do jogo podem aparecer, como "Existem 125, os 100% pedem 100". Vêm do campo `progresso` do item (`meta` e `total`), que não é progresso de ninguém.
+- Sem perfis, login ou banco de dados. O capítulo escolhido serve só para esconder spoilers; quem não escolhe fica no 1.
+- No aparelho ficam só o capítulo e os marcadores do mapa (`src/lib/aparelho.ts`). A chave guarda também marcações da versão antiga: não use e nunca apague.
 
 ## Spoilers (regra principal)
 - Nunca revele acontecimentos, mortes, traições, finais ou destino de personagens. Vale para dados, mensagens ao dono, commits e `PROGRESSO.md`.
@@ -22,7 +28,7 @@ Trabalhe só nesta pasta. O repositório é público: nada pessoal, senha ou tok
 
 ## Dados
 - Tudo em `/data`; `src/lib/esquema.ts` é o schema.
-- **`id` nunca muda**: é a chave do que o dono marcou. Se for inevitável, registre em `data/ids-antigos.json` (`antigo: novo`).
+- **`id` nunca muda**: é a chave do mapa, das fotos e dos links. Se for inevitável, registre em `data/ids-antigos.json` (`antigo: novo`).
 - `perdivel` exige `prazo` com um marco de `data/marcos.json` do mesmo capítulo.
 - Remover mais de 5% dos itens exige aprovação separada do dono.
 - Mudou a cobertura de uma categoria? Atualize `status` e `obs` em `data/categorias.json`.
@@ -32,14 +38,14 @@ Trabalhe só nesta pasta. O repositório é público: nada pessoal, senha ou tok
 - Posições, mapa (`public/mapa`) e fotos de lugares (`public/img/lugares`) vêm de `github.com/rolux/gtadb.org`, CC BY 4.0. Os autores pedem para usar `git`, não puxar do site. Consulte `map/data/6/landmarks.json` com sparse checkout em pasta temporária.
 - Só use foto ou lugar da gtadb.org com foto do jogo feita depois do lançamento: em `landmarks.json`, o segundo número do campo `[8]` deve ser >= 1795046400 (19/11/2026). O projeto deles também usou material vazado antes do lançamento.
 - `data/lugares.json`: lojas, serviços e nomes no mapa. Fonte única, e o site diz isso. Fora: etiquetas `unconfirmed`, `closed`, `demolished`, `#safehouse` e parecidas, prisões e qualquer lugar que sugira a história.
-- Marcadores do dono ficam em `pinos`, no mesmo progresso salvo. Nunca apague nem mude o formato sem converter.
+- Marcadores criados por quem usa ficam em `pinos`, salvos no aparelho. Nunca apague nem mude o formato sem converter.
 - `data/imagens.json` liga o veículo à foto do modelo real, com autor e licença. Só licença livre (CC0, CC BY, CC BY-SA, domínio público) e modelo citado em fonte. Nada de logo, arte oficial ou captura de outros sites.
 - Olhe cada foto nova antes de publicar: sem personagens nem cenas que entreguem a história.
 - Trocou uma imagem mantendo o nome? Mude o número de `MIDIA` em `scripts/gerar-sw.mjs`.
 
 ## Comandos
 - `npm run build`: valida, monta o site e confere spoilers no HTML.
-- `npm run teste`: testa em tela de celular (progresso, offline, spoilers).
+- `npm run teste`: testa em 320, 390 e 1280 px (spoilers, offline, atualização da versão antiga, mapa).
 - `npx tsc --noEmit`: tipos. Pode rodar junto com o build.
 - `npm run conferir`: confere uma atualização de dados contra o que está publicado.
 

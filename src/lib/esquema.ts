@@ -15,6 +15,7 @@ export const Item = z.strictObject({
   capitulo: z.number().int().min(1).max(5).nullable(),
   perdivel: z.boolean(), prazo: z.strictObject({ marco: id, texto }).nullable(), depois: texto.nullable(),
   recompensa: texto.nullable(), contaPara100: triplo, trofeu: triplo, alerta: texto.nullable(),
+  // Totais do jogo: meta = quantos os 100% pedem; total = quantos existem. Nao e progresso do jogador.
   progresso: z.strictObject({ meta: z.number().positive(), total: z.number().positive().nullable(), peso: z.number().positive().nullable(), unidade: z.string() }).nullable(),
   soUltimate: z.boolean(), spoiler: z.number().int().min(0).max(2),
   fontes: z.array(citacao).min(1), confianca, divergencias: z.array(texto), verificadoEm: data,

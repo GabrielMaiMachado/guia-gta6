@@ -2,7 +2,7 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { TItem, TLugar, TNome } from './esquema.ts';
-import type { MeuPino } from './progresso.ts';
+import type { MeuPino } from './aparelho.ts';
 import { BASE, icone, ponto, CC } from './visual.ts';
 
 const crs = L.extend({}, L.CRS.Simple, { transformation: new L.Transformation(1 / 32, 512, -1 / 32, 512) }) as L.CRS;
@@ -13,7 +13,7 @@ let ultima: { c: L.LatLng; z: number } | null = null;
 
 interface Opcoes {
   itens: () => TItem[]; lugares: (z: number) => TLugar[]; nomes: () => TNome[]; meus: () => [string, MeuPino][];
-  feito: (i: TItem) => boolean; abrir: (l: TItem[]) => void; lugar: (l: TLugar) => void; meu: (id: string) => void; segurar: (p: [number, number]) => void; vazio: () => void;
+  abrir: (l: TItem[]) => void; lugar: (l: TLugar) => void; meu: (id: string) => void; segurar: (p: [number, number]) => void; vazio: () => void;
 }
 export function criar(el: HTMLElement, op: Opcoes) {
   const m = L.map(el, { crs, minZoom: 0, maxZoom: 7, zoomSnap: .5, zoomControl: false, attributionControl: false, maxBoundsViscosity: .8, maxBounds: L.latLngBounds([-10500, -11800], [11800, 5200]) });
@@ -49,15 +49,15 @@ export function criar(el: HTMLElement, op: Opcoes) {
     for (const g of grupos) {
       const onde = m.unproject(g.p, z); if (!area.contains(onde)) continue;
       ocupado.push([g.p.x - 18, g.p.y - 18, g.p.x + 18, g.p.y + 18]);
-      const n = g.l.length, falta = g.l.some(i => !op.feito(i)), i = g.l[0], cats = new Set(g.l.map(x => x.categoria));
-      const perde = g.l.some(x => x.perdivel && !op.feito(x)), aprox = g.l.every(x => !ponto(x)!.exato), nome = n > 1 ? `${n} itens` : 'Item';
-      L.marker(onde, { title: nome, alt: nome, icon: L.divIcon({ className: 'ponto-item', iconSize: [38, 38], html: `<span class="pino solto${falta ? '' : ' ok'}${perde ? ' perde' : ''}${aprox ? ' aprox' : ''}">${n > 1 && cats.size > 1 ? `<b>${n}</b>` : icone(i.categoria) + (n > 1 ? `<em>${n}</em>` : '')}</span>` }) })
+      const n = g.l.length, i = g.l[0], cats = new Set(g.l.map(x => x.categoria));
+      const perde = g.l.some(x => x.perdivel), aprox = g.l.every(x => !ponto(x)!.exato), nome = n > 1 ? `${n} itens` : 'Item';
+      L.marker(onde, { title: nome, alt: nome, icon: L.divIcon({ className: 'ponto-item', iconSize: [38, 38], html: `<span class="pino solto${perde ? ' perde' : ''}${aprox ? ' aprox' : ''}">${n > 1 && cats.size > 1 ? `<b>${n}</b>` : icone(i.categoria) + (n > 1 ? `<em>${n}</em>` : '')}</span>` }) })
         .on('click', () => {
           const caixa = L.latLngBounds(g.l.map(x => ll(ponto(x)!.p)));
           if (n > 6 && m.getZoom() < 5 && !caixa.getNorthEast().equals(caixa.getSouthWest())) m.fitBounds(caixa.pad(.3), { maxZoom: m.getZoom() + 2 }); else op.abrir(g.l);
         }).addTo(camada);
     }
-    paradas.forEach((i, k) => L.marker(ll(ponto(i)!.p), { title: `Parada ${k + 1}`, alt: `Parada ${k + 1}`, zIndexOffset: 500, icon: L.divIcon({ className: 'ponto-item', iconSize: [38, 38], html: `<span class="pino solto parada${op.feito(i) ? ' ok' : ''}"><b>${k + 1}</b></span>` }) }).on('click', () => op.abrir([i])).addTo(camada));
+    paradas.forEach((i, k) => L.marker(ll(ponto(i)!.p), { title: `Parada ${k + 1}`, alt: `Parada ${k + 1}`, zIndexOffset: 500, icon: L.divIcon({ className: 'ponto-item', iconSize: [38, 38], html: `<span class="pino solto parada"><b>${k + 1}</b></span>` }) }).on('click', () => op.abrir([i])).addTo(camada));
     for (const [id, q] of op.meus()) L.marker(ll(q.p), { title: q.texto || 'Meu marcador', alt: q.texto || 'Meu marcador', zIndexOffset: 400, icon: L.divIcon({ className: 'ponto-meu', iconSize: [34, 42], iconAnchor: [17, 40], html: `<span class="bandeira">${icone('bandeira')}</span>` }) }).on('click', () => op.meu(id)).addTo(camada);
   }
   const redesenhar = () => { pinos(); nomes(); };

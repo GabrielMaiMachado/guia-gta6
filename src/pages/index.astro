@@ -26,6 +26,10 @@ const b = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 <p id="aviso" role="status" hidden></p>
 <nav aria-label="Principal">{[['inicio','Início'],['guia','Guia'],['mapa','Mapa'],['garagem','Garagem'],['ajustes','Ajustes']].map(([k,t]) => <a href={`#/${k}`}><Fragment set:html={icone(k)} />{t}</a>)}</nav>
 <dialog id="ficha" aria-label="Detalhes"></dialog>
+<dialog id="pergunta" aria-labelledby="pergunta-t"><form method="dialog"><h2 id="pergunta-t">Em que capítulo você está?</h2>
+<p class="guia">O guia esconde o que é dos capítulos seguintes, para não estragar a história. Dá para mudar depois em Ajustes.</p>
+<div class="opcoes">{['Capítulo 1','Capítulo 2','Capítulo 3','Capítulo 4','Capítulo 5','Terminei a história'].map((t, n) => <label class="chip"><input type="radio" name="capitulo" value={n + 1} checked={n === 0} /><span>{t}</span></label>)}</div>
+<button class="botao" value="ok">Abrir o guia</button><button class="botao leve" value="">Pular e usar o capítulo 1</button></form></dialog>
 <script>import '../lib/app.ts';</script>
 </body>
 </html>
