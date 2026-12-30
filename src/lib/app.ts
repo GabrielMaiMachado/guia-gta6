@@ -51,6 +51,7 @@ function cartao(i: TItem) {
   const tags = [
     i.perdivel ? '<b class="tag perde">Perdível</b>' : '',
     p ? `<b class="tag">${alvo}</b>${p.peso ? `<b class="tag">vale ${num(p.peso)}%</b>` : ''}` : '',
+    i.trofeu === 'sim' && i.categoria !== 'trofeus' ? '<b class="tag">Troféu</b>' : '',
     i.trofeu === 'divergente' ? '<b class="tag alerta">Pode afetar troféu</b>' : '',
     i.soUltimate ? '<b class="tag">Só Ultimate Edition</b>' : '',
     CONF[i.confianca] ? `<b class="tag duvida">${CONF[i.confianca]}</b>` : '',

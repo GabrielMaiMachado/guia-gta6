@@ -14,13 +14,13 @@ Atualizado em 30/12/2026. Sem spoilers: nomes sensíveis nunca entram aqui nem n
 
 ## Falta, nesta ordem
 - [x] Antes de avançar: capítulos 2 a 5
-- [ ] Troféus (55) e cheats
-- [ ] Colecionáveis por região, com link para mapa interativo
-- [ ] Armas únicas e roupas
-- [ ] Veículos raros, grátis e escondidos
-- [ ] Dinheiro, cofres, tesouros e roubos
-- [ ] Atividades, missões secundárias, imóveis, garagens e lojas
-- [ ] Easter eggs
+- [x] Troféus (55) e cheats (61)
+- [x] Colecionáveis por região, com link para mapa interativo
+- [x] Armas únicas e roupas
+- [x] Veículos raros, grátis e escondidos
+- [x] Dinheiro, cofres, tesouros e roubos
+- [x] Atividades, missões secundárias, imóveis, garagens e lojas
+- [x] Easter eggs
 - [ ] `CLAUDE.md` com as regras
 - [ ] Comando `/atualizar`, criado e testado
 - [ ] Revisão final de spoilers
