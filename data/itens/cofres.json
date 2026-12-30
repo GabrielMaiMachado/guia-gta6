@@ -18,6 +18,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -58,6 +59,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 3.710, segundo o GTA Playbook",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -108,6 +112,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -158,6 +165,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -208,6 +218,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -256,6 +269,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -306,6 +322,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -354,6 +373,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -402,6 +424,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -450,6 +475,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -500,6 +528,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -550,6 +581,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -600,6 +634,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -650,6 +687,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 18.359, segundo o GTA Playbook",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -698,6 +738,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola Kalinga .50",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -746,6 +789,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -794,6 +840,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -842,6 +891,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -892,6 +944,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e relógio",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Suba primeiro: o hotel muda com a neblina.",
@@ -944,6 +999,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carta Quinton Allen (Silver)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -988,6 +1046,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 9.000",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1034,6 +1095,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 217 e carta Laki Maivia (Bronze)",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1082,6 +1146,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Relógio Ark Royal e dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1126,6 +1193,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1170,6 +1240,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 10.000 e Crabshack VF5",
+    "premios": [
+      "dinheiro",
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1218,6 +1292,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 150",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1262,6 +1339,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1306,6 +1386,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 1.500 a 2.600, H&L .38 e uma carta",
+    "premios": [
+      "dinheiro",
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1345,6 +1429,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carta Vanessa (Gold)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1391,6 +1478,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 1.094 e carta Maleek Rivers (Gold)",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1427,6 +1517,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1463,6 +1556,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 552 e carta Quinton Allen (Gold)",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1513,6 +1609,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 2.000 e carta Leroy Rook (Bronze)",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1549,6 +1648,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Um diário",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1593,6 +1695,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Faca Tallaloko e US$ 67.200",
+    "premios": [
+      "dinheiro",
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1637,6 +1743,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Não informada",
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1676,6 +1783,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Acesso ao esconderijo",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1714,6 +1824,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias dos trabalhos",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1751,6 +1864,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Compra itens roubados",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1786,6 +1902,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Compra itens roubados",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1821,6 +1940,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Compra itens roubados",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1856,6 +1978,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Compra itens roubados",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1891,6 +2016,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Compra itens roubados",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1926,6 +2054,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Compra itens roubados",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

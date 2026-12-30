@@ -17,6 +17,9 @@
     },
     "depois": null,
     "recompensa": "Dinheiro (valor não informado pelas fontes)",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -59,6 +62,9 @@
     },
     "depois": null,
     "recompensa": "3 charutos Macizo",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -108,6 +114,9 @@
     },
     "depois": null,
     "recompensa": "US$ 10.000, pagos bem mais tarde",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -148,6 +157,9 @@
     },
     "depois": null,
     "recompensa": "Melhora a relação com a Lucia (de graça)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -200,6 +212,9 @@
     },
     "depois": null,
     "recompensa": "Melhora a relação com a Lucia",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -246,6 +261,9 @@
     },
     "depois": null,
     "recompensa": "Melhora a relação com a Lucia",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -292,6 +310,9 @@
     },
     "depois": null,
     "recompensa": "Melhora a relação com a Lucia",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -338,6 +359,9 @@
     },
     "depois": null,
     "recompensa": "Melhora a relação com a Lucia",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -384,6 +408,9 @@
     },
     "depois": null,
     "recompensa": "Melhora a relação com a Lucia. Dois guias dizem que também ajuda mais adiante.",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -441,6 +468,9 @@
     },
     "depois": null,
     "recompensa": "US$ 3.400 com o Donnie; US$ 2.720 com o Brian",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -490,6 +520,9 @@
     },
     "depois": "O Brian continua comprando até o fim do capítulo 1, por menos.",
     "recompensa": "Preço melhor pelas drogas",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -538,6 +571,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -572,6 +606,9 @@
     },
     "depois": null,
     "recompensa": "Óculos de sol para a Lucia",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -622,6 +659,9 @@
     },
     "depois": null,
     "recompensa": "Melhora a relação com a Lucia; não paga dinheiro",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -669,6 +709,9 @@
     },
     "depois": null,
     "recompensa": "Camiseta e boné do Rusty Anchor",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -726,6 +769,9 @@
     },
     "depois": null,
     "recompensa": "Variante única de revólver",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Nenhuma fonte encontrou outro jeito de conseguir esta arma.",
@@ -776,6 +822,9 @@
     },
     "depois": null,
     "recompensa": "Óculos aviador",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -825,6 +874,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Faça este por último, depois de marcar o resto da lista.",
@@ -868,6 +918,9 @@
     },
     "depois": null,
     "recompensa": "Uma meditação. Um guia cita também aumento de Foco.",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "divergente",
     "alerta": "Pode travar o troféu Positive Mental Attitude, segundo parte dos guias. Faça por garantia.",
@@ -922,6 +975,9 @@
     },
     "depois": null,
     "recompensa": "Pequeno aumento de Foco (3%, segundo o GTA Playbook)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -972,6 +1028,9 @@
     },
     "depois": null,
     "recompensa": "Uso do Penumbra da Shirley (fontes divergem)",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1020,6 +1079,9 @@
     },
     "depois": null,
     "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": "Segundo o Game-Checklists, só existe nesta casa.",
@@ -1065,6 +1127,9 @@
     },
     "depois": null,
     "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": "Segundo o Game-Checklists, só existe nesta casa.",
@@ -1109,6 +1174,9 @@
     },
     "depois": "Há outra cópia em outro lugar.",
     "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1151,6 +1219,9 @@
     },
     "depois": "Há cópias em uma loja de conveniência e em um posto de gasolina.",
     "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1191,6 +1262,9 @@
     },
     "depois": "Há outra cópia em outro lugar.",
     "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1231,6 +1305,9 @@
     },
     "depois": null,
     "recompensa": "US$ 1.200",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1276,6 +1353,9 @@
     },
     "depois": null,
     "recompensa": "Cerca de US$ 1.300 a US$ 2.000",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1316,6 +1396,9 @@
     },
     "depois": null,
     "recompensa": "Roupas e um item decorativo",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1361,6 +1444,9 @@
     },
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1400,6 +1486,9 @@
     },
     "depois": null,
     "recompensa": "É o único dinheiro que passa para o próximo capítulo",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1446,6 +1535,9 @@
     },
     "depois": null,
     "recompensa": "Armas e tatuagens mantidas",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1486,6 +1578,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1529,6 +1622,9 @@
     },
     "depois": null,
     "recompensa": "Uso dos três veículos só neste capítulo",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1574,6 +1670,9 @@
     },
     "depois": null,
     "recompensa": "Jaqueta para a Lucia",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1626,6 +1725,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

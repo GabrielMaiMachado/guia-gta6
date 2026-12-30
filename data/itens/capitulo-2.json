@@ -17,6 +17,9 @@
     },
     "depois": null,
     "recompensa": "Uma cena opcional, sem item",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -59,6 +62,9 @@
     },
     "depois": null,
     "recompensa": "Quita a conta do quarto (US$ 900)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -107,6 +113,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -142,6 +149,9 @@
     },
     "depois": null,
     "recompensa": "Dinheiro (valor não informado)",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -177,6 +187,9 @@
     },
     "depois": null,
     "recompensa": "Contam como tarefas opcionais",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": "Os 100% pedem 100 tarefas opcionais. Perder poucas não trava, mas reduz a folga.",
@@ -218,6 +231,9 @@
     },
     "depois": null,
     "recompensa": "Conta na linha de missões do Kyle",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "divergente",
     "alerta": "Uma falha aqui pode impedir missões seguintes do Kyle e afetar o troféu Strangers & Freaks.",
@@ -263,6 +279,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Relatos de bug: começar isto no capítulo 3 pode travar o jogo.",
@@ -307,6 +324,9 @@
     },
     "depois": "O clube reabre mais tarde.",
     "recompensa": "Pode contar entre os oponentes de sinuca",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": null,
@@ -348,6 +368,9 @@
     },
     "depois": "Dois guias dizem que as cópias das casas reaparecem em outros lugares.",
     "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": null,
@@ -392,6 +415,9 @@
     },
     "depois": "Dois guias dizem que as cópias das casas reaparecem em outros lugares.",
     "recompensa": "Conta na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": null,
@@ -436,6 +462,9 @@
     },
     "depois": null,
     "recompensa": "Carta colecionável",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -481,6 +510,9 @@
     },
     "depois": "Também fica no banco do campo de beisebol a oeste de Ambrosia (só no FinalBoss).",
     "recompensa": "Carta colecionável",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -523,6 +555,9 @@
     },
     "depois": "Game-Checklists diz que não é perdível.",
     "recompensa": "Carta colecionável",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -564,6 +599,9 @@
     },
     "depois": null,
     "recompensa": "'67 Dominator Buggy (segundo o Output Lag)",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -605,6 +643,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -646,6 +685,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Faça este por último, depois de marcar o resto da lista.",
@@ -688,6 +728,9 @@
     },
     "depois": null,
     "recompensa": "Uma escopeta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

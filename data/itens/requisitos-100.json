@@ -14,6 +14,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -66,6 +67,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "Algumas tarefas têm ampulheta e somem quando a história avança. Confira o Início antes de mudar de capítulo.",
@@ -114,6 +116,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidas todas. Não sobra nenhuma.",
@@ -160,6 +163,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Notas marcadas, para vender depois",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidos todos.",
@@ -200,6 +206,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Notas marcadas, para vender depois",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidos todos.",
@@ -240,6 +249,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "Só sobra um: são 34 de 35.",
@@ -288,6 +298,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -336,6 +347,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro das vendas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -382,6 +396,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro das vendas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -426,6 +443,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro das vendas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -470,6 +490,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Até US$ 205.000 cada (só no GTA Playbook)",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidas todas.",
@@ -518,6 +541,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro das vendas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -566,6 +592,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -610,6 +637,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -664,6 +692,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -714,6 +743,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidas todas.",
@@ -762,6 +792,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "Só sobram quatro. Leia as da casa inicial antes de sair do capítulo 1.",
@@ -796,6 +827,9 @@
     "comoChegar": [
       "Medite com o Jason e com a Lucia: cada ponto conta uma vez para cada um."
     ],
+    "levar": [
+      "Jogar com o Jason e com a Lucia"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -806,6 +840,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -856,6 +891,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -908,6 +944,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Duas rádios secretas (só no KeenGamer)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -958,6 +997,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1006,6 +1046,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1054,6 +1095,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1092,6 +1134,9 @@
     "comoChegar": [
       "Há dois locais: Griffin Shooting Range e Rodgers Ranch. Em cada um, compre o passe de US$ 5."
     ],
+    "levar": [
+      "US$ 5 para o passe"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -1102,6 +1147,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidos todos.",
@@ -1150,6 +1196,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1202,6 +1249,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1250,6 +1298,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1302,6 +1351,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1350,6 +1400,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidas todas.",
@@ -1398,6 +1449,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1450,6 +1502,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1488,12 +1541,16 @@
     "comoChegar": [
       "Conclua os 15 conjuntos de alvos de caça. Só com o Jason."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "São exigidos todos.",
@@ -1536,6 +1593,9 @@
     "comoChegar": [
       "Escaneie com o WAiNK. Barcos e aeronaves contam, e você não precisa ter o veículo. Versões especiais (Standout) não contam."
     ],
+    "levar": [
+      "Aplicativo WAiNK, no celular do jogo"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -1546,6 +1606,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1594,6 +1655,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1632,6 +1694,9 @@
     "comoChegar": [
       "Estude com o binóculo; não precisa caçar. Cada raça de cachorro e gato conta em separado."
     ],
+    "levar": [
+      "Binóculo"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -1642,6 +1707,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,

@@ -13,7 +13,7 @@ let ultima: { c: L.LatLng; z: number } | null = null;
 
 interface Opcoes {
   itens: () => TItem[]; lugares: (z: number) => TLugar[]; nomes: () => TNome[]; meus: () => [string, MeuPino][];
-  abrir: (l: TItem[]) => void; lugar: (l: TLugar) => void; meu: (id: string) => void; segurar: (p: [number, number]) => void; vazio: () => void;
+  abrir: (l: TItem[]) => void; lugar: (l: TLugar) => void; meu: (id: string) => void; segurar: (p: [number, number]) => void; moveu: (caixa: number[]) => void; larga: boolean; vazio: () => void;
 }
 export function criar(el: HTMLElement, op: Opcoes) {
   const m = L.map(el, { crs, minZoom: 0, maxZoom: 7, zoomSnap: .5, zoomControl: false, attributionControl: false, maxBoundsViscosity: .8, maxBounds: L.latLngBounds([-10500, -11800], [11800, 5200]) });
@@ -60,19 +60,20 @@ export function criar(el: HTMLElement, op: Opcoes) {
     paradas.forEach((i, k) => L.marker(ll(ponto(i)!.p), { title: `Parada ${k + 1}`, alt: `Parada ${k + 1}`, zIndexOffset: 500, icon: L.divIcon({ className: 'ponto-item', iconSize: [38, 38], html: `<span class="pino solto parada"><b>${k + 1}</b></span>` }) }).on('click', () => op.abrir([i])).addTo(camada));
     for (const [id, q] of op.meus()) L.marker(ll(q.p), { title: q.texto || 'Meu marcador', alt: q.texto || 'Meu marcador', zIndexOffset: 400, icon: L.divIcon({ className: 'ponto-meu', iconSize: [34, 42], iconAnchor: [17, 40], html: `<span class="bandeira">${icone('bandeira')}</span>` }) }).on('click', () => op.meu(id)).addTo(camada);
   }
-  const redesenhar = () => { pinos(); nomes(); };
+  const redesenhar = () => { pinos(); nomes(); const b = m.getBounds(); op.moveu([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]); };
   m.on('moveend', () => { ultima = { c: m.getCenter(), z: m.getZoom() }; redesenhar(); });
   m.on('contextmenu', e => op.segurar([Math.round(e.latlng.lng), Math.round(e.latlng.lat)]));
   m.on('click', () => op.vazio());
-  const tudo = () => { m.fitBounds(L.latLngBounds([-7800, -8900], [9800, 2300]), { paddingTopLeft: [0, 90] }); };
+  const tudo = () => { m.fitBounds(L.latLngBounds([-7800, -8900], [9800, 2300]), { paddingTopLeft: [0, op.larga ? 0 : 90] }); };
   if (ultima) m.setView(ultima.c, ultima.z); else tudo();
   redesenhar();
   return {
     pinos, redesenhar, tudo, fim: () => { m.remove(); },
+    centro: () => { const c = m.getCenter(); return [Math.round(c.lng), Math.round(c.lat)] as [number, number]; },
     zoom: (d: number) => { m.setZoom(m.getZoom() + d); },
     // Deixa o ponto no terco de cima, porque a previa cobre a parte de baixo.
-    ir: (p: readonly number[], z: number) => { const q = m.project(ll(p), z).add([0, m.getSize().y * .14]); m.setView(m.unproject(q, z), z, { animate: false }); },
-    caixa: (l: (readonly number[])[]) => { m.fitBounds(L.latLngBounds(l.map(ll)).pad(.12), { paddingTopLeft: [10, 110], paddingBottomRight: [10, Math.round(m.getSize().y * .36)], maxZoom: 5, animate: false }); },
+    ir: (p: readonly number[], z: number) => { const q = m.project(ll(p), z).add([0, op.larga ? 0 : m.getSize().y * .14]); m.setView(m.unproject(q, z), z, { animate: false }); },
+    caixa: (l: (readonly number[])[]) => { m.fitBounds(L.latLngBounds(l.map(ll)).pad(.12), { paddingTopLeft: [10, op.larga ? 10 : 110], paddingBottomRight: [10, op.larga ? 10 : Math.round(m.getSize().y * .36)], maxZoom: 5, animate: false }); },
     marcar: (p: readonly number[] | null) => { cSel.clearLayers(); if (p) L.marker(ll(p), { interactive: false, keyboard: false, zIndexOffset: -2000, icon: L.divIcon({ className: '', iconSize: [58, 58], html: '<span class="alvo"></span>' }) }).addTo(cSel); },
     rota: (de: readonly number[] | null, l: TItem[]) => {
       paradas = l; cRota.clearLayers();

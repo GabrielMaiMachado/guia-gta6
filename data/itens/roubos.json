@@ -19,6 +19,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -50,6 +51,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 135.000 a 205.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -85,6 +89,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 135.000 a 205.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -120,6 +127,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 100.000 a 150.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -155,6 +165,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 100.000 a 150.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -190,6 +203,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 95.000 a 140.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -225,6 +241,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 75.000 a 135.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -260,6 +279,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 75.000 a 135.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -295,6 +317,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 65.000 a 110.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -330,6 +355,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -365,6 +393,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -400,6 +431,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 10.000 a 30.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -435,6 +469,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -470,6 +507,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -505,6 +545,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 10.000 a 30.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -540,6 +583,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 15.000 a 45.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -575,6 +621,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -610,6 +659,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -645,6 +697,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -680,6 +735,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 20.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -715,6 +773,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 15.000 a 45.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -750,6 +811,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 15.000 a 45.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -784,6 +848,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -818,6 +885,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 15.000 a 25.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -852,6 +922,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -886,6 +959,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -920,6 +996,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -954,6 +1033,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -988,6 +1070,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 5.000 a 15.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1022,6 +1107,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 2.000 a 10.000 em notas marcadas",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1061,6 +1149,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1099,6 +1190,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1139,6 +1233,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1177,6 +1274,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1217,6 +1317,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1255,6 +1358,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1295,6 +1401,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1335,6 +1444,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1374,6 +1486,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1413,6 +1528,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1451,6 +1569,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1490,6 +1611,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1529,6 +1653,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1569,6 +1696,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1607,6 +1737,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1645,6 +1778,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1684,6 +1820,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1723,6 +1862,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1762,6 +1904,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1803,6 +1948,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1842,6 +1990,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1881,6 +2032,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1916,6 +2070,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1955,6 +2112,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1996,6 +2156,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2037,6 +2200,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2077,6 +2243,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2111,6 +2280,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2149,6 +2321,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2187,6 +2362,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2222,6 +2400,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2261,6 +2442,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2300,6 +2484,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2339,6 +2526,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2378,6 +2568,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2416,6 +2609,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2450,6 +2646,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2484,6 +2683,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2522,6 +2724,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens de valor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2557,6 +2762,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2592,6 +2800,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2626,6 +2837,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2657,6 +2871,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2687,6 +2904,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2717,6 +2937,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2747,6 +2970,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2777,6 +3003,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2807,6 +3036,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2837,6 +3069,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2867,6 +3102,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2897,6 +3135,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2927,6 +3168,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2958,6 +3202,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2993,6 +3240,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3028,6 +3278,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3063,6 +3316,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3098,6 +3354,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3133,6 +3392,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3168,6 +3430,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3202,6 +3467,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3232,6 +3500,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3263,6 +3534,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3298,6 +3572,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3333,6 +3610,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3368,6 +3648,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3403,6 +3686,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3438,6 +3724,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3473,6 +3762,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3508,6 +3800,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3543,6 +3838,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3578,6 +3876,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Joias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3612,6 +3913,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3642,6 +3946,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -3672,6 +3979,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e itens",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,

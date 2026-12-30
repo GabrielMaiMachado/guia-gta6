@@ -10,15 +10,7 @@ No fim de cada etapa: `npx tsc --noEmit`, `npm run build`, `npm run teste`; test
   - [x] Ok do dono e publicação em 30/12.
 - [x] **2. Fechar brechas de spoiler.** 325 dos 329 itens sem capítulo agora têm, com a fonte em `capituloBase`. Faltam 4, escondidos atrás de "Mostrar itens sem capítulo confirmado". Capítulo 6 = só depois da história. O validador reprova contradições entre `desde` e `capitulo`.
   - Quando as fontes divergem sobre a abertura (gangues Kolt, Guardia e parte da San4San; Farm Fix), vale o capítulo mais tarde.
-- [ ] **3. Achar mais rápido.**
-  - [ ] Início com busca grande e atalhos: Antes de avançar (em página própria), Dá recompensa, Easter eggs, Carros, Armas, Colecionáveis, Dinheiro, Mapa.
-  - [ ] Cartão mostra o que é, onde fica e o que se ganha (ou diz que não há recompensa conhecida). Aberto: passos numerados, o que levar, desde, até, foto com licença, mapa e fontes.
-  - [ ] Filtros: tipo de recompensa (dinheiro, carro, arma, roupa, troféu, outros), categoria, região, capítulo, perdível, conta para 100%.
-  - [ ] Busca em português e inglês, sem acento, com pequenos erros, sem revelar nome borrado.
-  - [ ] "O que tem perto daqui" no mapa e "Outros itens perto" no item.
-  - [ ] Link direto por item; se for de capítulo não alcançado, só um aviso neutro.
-  - [ ] PC: lista e detalhes lado a lado, mapa com painel lateral.
-  - [ ] Aviso "Guia salvo" sem cobrir o conteúdo.
+- [x] **3. Achar tudo mais rápido.** Início com busca e atalhos; "Antes de avançar" em `#/avancar`; cartão com o que é, onde fica e recompensa; link direto `#/item/<id>` com aviso neutro para o que está escondido; filtro de recompensa (campo `premios`) e "Precisa de" (campo `levar`); busca PT/EN com erros de digitação (`src/lib/busca.ts`); "perto" no item e no mapa; duas colunas no PC; recado não cobre o conteúdo.
 - [ ] **4. Ferramentas.** Rotas de coleta por região e capítulo, em ordem, com a recompensa de cada parada, perdíveis primeiro, avisando que a linha é a ordem e não o caminho. Dinheiro por capítulo, com valores das fontes. Cheats: um cartão por código, busca, botões grandes em sequência, seletor PS5/Xbox, mantendo o aviso de troféus e salvamento.
   - [ ] PARADA: mostrar ao dono e esperar o ok. Depois publicar e fazer 5 e 6.
 - [ ] **5. Coleções uma a uma.** Páginas por região ou conjunto, peça a peça: flamingos e cartas primeiro, depois WAiNK, relógios, revistas e acrobacias. Local só com fonte; sem local, "local ainda não confirmado" e link de mapa externo. Não copiar bases; a da gtadb.org não traz essas coleções. Listas leves no celular.

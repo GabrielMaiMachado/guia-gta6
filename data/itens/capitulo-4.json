@@ -9,6 +9,9 @@
       "Só com a Lucia. O nome no mapa é [[um pedido de carona|This Is a Free Call From…]].",
       "Leve a pessoa de Hamlet até Southside."
     ],
+    "levar": [
+      "Jogar com a Lucia"
+    ],
     "desde": null,
     "capitulo": 4,
     "perdivel": true,
@@ -18,6 +21,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": "Não troque de personagem nem comece outra missão quando o telefone tocar.",
@@ -66,6 +70,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -104,6 +109,10 @@
     },
     "depois": null,
     "recompensa": "US$ 20.000 ou um '80 Impaler (só no GTA Playbook)",
+    "premios": [
+      "dinheiro",
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -156,6 +165,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -189,6 +199,9 @@
     },
     "depois": null,
     "recompensa": "Pistola K17 única",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -213,6 +226,9 @@
     "comoChegar": [
       "Com o Jason, pegue do chão, perto da traseira do caminhão batido."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 4,
     "perdivel": true,
@@ -222,6 +238,9 @@
     },
     "depois": "GTA Playbook diz que há uma segunda chance no mesmo trecho, atrás do caminhão.",
     "recompensa": "Metralhadora única",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -263,6 +282,9 @@
     },
     "depois": null,
     "recompensa": "KD's SFB 1000",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -297,6 +319,9 @@
     },
     "depois": null,
     "recompensa": "Shitzu Typhoon Squalo",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -336,6 +361,7 @@
     },
     "depois": "A exploração livre volta mais tarde.",
     "recompensa": null,
+    "premios": [],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": null,
@@ -384,6 +410,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Faça este por último, depois de marcar o resto da lista.",

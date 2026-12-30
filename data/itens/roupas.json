@@ -14,6 +14,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -49,6 +52,10 @@
     "comoChegar": [
       "É o prêmio do [[segredo da torre de rádio|portal da Vice City de 2002]]. Só com o Jason, entre 19h e 6h."
     ],
+    "levar": [
+      "Jogar com o Jason",
+      "Ir entre 19h e 6h"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -59,6 +66,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Camisa que homenageia um jogo antigo da série",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -104,6 +114,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Um boné para o Jason e um para a Lucia",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -151,6 +164,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Máscara grátis",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -194,6 +210,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Chapéu de cowboy",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -239,6 +258,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Roupa de mergulho",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -278,6 +300,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -313,6 +338,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -338,6 +366,9 @@
     "comoChegar": [
       "Cabana de caçadores, sobre uma gaiola. Vá de barco."
     ],
+    "levar": [
+      "Barco"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -348,6 +379,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -373,6 +407,9 @@
     "comoChegar": [
       "No alto da ponte, em uma bolsa laranja sobre a viga. Suba pelas escadas do lado sul, com o Jason."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -383,6 +420,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -418,6 +458,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -453,6 +496,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -488,6 +534,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -523,6 +572,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -548,6 +600,9 @@
     "comoChegar": [
       "Em uma mesa da festa na água. Vá de barco."
     ],
+    "levar": [
+      "Barco"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -558,6 +613,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

@@ -54,6 +54,8 @@ if (!erros.length) {
     if (i.confianca === 'divergente' && !i.divergencias.length) erro(i.id, 'divergente sem explicar');
     if (i.progresso?.total && i.progresso.meta > i.progresso.total) erro(i.id, 'meta maior que o total');
     if (i.verificadoEm > hoje) erro(i.id, 'data no futuro');
+    if (!i.recompensa && i.premios.some(p => !['arma', 'carro', 'roupa', 'trofeu'].includes(p))) erro(i.id, 'premios sem recompensa escrita');
+    if (new Set(i.premios).size !== i.premios.length) erro(i.id, 'premios repetidos');
     // Capitulo: o que o texto diz e o que esconde o item precisam concordar.
     if (i.capituloBase) citar(i.id, [i.capituloBase]);
     const citados = [...(i.desde ?? '').matchAll(/cap[ií]tulo (\d)/gi)].map(m => Number(m[1])), depois = /(terminar |fim d|depois d)a hist[oó]ria/i.test(i.desde ?? '');

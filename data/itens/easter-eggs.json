@@ -14,6 +14,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu The Truth Is Out There",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -64,6 +67,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Vida, fôlego e Foco máximos permanentes",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -103,6 +109,10 @@
       "Passe pelas 12 subestações, sem viagem rápida. A pista é LIFEISPASSINGMEBY.",
       "Vá ao Reactor 2 entre 19h e 6h."
     ],
+    "levar": [
+      "Jogar com o Jason",
+      "Ir entre 19h e 6h"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -113,6 +123,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Camisa florida e moto",
+    "premios": [
+      "carro",
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -158,6 +172,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Bonés vermelho e verde",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -201,6 +218,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Little Friend W-10 e dinheiro",
+    "premios": [
+      "dinheiro",
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -242,6 +263,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Hellspawn Comshot 12 e vida máxima",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Pegue a escopeta na hora: depois, some.",
@@ -283,6 +307,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carteira com cerca de US$ 1.200",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -322,6 +349,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Maibatsu Penumbra FF",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -369,6 +399,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Faca Tallaloko e US$ 67.200",
+    "premios": [
+      "dinheiro",
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -412,6 +446,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Crabshack VF5 e dinheiro",
+    "premios": [
+      "dinheiro",
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -459,6 +497,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro, relógio ou carta",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -504,6 +545,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Tatuagem Zombie Deer",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -543,6 +587,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Só um bilhete de brincadeira",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -582,6 +629,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Venda na casa de penhor",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -613,6 +663,10 @@
     "comoChegar": [
       "Com um personagem só, entre 19h e 6h, puxe a alavanca."
     ],
+    "levar": [
+      "Ir sozinho, sem o parceiro",
+      "Ir entre 19h e 6h"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -623,6 +677,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Moto Malibu Zombie Bobber",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -658,6 +715,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -703,6 +761,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -742,6 +801,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -781,6 +841,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -816,6 +877,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -845,6 +907,9 @@
     "comoChegar": [
       "Elevador dos fundos, porta azul com adesivo vermelho. Beba do copo."
     ],
+    "levar": [
+      "Paraquedas"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -855,6 +920,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Tenha paraquedas.",
@@ -894,6 +960,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -933,6 +1000,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -972,6 +1040,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1007,6 +1076,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1049,6 +1119,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1088,6 +1159,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro temático",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1123,6 +1197,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro temático",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1153,6 +1230,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

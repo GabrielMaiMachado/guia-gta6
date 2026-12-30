@@ -8,6 +8,7 @@ const confianca = z.enum(['confirmado', 'nao-confirmado', 'divergente']);
 
 export const REGIOES = ['Vice City e arredores', 'Leonida Keys', 'Port Gellhorn e Kelly County', 'Ambrosia', 'Monte Kalaga e Lummox County', 'Grassrivers', 'Leonard County', 'Leonida inteira', 'Não informada'] as const;
 const Regiao = z.enum(REGIOES);
+export const PREMIOS = ['dinheiro', 'carro', 'arma', 'roupa', 'trofeu', 'outros'] as const;
 
 export const Item = z.strictObject({
   id, nome: texto, nomeNoJogo: texto.optional(), categoria: id, regiao: Regiao, local: texto.optional(),
@@ -15,7 +16,8 @@ export const Item = z.strictObject({
   // 1 a 5; 6 = so depois de terminar a historia; null = capitulo nao confirmado (o site esconde). capituloBase: de onde veio o capitulo.
   capitulo: z.number().int().min(1).max(6).nullable(), capituloBase: citacao.optional(),
   perdivel: z.boolean(), prazo: z.strictObject({ marco: id, texto }).nullable(), depois: texto.nullable(),
-  recompensa: texto.nullable(), contaPara100: triplo, trofeu: triplo, alerta: texto.nullable(),
+  // premios: tipos de recompensa, para o filtro. levar: o que o item exige, segundo as fontes.
+  recompensa: texto.nullable(), premios: z.array(z.enum(PREMIOS)), levar: z.array(texto).min(1).optional(), contaPara100: triplo, trofeu: triplo, alerta: texto.nullable(),
   // Totais do jogo: meta = quantos os 100% pedem; total = quantos existem. Nao e progresso do jogador.
   progresso: z.strictObject({ meta: z.number().positive(), total: z.number().positive().nullable(), peso: z.number().positive().nullable(), unidade: z.string() }).nullable(),
   soUltimate: z.boolean(), spoiler: z.number().int().min(0).max(2),

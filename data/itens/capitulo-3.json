@@ -7,6 +7,9 @@
     "comoChegar": [
       "É a terceira missão do Yago, com o Jason. Largue o resto quando ela surgir no mapa."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": "Alguns dias depois de Bumper to Bumper",
     "capitulo": 3,
     "perdivel": true,
@@ -16,6 +19,9 @@
     },
     "depois": null,
     "recompensa": "Até US$ 3.800",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "divergente",
     "alerta": "Pode encerrar a linha do Yago e atrapalhar o troféu Strangers & Freaks. É a missão secundária mais arriscada do jogo.",
@@ -67,6 +73,9 @@
     },
     "depois": "GTA Playbook diz que depois ela fica perto da piscina do jacaré.",
     "recompensa": "Pistola única",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -111,6 +120,9 @@
     },
     "depois": null,
     "recompensa": "US$ 3.500",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -151,6 +163,9 @@
     },
     "depois": null,
     "recompensa": "Pfister Growler rosa",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -198,6 +213,9 @@
     },
     "depois": null,
     "recompensa": "Grotti Cheetah grátis",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -242,6 +260,9 @@
     },
     "depois": null,
     "recompensa": "Relógio Crowex-Octaine e um '32 Hustler",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -285,6 +306,10 @@
     },
     "depois": null,
     "recompensa": "Pistola Kalinga .50 e US$ 1.500",
+    "premios": [
+      "dinheiro",
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -324,6 +349,9 @@
     },
     "depois": "Dois guias dizem que as cópias das casas reaparecem em outros lugares.",
     "recompensa": "Contam na lista de revistas, livros e quadrinhos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": null,
@@ -362,6 +390,10 @@
     },
     "depois": null,
     "recompensa": "Carros para vender ou guardar",
+    "premios": [
+      "dinheiro",
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -395,6 +427,9 @@
     },
     "depois": null,
     "recompensa": "Contam como tarefas opcionais",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "divergente",
     "alerta": null,
@@ -434,6 +469,7 @@
     },
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Faça este por último, depois de marcar o resto da lista.",

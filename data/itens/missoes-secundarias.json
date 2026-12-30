@@ -18,6 +18,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": "Moses, Tyrone, Yasmani, Andy, Billy, Eddie e Cal não contam.",
@@ -54,6 +55,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 1.000 e até US$ 10.000 no fim",
+    "premios": [
+      "dinheiro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -93,6 +98,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 400, US$ 1.000 e US$ 5.000",
+    "premios": [
+      "dinheiro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": "Uma falha pode bloquear a continuação.",
@@ -130,6 +139,11 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Óculos e armas do esconderijo",
+    "premios": [
+      "arma",
+      "roupa",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -167,6 +181,11 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Até US$ 3.800 e um carro",
+    "premios": [
+      "dinheiro",
+      "carro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": "Race Against Yago é o ponto de maior risco do troféu.",
@@ -204,6 +223,11 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Uma caminhonete e cerca de US$ 25.000 na venda de DacityCoin",
+    "premios": [
+      "dinheiro",
+      "carro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -242,6 +266,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 12.000 e quatro de US$ 20.000",
+    "premios": [
+      "dinheiro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -284,6 +312,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 10.000",
+    "premios": [
+      "dinheiro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -326,6 +358,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fôlego máximo permanente",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "divergente",
     "trofeu": "divergente",
     "alerta": null,
@@ -362,12 +397,19 @@
     "comoChegar": [
       "São cinco missões, só com a Lucia."
     ],
+    "levar": [
+      "Jogar com a Lucia"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Até US$ 10.000 e o troféu Road to Rehabilitation",
+    "premios": [
+      "dinheiro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -405,6 +447,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu The Lone Rider",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -436,12 +481,19 @@
     "comoChegar": [
       "Só com o Jason. Termina em Spin On This."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 10.000 e o troféu Spin On This!",
+    "premios": [
+      "dinheiro",
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -473,12 +525,18 @@
     "comoChegar": [
       "Só com o Jason. Veja Caça em Atividades."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu Fair Game",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -510,12 +568,18 @@
     "comoChegar": [
       "Mergulhos e detector de metais. Pausa no fim do capítulo 1 e volta depois."
     ],
+    "levar": [
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu This Was No Boat Accident",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -553,6 +617,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Garagem grátis e o troféu Supply & Demand",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "divergente",
     "trofeu": "sim",
     "alerta": null,
@@ -590,6 +657,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e acesso às joalherias",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": null,
@@ -627,6 +697,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro e registro de veículos",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "divergente",
     "trofeu": "nao",
     "alerta": null,

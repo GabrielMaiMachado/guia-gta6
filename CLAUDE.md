@@ -33,6 +33,7 @@ Trabalhe só nesta pasta. O repositório é público: nada pessoal, senha ou tok
 - **`id` nunca muda**: é a chave do mapa, das fotos e dos links. Se for inevitável, registre em `data/ids-antigos.json` (`antigo: novo`).
 - `perdivel` exige `prazo` com um marco de `data/marcos.json` do mesmo capítulo.
 - Remover mais de 5% dos itens exige aprovação separada do dono.
+- `premios`: tipos de recompensa para o filtro (dinheiro, carro, arma, roupa, trofeu, outros). `levar`: o que o item exige, só se a fonte disser.
 - Mudou a cobertura de uma categoria? Atualize `status` e `obs` em `data/categorias.json`.
 
 ## Mapa e imagens

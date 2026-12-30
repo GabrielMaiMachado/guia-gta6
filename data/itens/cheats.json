@@ -19,6 +19,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Desligar o cheat não basta.",
@@ -69,6 +70,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -116,6 +118,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro, Foco, colete, paraquedas e outros",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
@@ -164,6 +169,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Munição, explosivos e força",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
@@ -222,6 +230,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "21 veículos",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
@@ -262,6 +273,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Controle de hora e clima",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",
@@ -315,6 +329,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "16 filtros visuais",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Desativa troféus e saves na sessão. Use só em um save separado.",

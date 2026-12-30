@@ -23,8 +23,7 @@ const b = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 </head>
 <body>
 <main id="tela"><noscript>Este guia precisa de JavaScript ligado.</noscript></main>
-<p id="aviso" role="status" hidden></p>
-<nav aria-label="Principal">{[['inicio','Início'],['guia','Guia'],['mapa','Mapa'],['garagem','Garagem'],['ajustes','Ajustes']].map(([k,t]) => <a href={`#/${k}`}><Fragment set:html={icone(k)} />{t}</a>)}</nav>
+<nav aria-label="Principal"><p id="aviso" role="status"></p>{[['inicio','Início'],['guia','Guia'],['mapa','Mapa'],['garagem','Garagem'],['ajustes','Ajustes']].map(([k,t]) => <a href={`#/${k}`}><Fragment set:html={icone(k)} />{t}</a>)}</nav>
 <dialog id="ficha" aria-label="Detalhes"></dialog>
 <dialog id="pergunta" aria-labelledby="pergunta-t"><form method="dialog"><h2 id="pergunta-t">Em que capítulo você está?</h2>
 <p class="guia">O guia esconde o que é dos capítulos seguintes, para não estragar a história. Dá para mudar depois em Ajustes.</p>

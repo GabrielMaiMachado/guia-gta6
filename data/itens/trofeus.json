@@ -17,6 +17,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de platina",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -55,6 +58,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de ouro",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "sim",
     "trofeu": "sim",
     "alerta": null,
@@ -93,6 +99,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de prata",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": "É o troféu que exige mais cuidado: não perca Race Against Yago, no capítulo 3.",
@@ -133,6 +142,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de prata",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -161,6 +173,9 @@
     "comoChegar": [
       "Ouro em todas as provas dos dois estandes de tiro (42). Compre antes o passe de US$ 5."
     ],
+    "levar": [
+      "US$ 5 para o passe"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -171,6 +186,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de prata",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -209,6 +227,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de prata",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -237,6 +258,9 @@
     "comoChegar": [
       "Escaneie 100 locais com o WAiNK."
     ],
+    "levar": [
+      "Aplicativo WAiNK, no celular do jogo"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -247,6 +271,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de prata",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -281,6 +308,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de prata",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -319,6 +349,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -357,6 +390,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -397,6 +433,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -435,6 +474,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -465,6 +507,9 @@
     "comoChegar": [
       "Medite em todos os pontos. O último só aparece depois dos outros e pede os dois personagens."
     ],
+    "levar": [
+      "Jogar com o Jason e com a Lucia"
+    ],
     "desde": null,
     "capitulo": 2,
     "capituloBase": {
@@ -475,6 +520,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -515,6 +563,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -553,6 +604,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -591,6 +645,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -625,6 +682,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -659,6 +719,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -697,6 +760,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -731,6 +797,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -767,6 +836,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -805,6 +877,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -839,6 +914,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -877,6 +955,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -911,6 +992,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -945,6 +1029,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -980,6 +1067,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1008,12 +1098,18 @@
     "comoChegar": [
       "Termine as missões da Andy. Só com a Lucia."
     ],
+    "levar": [
+      "Jogar com a Lucia"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1049,6 +1145,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1085,6 +1184,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1119,6 +1221,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1147,12 +1252,18 @@
     "comoChegar": [
       "Termine as missões do Tyrone. Só com o Jason."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1181,12 +1292,18 @@
     "comoChegar": [
       "Cace um animal único para o Bret. Só com o Jason."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": "Depois de Coffee Break",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1226,6 +1343,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1265,6 +1385,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1300,6 +1423,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1339,6 +1465,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1368,12 +1497,18 @@
     "comoChegar": [
       "Saia dirigindo o Banshee azul pela vitrine da concessionária do sul de Vice City. Precisa do Key Cloner."
     ],
+    "levar": [
+      "Key Cloner"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1402,6 +1537,9 @@
     "comoChegar": [
       "Força no máximo com os dois personagens. Treine em dupla."
     ],
+    "levar": [
+      "Jogar com o Jason e com a Lucia"
+    ],
     "desde": null,
     "capitulo": 2,
     "capituloBase": {
@@ -1412,6 +1550,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1450,6 +1591,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1481,12 +1625,18 @@
     "comoChegar": [
       "Só com a Lucia, roube a Payday Loans de Little Cuba e fuja a pé. Usar veículo não conta."
     ],
+    "levar": [
+      "Jogar com a Lucia"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1522,6 +1672,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1560,6 +1713,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1594,6 +1750,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1628,6 +1787,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1662,6 +1824,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1696,6 +1861,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1730,6 +1898,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1764,6 +1935,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1798,6 +1972,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1832,6 +2009,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1866,6 +2046,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1900,6 +2083,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1934,6 +2120,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de bronze",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -1968,6 +2157,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu de ouro",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,

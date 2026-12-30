@@ -14,6 +14,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -46,12 +47,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 5.000.",
       "Com o BuckMe Gold, sai por US$ 4.000."
     ],
+    "levar": [
+      "US$ 5.000"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -88,12 +95,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 9.500.",
       "Com o BuckMe Gold, sai por US$ 7.600."
     ],
+    "levar": [
+      "US$ 9.500"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -130,12 +143,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 15.000.",
       "Com o BuckMe Gold, sai por US$ 12.000."
     ],
+    "levar": [
+      "US$ 15.000"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -171,12 +190,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 21.000.",
       "Com o BuckMe Gold, sai por US$ 16.800."
     ],
+    "levar": [
+      "US$ 21.000"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -213,12 +238,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 27.000.",
       "Com o BuckMe Gold, sai por US$ 21.600."
     ],
+    "levar": [
+      "US$ 27.000"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -255,12 +286,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 30.000.",
       "Com o BuckMe Gold, sai por US$ 24.000."
     ],
+    "levar": [
+      "US$ 30.000"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -297,12 +334,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 42.500.",
       "Com o BuckMe Gold, sai por US$ 34.000."
     ],
+    "levar": [
+      "US$ 42.500"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -339,12 +382,18 @@
       "Compre no aplicativo Vice City Real Estate por US$ 50.000.",
       "Com o BuckMe Gold, sai por US$ 40.000."
     ],
+    "levar": [
+      "US$ 50.000"
+    ],
     "desde": "Depois de Daily Driver",
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Uma vaga e parte do troféu Little Boxes",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "sim",
     "alerta": null,
@@ -390,6 +439,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -435,6 +487,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -474,6 +529,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -513,6 +571,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Pegue antes de fechar o capítulo 3.",
@@ -556,6 +617,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -599,6 +663,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -642,6 +709,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -681,6 +751,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, duas vagas",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -720,6 +793,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, duas vagas",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -759,6 +835,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, três vagas",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -798,6 +877,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Grátis, uma vaga",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

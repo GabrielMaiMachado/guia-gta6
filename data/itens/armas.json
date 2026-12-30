@@ -19,6 +19,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -62,6 +63,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola com silenciador",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -105,6 +109,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta curta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -151,6 +158,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -198,6 +208,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Revólver pesado",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -241,6 +254,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de caça",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -284,6 +300,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil leve",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -327,6 +346,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de precisão",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -370,6 +392,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Revólver pesado",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -411,6 +436,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta de cano serrado",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -456,6 +484,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de assalto",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -495,6 +526,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola automática",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -534,6 +568,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -577,6 +614,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de assalto",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -620,6 +660,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -657,6 +700,9 @@
     "comoChegar": [
       "No fundo do mar. Leve equipamento de mergulho."
     ],
+    "levar": [
+      "Equipamento de mergulho"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -667,6 +713,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora pesada",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -706,6 +755,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de precisão",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -749,6 +801,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola automática",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -792,6 +847,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de assalto",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -831,6 +889,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carabina especial",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -870,6 +931,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta pesada",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -909,6 +973,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora pesada",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -948,6 +1015,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Revólver",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -985,6 +1055,9 @@
     "prazo": null,
     "depois": "Volta a aparecer no capítulo 3, segundo o Game-Checklists.",
     "recompensa": "Escopeta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1024,6 +1097,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carabina",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1065,6 +1141,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carabina",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1104,6 +1183,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora pesada",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1143,6 +1225,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora compacta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1183,6 +1268,9 @@
     },
     "depois": null,
     "recompensa": "Escopeta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1226,6 +1314,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta de cano serrado",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1265,6 +1356,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta automática",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1304,6 +1398,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola compacta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1345,6 +1442,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola automática",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1384,6 +1484,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola tática",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1423,6 +1526,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil leve",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1462,6 +1568,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de precisão",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1501,6 +1610,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta de dois canos",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1540,6 +1652,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola compacta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1569,6 +1684,9 @@
     "comoChegar": [
       "Entre pela escotilha do galpão e siga o túnel. Vá sozinho."
     ],
+    "levar": [
+      "Ir sozinho, sem o parceiro"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -1579,6 +1697,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola .50",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1620,6 +1741,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola de rajada",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1662,6 +1786,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de batalha",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1703,6 +1830,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1744,6 +1874,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1783,6 +1916,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Escopeta curta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1822,6 +1958,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de assalto",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1861,6 +2000,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora compacta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1900,6 +2042,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1939,6 +2084,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1978,6 +2126,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola compacta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2017,6 +2168,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil bullpup",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2056,6 +2210,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola .50",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2103,6 +2260,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de precisão",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2144,6 +2304,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carabina",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2183,6 +2346,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora compacta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2216,12 +2382,18 @@
     "comoChegar": [
       "Contêiner amarelo Scoop. Precisa da ferramenta de corte."
     ],
+    "levar": [
+      "Ferramenta de corte (Cut-Off Tool)"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola compacta",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2257,6 +2429,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Metralhadora",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2286,12 +2461,18 @@
     "comoChegar": [
       "Vem na primeira missão do Bret, só com o Jason."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de caça",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2331,6 +2512,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de precisão",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2374,6 +2558,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil pesado",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Não saia da ilha sem a arma.",
@@ -2412,6 +2599,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de precisão",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2449,6 +2639,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de precisão",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2486,6 +2679,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de caça",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2523,6 +2719,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Submetralhadora tática",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2562,6 +2761,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carabina",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2599,6 +2801,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Revólver",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2634,6 +2839,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Pistola",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2669,6 +2877,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Duas pistolas",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2694,12 +2905,18 @@
     "comoChegar": [
       "No hangar, depois de um trabalho do Pilot Pete. Só com o Jason."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 4,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Fuzil de assalto",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2731,6 +2948,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carabina",
+    "premios": [
+      "arma"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

@@ -18,6 +18,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -57,6 +60,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -92,6 +98,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -127,6 +136,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -162,6 +174,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -193,6 +208,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -230,6 +248,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cerca de US$ 10 e um dos oponentes dos 100%",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -265,6 +286,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Um dos campos dos 100% (2 de 3)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -304,6 +328,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Um dos campos dos 100% (2 de 3)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -343,6 +370,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Um dos campos dos 100% (2 de 3)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -372,6 +402,9 @@
     "comoChegar": [
       "Compre o passe de US$ 5 com o atendente. Seis provas em três dificuldades."
     ],
+    "levar": [
+      "US$ 5 para o passe"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -382,6 +415,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Foco e cheats de munição",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -416,6 +452,9 @@
     "comoChegar": [
       "Compre o passe de US$ 5 com o atendente. Seis provas em quatro dificuldades."
     ],
+    "levar": [
+      "US$ 5 para o passe"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -426,6 +465,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Foco e cheats de munição",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -470,6 +512,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Três dos quatro jogos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -511,6 +556,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "O quarto jogo dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -551,6 +599,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -596,6 +647,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -641,6 +695,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -686,6 +743,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -731,6 +791,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -775,6 +838,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 750, US$ 1.500 e US$ 3.000 por prova",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -815,6 +881,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Até mais de US$ 3.150",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -859,6 +928,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Prêmio em dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -903,6 +975,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Até US$ 3.150",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -943,6 +1018,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Até US$ 6.000",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -983,6 +1061,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Até US$ 6.000",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1027,6 +1108,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 2.500 a 6.300",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1072,6 +1156,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dez ouros contam para os 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1107,12 +1194,20 @@
       "Só com o Jason. Um conjunto por vez.",
       "Entregue a caça em estado Pristine ou Good para receber o próximo."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 500 no início, roupa camuflada no 4º e uma caminhonete no fim",
+    "premios": [
+      "dinheiro",
+      "carro",
+      "roupa"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1148,12 +1243,19 @@
       "Vara grátis atrás da casa do Jason. São cinco desafios, só com o Jason.",
       "Pesca não rende dinheiro: você solta o peixe."
     ],
+    "levar": [
+      "Jogar com o Jason"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu Baited My Tackle, garagem e o '77 Phoenix",
+    "premios": [
+      "carro",
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1182,6 +1284,9 @@
     "comoChegar": [
       "Treine força com os dois personagens. São nove academias."
     ],
+    "levar": [
+      "Jogar com o Jason e com a Lucia"
+    ],
     "desde": null,
     "capitulo": 2,
     "capituloBase": {
@@ -1192,6 +1297,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu Personal Best",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

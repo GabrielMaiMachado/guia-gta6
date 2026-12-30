@@ -19,6 +19,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Cocaína para vender. Com 50, libera o cheat Inflatable Flamingo",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -66,6 +69,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Troféu You WAiNKer! e requisito dos 100%",
+    "premios": [
+      "trofeu"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -110,6 +116,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Caminho para o Truffade Thrax do Andrew Node",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -149,6 +158,9 @@
       "Escaneie os quatro outdoors com o WAiNK.",
       "Depois, fale com o gerente do restaurante Peewees em Belville."
     ],
+    "levar": [
+      "Aplicativo WAiNK, no celular do jogo"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -159,6 +171,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Boné e camiseta Mr Enigma x Peewees",
+    "premios": [
+      "roupa"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -206,6 +221,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Tesouros para vender ao Kenton",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -243,6 +261,9 @@
       "São 112 pinturas, quase todas em Vice City. Escaneie com o WAiNK.",
       "Use o mapa interativo do GTA Playbook, nos links de fontes. Ele pode mostrar locais da história."
     ],
+    "levar": [
+      "Aplicativo WAiNK, no celular do jogo"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -253,6 +274,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Garagem Diablo Roofing, em Salton, com um Dinka Blista exclusivo",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -297,6 +321,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 50 cada",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -337,6 +364,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Dinheiro",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -374,6 +404,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Abra a postagem do Snapmatic antes de fotografar qualquer mural.",
@@ -411,6 +444,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -448,6 +484,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -485,6 +524,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -522,6 +564,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Com os cinco, um Grotti Cheetah grátis na Southside Storage, em Salton (código 1010)",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -563,6 +608,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -602,6 +650,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -641,6 +692,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -680,6 +734,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Playlist The Sniper of La Perle (quatro cartazes)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -719,6 +776,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Rádio The Vault",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -748,6 +808,9 @@
     "comoChegar": [
       "Banco de areia mais ao norte, perto de Belpoint. Vá nadando ou de barco."
     ],
+    "levar": [
+      "Barco, ou vá nadando"
+    ],
     "desde": null,
     "capitulo": 2,
     "capituloBase": {
@@ -758,6 +821,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -787,6 +853,9 @@
     "comoChegar": [
       "Doca ao lado de uma torre de observação. Vá de aerobarco."
     ],
+    "levar": [
+      "Aerobarco"
+    ],
     "desde": null,
     "capitulo": 2,
     "capituloBase": {
@@ -797,6 +866,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -836,6 +908,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -875,6 +950,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -914,6 +992,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -953,6 +1034,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -992,6 +1076,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1031,6 +1118,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1060,6 +1150,9 @@
     "comoChegar": [
       "Só aparece no mapa depois de todas as outras. Exige os dois personagens."
     ],
+    "levar": [
+      "Jogar com o Jason e com a Lucia"
+    ],
     "desde": null,
     "capitulo": 2,
     "capituloBase": {
@@ -1070,6 +1163,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta nas meditações (15 de 18 para os 100%)",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": "Deixe por último.",
@@ -1099,12 +1195,19 @@
       "Galeão nos Leonida Straits, ao largo da ponta sul de Key Lento.",
       "Leve equipamento de mergulho e o detector de metais do Kenton."
     ],
+    "levar": [
+      "Equipamento de mergulho",
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1139,12 +1242,19 @@
       "Ao sul do primeiro naufrágio, perto de Abismo Key.",
       "Leve equipamento de mergulho e o detector de metais do Kenton."
     ],
+    "levar": [
+      "Equipamento de mergulho",
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1179,12 +1289,19 @@
       "Logo a leste da ilhota em forma de gancho, a sudeste de Key Lento.",
       "Leve equipamento de mergulho e o detector de metais do Kenton."
     ],
+    "levar": [
+      "Equipamento de mergulho",
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1219,12 +1336,19 @@
       "A sudoeste da mesma ilhota, a um nado curto do Cinco Torres.",
       "Leve equipamento de mergulho e o detector de metais do Kenton."
     ],
+    "levar": [
+      "Equipamento de mergulho",
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1259,12 +1383,19 @@
       "O naufrágio mais distante, a leste de Key Lento.",
       "Leve equipamento de mergulho e o detector de metais do Kenton."
     ],
+    "levar": [
+      "Equipamento de mergulho",
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1299,12 +1430,19 @@
       "Fundo do mar, sem naufrágio, na ponta sul de Belpoint. É fundo.",
       "Leve equipamento de mergulho e o detector de metais do Kenton."
     ],
+    "levar": [
+      "Equipamento de mergulho",
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1339,12 +1477,19 @@
       "Sem naufrágio, a oeste de Bobcat Key.",
       "Leve equipamento de mergulho e o detector de metais do Kenton."
     ],
+    "levar": [
+      "Equipamento de mergulho",
+      "Detector de metais do Kenton"
+    ],
     "desde": null,
     "capitulo": 1,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "US$ 200 por peça e um bônus pelo conjunto",
+    "premios": [
+      "dinheiro"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1389,6 +1534,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Libera o filtro Bubblegum e conta para os 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1439,6 +1587,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1489,6 +1640,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1539,6 +1693,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1589,6 +1746,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1639,6 +1799,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1689,6 +1852,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1739,6 +1905,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1789,6 +1958,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1839,6 +2011,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1889,6 +2064,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1939,6 +2117,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -1989,6 +2170,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2039,6 +2223,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2089,6 +2276,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2139,6 +2329,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2189,6 +2382,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,
@@ -2239,6 +2435,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Conta para os 15 conjuntos dos 100%",
+    "premios": [
+      "outros"
+    ],
     "contaPara100": "sim",
     "trofeu": "nao",
     "alerta": null,

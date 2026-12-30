@@ -21,6 +21,7 @@
     "prazo": null,
     "depois": null,
     "recompensa": null,
+    "premios": [],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Sem registro, o carro some quando você se afasta. Carros achados no capítulo 1 não passam para o 2.",
@@ -62,6 +63,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -105,6 +109,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro com nitro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -140,6 +147,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -190,6 +200,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Helicóptero",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -229,6 +242,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Hidroavião",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -264,6 +280,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Avião agrícola",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -299,6 +318,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Tanque",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Entrar na base traz a polícia.",
@@ -344,6 +366,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Caça",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Entrar na base traz a polícia.",
@@ -383,6 +408,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Helicóptero de ataque",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": "Entrar na base traz a polícia.",
@@ -418,6 +446,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Supercarro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -459,6 +490,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "SUV",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -493,6 +527,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -524,6 +561,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Perua",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -563,6 +603,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Avião leve",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -598,6 +641,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Avião agrícola",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -623,12 +669,18 @@
     "comoChegar": [
       "Contêiner amarelo. Tire o banheiro químico e a caixa e use a ferramenta de corte."
     ],
+    "levar": [
+      "Ferramenta de corte (Cut-Off Tool)"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -660,6 +712,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Supercarro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -699,6 +754,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Off-road",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -734,6 +792,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Caminhonete",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -779,6 +840,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -828,6 +892,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -871,6 +938,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -910,6 +980,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -945,6 +1018,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -980,6 +1056,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1015,6 +1094,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Off-road",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1054,6 +1136,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1083,6 +1168,10 @@
     "comoChegar": [
       "Sala secreta. Vá com um personagem só, entre 19h e 6h, e puxe a alavanca ao lado da porta grande."
     ],
+    "levar": [
+      "Ir sozinho, sem o parceiro",
+      "Ir entre 19h e 6h"
+    ],
     "desde": null,
     "capitulo": 1,
     "capituloBase": {
@@ -1093,6 +1182,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Moto",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1128,6 +1220,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Barco da polícia",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1163,6 +1258,10 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Avião e troféu Catch Me If You Can",
+    "premios": [
+      "carro",
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1199,6 +1298,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Supercarro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1234,12 +1336,18 @@
     "comoChegar": [
       "Contêiner amarelo Scoop, com a ferramenta de corte. Registro: US$ 29.900."
     ],
+    "levar": [
+      "Ferramenta de corte (Cut-Off Tool)"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Supercarro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1273,12 +1381,18 @@
     "comoChegar": [
       "Contêiner amarelo Scoop, com a ferramenta de corte."
     ],
+    "levar": [
+      "Ferramenta de corte (Cut-Off Tool)"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1308,12 +1422,18 @@
     "comoChegar": [
       "Contêiner Scoop, com a ferramenta de corte."
     ],
+    "levar": [
+      "Ferramenta de corte (Cut-Off Tool)"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1339,12 +1459,18 @@
     "comoChegar": [
       "Contêiner, com a ferramenta de corte."
     ],
+    "levar": [
+      "Ferramenta de corte (Cut-Off Tool)"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1370,12 +1496,19 @@
     "comoChegar": [
       "Use o Key Cloner e saia pela vitrine."
     ],
+    "levar": [
+      "Key Cloner"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Carro e troféu Capital Offense",
+    "premios": [
+      "carro",
+      "trofeu"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1404,12 +1537,18 @@
     "comoChegar": [
       "Precisa do Key Cloner."
     ],
+    "levar": [
+      "Key Cloner"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1447,6 +1586,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1484,6 +1626,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Caminhonete",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1519,6 +1664,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1558,6 +1706,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1597,6 +1748,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1634,6 +1788,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Off-road",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1669,6 +1826,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Moto",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1703,6 +1863,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Helicóptero",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1737,6 +1900,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Avião",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1771,6 +1937,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Moto",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1802,6 +1971,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Caminhonete",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1837,6 +2009,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1868,6 +2043,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1903,6 +2081,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1928,12 +2109,18 @@
     "comoChegar": [
       "Termine as cinco missões da Andy, com a Lucia."
     ],
+    "levar": [
+      "Jogar com a Lucia"
+    ],
     "desde": null,
     "capitulo": 3,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Avião",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -1962,12 +2149,18 @@
       "Escaneie as peças com o WAiNK e pague a taxa pelo BuckMe.",
       "Comece antes do capítulo 4: a taxa pode ficar difícil de pagar."
     ],
+    "levar": [
+      "Aplicativo WAiNK, no celular do jogo"
+    ],
     "desde": null,
     "capitulo": 2,
     "perdivel": false,
     "prazo": null,
     "depois": null,
     "recompensa": "Cinco carros",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2003,6 +2196,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Supercarro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,
@@ -2034,6 +2230,9 @@
     "prazo": null,
     "depois": null,
     "recompensa": "Carro",
+    "premios": [
+      "carro"
+    ],
     "contaPara100": "nao",
     "trofeu": "nao",
     "alerta": null,

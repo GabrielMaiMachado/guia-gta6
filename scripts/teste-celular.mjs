@@ -28,17 +28,18 @@ const K = 'guia-gta6:progresso', errosJs = [];
 const novo = async (w = 390, h = 844, sw = 'allow', salvo = { versao: 1, capitulo: 1 }) => { const c = await nav.newContext({ serviceWorkers: sw, viewport: { width: w, height: h }, isMobile: w < 1000, hasTouch: true, deviceScaleFactor: w < 1000 ? 2 : 1, acceptDownloads: true, locale: 'pt-BR' }); if (salvo) await c.addInitScript(([k, s]) => { if (!localStorage.getItem(k)) localStorage.setItem(k, s); }, [K, JSON.stringify(salvo)]); const p = await c.newPage(); p.setDefaultTimeout(15000); p.on('pageerror', e => errosJs.push(e.message)); return [c, p]; };
 const salvoEm = p => p.evaluate(k => JSON.parse(localStorage.getItem(k)), K);
 const ir = async (p, t) => { await p.goto(url + '#/' + t); await p.waitForSelector(`body[data-tela="${t}"]`); if (t === 'mapa') await p.waitForSelector('#mapa[data-pronto]'); };
-const abrirGrupos = p => p.evaluate(async () => { document.querySelectorAll('details').forEach(d => { d.open = true; }); await new Promise(r => setTimeout(r, 150)); document.querySelectorAll('details').forEach(d => { d.open = true; }); });
+const abrirGrupos = p => p.evaluate(async () => { for (let n = 0; n < 3; n++) { document.querySelectorAll('details').forEach(d => { d.open = true; }); await new Promise(r => setTimeout(r, 150)); } });
 const nomeNeutro = i => i.nome.replace(/\[\[([^|]+)\|[^\]]+\]\]/g, '$1');
 const porCap = n => itens.filter(i => n === 6 || i.capitulo !== null && i.capitulo <= n);
 const comCap = async (n, w) => { const [c, p] = await novo(w, 844, 'block', { versao: 1, capitulo: n }); await c.route(/\/(mapa|img)\//, r => r.abort()); return [c, p]; };
 
+const TELAS = ['inicio', 'avancar', 'guia', 'garagem', 'mapa', 'cobertura', 'ajustes'];
 // Cada bloco usa um navegador limpo, entao podem rodar juntos.
 const blocos = {
   async telas() {
     await Promise.all([[320, 1], [390, 1], [1280, 1], [1280, 6], [320, 6], [390, 2], [390, 3], [390, 4], [390, 5]].map(async ([w, n]) => {
       const [c, p] = await comCap(n, w);
-      for (const t of ['inicio', 'guia', 'garagem', 'mapa', 'cobertura', 'ajustes']) {
+      for (const t of TELAS) {
         await ir(p, t); await abrirGrupos(p); if (t === 'mapa') await p.evaluate(() => document.querySelector('[data-mapa=camadas]').click());
         assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `rolagem lateral em ${t} ${w}px`);
         const texto = await p.evaluate(() => document.body.innerText);
@@ -47,7 +48,7 @@ const blocos = {
       }
       await c.close();
     }));
-    ok('6 telas em 320, 390 e 1280 px, capitulos 1 a 5 e fim: sem rolagem lateral, nome sensivel ou sobra de progresso');
+    ok('7 telas em 320, 390 e 1280 px, capitulos 1 a 5 e fim: sem rolagem lateral, nome sensivel ou sobra de progresso');
   },
   async futuros() {
     await Promise.all([1, 2, 3, 4].map(async n => {
@@ -79,16 +80,58 @@ const blocos = {
     assert.equal(await p.locator('#total').textContent(), `${porCap(1).filter(i => i.perdivel).length} itens`);
     ok('busca sem acento e filtro de perdiveis');
     await p.locator('.chip', { hasText: 'Perdível' }).click(); await p.fill('#q', 'flamingos de cocaina'); assert.match(await p.locator('[data-id="req-flamingos"] .tags').textContent(), /Existem 125, os 100% pedem 100/); ok('totais informativos');
-    await ir(p, 'inicio');
+    await ir(p, 'avancar'); if (fotos) await p.screenshot({ path: path.join(fotos, 'avancar.png') });
     await p.locator('[data-id="c1-revolver-hl38"] summary').tap(); await p.locator('[data-id="c1-revolver-hl38"] .segredo').first().tap();
     assert.equal(await p.locator('[data-id="c1-revolver-hl38"] .revelado').count(), 1);
     ok('revelar nome borrado'); await c.close();
+  },
+  async busca() {
+    const [c, p] = await comCap(1); await ir(p, 'guia');
+    const ids = async q => { await p.fill('#q', q); await p.evaluate(() => { document.querySelectorAll('.grupo').forEach(g => { g.open = true; }); return new Promise(r => setTimeout(r, 60)); }); return p.locator('.cartao').evaluateAll(l => l.map(x => x.dataset.id)); };
+    for (const [q, id] of [['smg', 'arma-crabshack-vf5'], ['shotgun', 'arma-unpacked-comshot-12'], ['flamingo', 'col-flamingos'], ['flamigno', 'col-flamingos'], ['meditaçao', 'col-meditacao-1'], ['meditation', 'col-meditacao-1'], ['hunstman', 'arma-cruel-huntsman-s-sm-69'], ['submarine', 'col-submarinas'], ['sunglasses', 'roupa-verdant-shades'], ['mascara luchadr', 'roupa-mascara-de-luchador']].filter(([, id]) => porCap(1).some(i => i.id === id))) assert.ok((await ids(q)).includes(id), 'busca: ' + q);
+    assert.ok(!(await ids('car')).some(x => x.startsWith('col-cartas')), 'car nao pode trazer cartas'); assert.deepEqual(await ids('zzzxqw'), []);
+    // Nome borrado: buscar o nome real nao pode trazer o item, nem por aproximacao.
+    const borrados = porCap(6).flatMap(i => [i.nome, i.recompensa ?? '', i.local ?? '', ...i.comoChegar].flatMap(t => [...t.matchAll(/\[\[[^|]+\|([^\]]+)\]\]/g)].map(m => [i.id, m[1]])));
+    const [c6, p6] = await comCap(6); await ir(p6, 'guia'); const neutro = i => JSON.stringify(i).replace(/\[\[([^|]+)\|[^\]]+\]\]/g, '$1').toLowerCase();
+    for (const [id, real] of borrados) { if (neutro(itens.find(i => i.id === id)).includes(real.toLowerCase())) continue; await p6.fill('#q', real); await p6.evaluate(() => { document.querySelectorAll('.grupo').forEach(g => { g.open = true; }); return new Promise(r => setTimeout(r, 20)); }); assert.equal(await p6.locator(`[data-id="${id}"]`).count(), 0, 'nome borrado achado: ' + id); } await c6.close();
+    ok(`busca em portugues e ingles, com erro de digitacao, sem revelar os ${borrados.length} nomes borrados`);
+    await p.fill('#q', ''); const v = porCap(1), quer = async (n, m) => assert.equal(await p.locator('#total').textContent(), n === 1 ? '1 item' : `${n} itens`, m);
+    for (const k of ['dinheiro', 'carro', 'arma', 'roupa', 'trofeu', 'outros']) { await p.selectOption('[data-f=premio]', k); await quer(v.filter(i => i.premios.includes(k)).length, k); }
+    await p.locator('#limpar').click(); await quer(v.length, 'limpar');
+    for (const [h, f] of [['recompensa', i => i.premios.length], ['dinheiro', i => i.premios.includes('dinheiro')], ['armas', i => i.categoria === 'armas'], ['easter-eggs', i => i.categoria === 'easter-eggs'], ['colecionaveis', i => i.categoria === 'colecionaveis']]) { await ir(p, 'inicio'); await p.locator(`.atalhos a[href="#/guia/${h}"]`).click(); await p.waitForSelector('#total'); await quer(v.filter(f).length, h); }
+    await ir(p, 'inicio'); await p.fill('#q-inicio', 'flamingo'); await p.keyboard.press('Enter'); await p.waitForSelector('body[data-tela=guia]'); assert.equal(await p.inputValue('#q'), 'flamingo'); assert.ok(await p.locator('.cartao').count() > 0);
+    ok('filtros de recompensa, atalhos e busca do inicio'); await c.close();
+  },
+  async item() {
+    const [c, p] = await comCap(1, 320), fut = itens.filter(i => i.capitulo === null || i.capitulo > 1);
+    const abrir = async id => { await p.evaluate(h => { location.hash = h; }, '#/item/' + id); await p.waitForFunction(id => document.body.dataset.tela === 'item' && location.hash.endsWith(id), id); };
+    await ir(p, 'item'); await abrir('c1-colar'); const t = await p.locator('.item').innerText(); for (const x of ['Como pegar', 'Precisa de', 'Recompensa', 'Onde', 'Desde', 'Até', 'Fontes']) assert.match(t, new RegExp(x)); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    if (fotos) await p.screenshot({ path: path.join(fotos, 'item.png'), fullPage: true });
+    let aviso; for (const i of fut) { await abrir(i.id); const x = await p.locator('#tela').innerText(); aviso ??= x; assert.equal(x, aviso, 'aviso igual para todo item escondido'); } assert.match(aviso, /Ainda não/); assert.doesNotMatch(aviso, /\d/);
+    await abrir('nao-existe'); assert.match(await p.locator('#tela').innerText(), /não encontrado/);
+    ok(`link direto: item abre, e os ${fut.length} escondidos mostram o mesmo aviso neutro`);
+    await abrir('arma-crabshack-vf5'); const perto = p.locator('.perto a'); assert.ok(await perto.count() >= 3); const h = await perto.first().getAttribute('href'); await perto.first().tap(); await p.waitForFunction(h => location.hash === h, h);
+    assert.match(await p.locator('.item').innerText(), /\d/); ok('outros itens perto'); await c.close();
+  },
+  async pc() {
+    const [c, p] = await novo(1440, 900); for (const t of TELAS) { await ir(p, t); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); if (fotos) { await p.waitForTimeout(600); await p.screenshot({ path: path.join(fotos, `pc-${t}.png`) }); } }
+    for (const t of ['guia', 'avancar', 'garagem']) { await ir(p, t); assert.ok((await p.locator('#detalhe').innerText()).includes('Como pegar')); }
+    await ir(p, 'guia/armas'.split('/')[0]); await p.selectOption('[data-f=cat]', 'armas'); const k = p.locator('.cartao').nth(3); await k.locator('summary').click(); const nome = await k.locator('strong').textContent(); assert.equal(await p.locator('#detalhe h2').textContent(), nome); assert.equal(await k.locator('details').getAttribute('open'), null);
+    const [l, d] = await Promise.all([p.locator('.col-lista').boundingBox(), p.locator('#detalhe').boundingBox()]); assert.ok(d.x > l.x + l.width && d.x + d.width > 1300, 'lado a lado, na largura toda');
+    await p.evaluate(() => { location.hash = '#/item/arma-crabshack-vf5'; }); await p.waitForFunction(() => document.querySelector('#detalhe h2')?.textContent.includes('Crabshack')); await p.locator('#detalhe [data-abrir]').first().click(); assert.ok(!(await p.locator('#detalhe h2').textContent()).includes('Crabshack'));
+    await ir(p, 'mapa'); assert.ok(await p.locator('#m-lista button').count() > 5); await p.locator('#m-lista button').first().click(); assert.match(await p.locator('#m-previa').innerText(), /Como pegar[\s\S]*Recompensa/); const [a, b] = await Promise.all([p.locator('.m-painel').boundingBox(), p.locator('#mapa').boundingBox()]); assert.ok(b.x >= a.x + a.width - 1);
+    if (fotos) { await p.waitForTimeout(600); await p.screenshot({ path: path.join(fotos, 'pc-mapa-item.png') }); } ok('PC: lista e detalhes lado a lado, mapa com painel lateral'); await c.close();
+  },
+  // O recado abre espaco: nada fica por baixo dele, nem do menu.
+  async recado() {
+    for (const w of [320, 1280]) { const [c, p] = await novo(w); await ir(p, 'ajustes'); await p.click('#baixar'); await p.waitForSelector('.com-recado'); const m = await p.evaluate(() => { scrollTo(0, 1e6); const r = s => document.querySelector(s).getBoundingClientRect(); return { a: r('#aviso').top, n: r('nav a').top, ab: r('#aviso').bottom, f: r('#tela').lastElementChild?.bottom ?? document.querySelector('#tela').lastElementChild.getBoundingClientRect().bottom }; }); assert.ok(m.f <= m.a && m.ab <= m.n + 1, 'recado cobre algo em ' + w); await c.close(); }
+    ok('recado nao cobre o conteudo nem o menu');
   },
   async primeira() {
     const abrir = async w => { const [c, p] = await novo(w, 844, 'block', null); await p.goto(url); await p.waitForSelector('#pergunta[open]'); return [c, p]; };
     const cap = async p => (await salvoEm(p)).capitulo;
     await Promise.all([
-      (async () => { const [c, p] = await abrir(320); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); if (fotos) { await p.waitForTimeout(400); await p.screenshot({ path: path.join(fotos, 'pergunta.png') }); } await p.locator('#pergunta .leve').tap(); await p.waitForSelector('#pergunta', { state: 'hidden' }); assert.equal(await cap(p), 1); await p.reload(); await p.waitForSelector('.cartao'); assert.equal(await p.locator('#pergunta[open]').count(), 0); await c.close(); })(),
+      (async () => { const [c, p] = await abrir(320); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); if (fotos) { await p.waitForTimeout(400); await p.screenshot({ path: path.join(fotos, 'pergunta.png') }); } await p.locator('#pergunta .leve').tap(); await p.waitForSelector('#pergunta', { state: 'hidden' }); assert.equal(await cap(p), 1); await p.reload(); await p.waitForSelector('.atalhos'); assert.equal(await p.locator('#pergunta[open]').count(), 0); await c.close(); })(),
       (async () => { const [c, p] = await abrir(390); await p.keyboard.press('Escape'); await p.waitForSelector('#pergunta', { state: 'hidden' }); assert.equal(await cap(p), 1); await c.close(); })(),
       (async () => { const [c, p] = await abrir(390); await p.locator('#pergunta .chip', { hasText: 'Capítulo 3' }).tap(); await p.locator('#pergunta [value=ok]').tap(); await p.waitForSelector('#pergunta', { state: 'hidden' }); assert.equal(await cap(p), 3); await ir(p, 'guia'); assert.equal(await p.locator('#total').textContent(), `${porCap(3).length} itens`);
         p.on('dialog', x => x.accept()); await ir(p, 'ajustes'); await p.selectOption('#cap', '6'); await ir(p, 'guia'); assert.equal(await p.locator('#total').textContent(), `${itens.length} itens`); await c.close(); })(),
@@ -102,10 +145,10 @@ const blocos = {
     await p.evaluate(() => navigator.serviceWorker.ready); marcaSw = 'nova';
     await p.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
     await p.waitForFunction(async () => { const k = (await caches.keys()).filter(x => x.startsWith('guia-gta6-')); return k.length === 1 && k[0].includes('nova'); });
-    await p.reload(); await p.waitForSelector('.cartao'); await p.selectOption('#cap', '1');
+    await p.reload(); await p.waitForSelector('.atalhos'); await p.selectOption('#cap', '1');
     await p.waitForFunction(k => JSON.parse(localStorage.getItem(k)).capitulo === 1, K); assert.deepEqual(await salvoEm(p), { ...velho, capitulo: 1, semCapitulo: false });
     ok('versao antiga: usa o capitulo salvo e guarda marcacoes, contagens e marcadores');
-    await c.setOffline(true); await p.reload(); await p.waitForSelector('.cartao'); await ir(p, 'mapa'); assert.equal((await salvoEm(p)).pinos.mabc.texto, 'meu');
+    await c.setOffline(true); await p.reload(); await p.waitForSelector('.atalhos'); await ir(p, 'mapa'); assert.equal((await salvoEm(p)).pinos.mabc.texto, 'meu');
     ok('abre sem internet'); await c.close();
   },
   async marcadores() {
@@ -145,6 +188,7 @@ const blocos = {
     // busca de lugar, rota a partir dele e seguir ate a ultima parada
     await p.fill('#m-q', 'ammu'); await p.locator('#m-achados button').first().tap(); assert.match(await pv.innerText(), /Loja de armas/); assert.ok(await p.locator('.ponto-lugar').count() > 0);
     if (fotos) { await p.waitForTimeout(700); await p.screenshot({ path: path.join(fotos, 'lugar.png') }); }
+    await pv.locator('[data-mapa=fechar]').tap(); await p.locator('[data-mapa=aqui]').tap(); assert.equal(await pv.locator('.p-rota li').count(), 8); await pv.locator('[data-mapa=limpar]').tap(); await p.fill('#m-q', 'ammu'); await p.locator('#m-achados button').first().tap();
     await pv.locator('[data-mapa=perto]').tap(); assert.equal(await pv.locator('.p-rota li').count(), 8); assert.equal(await p.locator('.parada').count(), 8);
     if (fotos) { await p.waitForTimeout(700); await p.screenshot({ path: path.join(fotos, 'rota.png') }); }
     await pv.locator('.p-rota button').first().tap(); const um = await pv.locator('strong').innerText();
