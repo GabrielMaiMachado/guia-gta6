@@ -1,0 +1,323 @@
+{
+  "fonteModelos": "https://gtapoint.com/gta-6-cars-real-life-counterparts/",
+  "carros": {
+    "coquette": {
+      "real": "Chevrolet Corvette C8",
+      "autor": "Alexander Migl",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg"
+    },
+    "ruiner": {
+      "real": "Pontiac Firebird",
+      "autor": "Ndezonia",
+      "licenca": "CC0",
+      "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "pagina": "https://commons.wikimedia.org/wiki/File:89_Firebird_Formula_WS6.png"
+    },
+    "penumbra": {
+      "real": "Mitsubishi Eclipse, 2ª geração",
+      "autor": "IFCAR",
+      "licenca": "Public domain",
+      "licencaUrl": "https://commons.wikimedia.org/wiki/File:97-99_Mitsubishi_Eclipse_convertible.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:97-99_Mitsubishi_Eclipse_convertible.jpg"
+    },
+    "maverick": {
+      "real": "Bell 206",
+      "autor": "Mfield - Matthew Field",
+      "licenca": "CC BY 2.5",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.5",
+      "pagina": "https://commons.wikimedia.org/wiki/File:LAPD_Bell_206_Jetranger.jpg"
+    },
+    "dodo": {
+      "real": "de Havilland Canada DHC-2 Beaver",
+      "autor": "Phasmatisnox at English Wikipedia",
+      "licenca": "CC BY 3.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Beaver_floatplane.jpg"
+    },
+    "duster": {
+      "real": "Stearman Model 75",
+      "autor": "Alan Wilson",
+      "licenca": "CC BY-SA 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Boeing_PT-17-BW_Kaydet_%E2%80%9823_-_23_-_U.S.Navy%E2%80%99_(N7058Q)_(50906088841).jpg"
+    },
+    "rhino": {
+      "real": "M1 Abrams",
+      "autor": "Spc. Kali Ecton",
+      "licenca": "Public domain",
+      "licencaUrl": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg"
+    },
+    "lazer": {
+      "real": "F-16 Fighting Falcon",
+      "autor": "Master Sgt. Andy Dunaway",
+      "licenca": "Public domain",
+      "licencaUrl": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg"
+    },
+    "buzzard": {
+      "real": "MH-6 Little Bird",
+      "autor": "US Army",
+      "licenca": "Public domain",
+      "licencaUrl": "https://commons.wikimedia.org/wiki/File:MH-6_little-bird_arch._1994.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:MH-6_little-bird_arch._1994.jpg"
+    },
+    "emerus": {
+      "real": "McLaren Senna",
+      "autor": "Alexander Migl",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_IMG_3279.jpg"
+    },
+    "toros": {
+      "real": "Lamborghini Urus",
+      "autor": "Alexander Migl",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg"
+    },
+    "tulip": {
+      "real": "Chevrolet Chevelle",
+      "autor": "Greg Gjerdingen from Willmar, USA",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1971_Chevrolet_Chevelle_SS_(28087620420).jpg"
+    },
+    "parkland": {
+      "real": "Buick Estate",
+      "autor": "That Hartford Guy from Hartford, Connecticut, USA, cropped, levels adjusted, and plates bl",
+      "licenca": "CC BY-SA 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1971_Buick_Estate_wagon_front.jpg"
+    },
+    "mallard": {
+      "real": "Extra EA-300",
+      "autor": "Tomás Del Coro",
+      "licenca": "CC BY-SA 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:N763DT_Extra_EA-300L.jpg"
+    },
+    "elegy": {
+      "real": "Nissan Skyline GT-R R32",
+      "autor": "Tennen-Gas",
+      "licenca": "CC BY-SA 3.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R32_GT-R_001.jpg"
+    },
+    "bobcat": {
+      "real": "Chevrolet C/K",
+      "autor": "MercurySable99",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:81-82_Chevrolet_C20_Silverado_Camper_Special_regular_cab_front_view.jpg"
+    },
+    "stallion": {
+      "real": "Oldsmobile Cutlass",
+      "autor": "SterlingWilke at English Wikipedia",
+      "licenca": "Public domain",
+      "licencaUrl": "https://commons.wikimedia.org/wiki/File:1971_Cutlass_Supreme_convertible.JPG",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1971_Cutlass_Supreme_convertible.JPG"
+    },
+    "gauntlet": {
+      "real": "Dodge Challenger",
+      "autor": "Sicnag",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1970_Dodge_Challenger_RT_440_Magnum_(13440447413).jpg"
+    },
+    "vamos": {
+      "real": "Chevrolet Nova",
+      "autor": "Sicnag;cropped and lightly adjusted by uploader Mr.choppers",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1970_Chevrolet_Nova_Yenko_Coup%C3%A9.jpg"
+    },
+    "thrax": {
+      "real": "Bugatti Divo",
+      "autor": "Matti Blume",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Bugatti_Divo,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0029).jpg"
+    },
+    "hermes": {
+      "real": "Mercury Eight",
+      "autor": "Jeremy from Sydney, Australia",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1949_Mercury_Eight_(23556651095).jpg"
+    },
+    "cypher": {
+      "real": "BMW M2",
+      "autor": "Vauxford",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2017_BMW_M2_Automatic_3.0_Front.jpg"
+    },
+    "banshee": {
+      "real": "Dodge Viper",
+      "autor": "Patrick Corcoran",
+      "licenca": "CC BY 2.0 it",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0/it/deed.en",
+      "pagina": "https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg"
+    },
+    "infernus": {
+      "real": "Lamborghini Diablo",
+      "autor": "MrWalkr",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1995_Lamborghini_Diablo_SE_30.jpg"
+    },
+    "sandking": {
+      "real": "Ford Super Duty",
+      "autor": "Rjs2004isawesome",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Liberty_Public_Schools_Ford_F250,_MY2025.jpg"
+    },
+    "mamba": {
+      "real": "Shelby Daytona Coupe",
+      "autor": "User:Jaydec",
+      "licenca": "CC BY-SA 3.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Shelby_Daytona,_1964.JPG"
+    },
+    "blista": {
+      "real": "Honda CR-X",
+      "autor": "韋駄天狗",
+      "licenca": "CC BY-SA 3.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Honda_CR-X_1987.jpg"
+    },
+    "schafter": {
+      "real": "Mercedes-Benz Classe C",
+      "autor": "M 93",
+      "licenca": "CC BY-SA 3.0 de",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_200_Avantgarde_(W_205)_%E2%80%93_Frontansicht,_26._April_2014,_D%C3%BCsseldorf.jpg"
+    },
+    "avarus": {
+      "real": "Moto chopper",
+      "autor": "Brian Snelson",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:PeterFondaCaptainAmerica-side.jpg"
+    },
+    "sanchez": {
+      "real": "Yamaha YZ450F",
+      "autor": "Saggittarius A",
+      "licenca": "CC BY 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Yamaha_YZ_450_F_-_EICMA_2024.jpg"
+    },
+    "rebel": {
+      "real": "Toyota Hilux",
+      "autor": "Vauxford",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg"
+    },
+    "phoenix": {
+      "real": "Pontiac Firebird, 2ª geração",
+      "autor": "Eric Friedebach",
+      "licenca": "CC BY 3.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:El_Dorado,_KS_67042,_USA_-_panoramio_(37).jpg"
+    },
+    "zorrusso": {
+      "real": "Italdesign Zerouno",
+      "autor": "Norbert Aepli, Switzerland (User:Noebu)",
+      "licenca": "CC BY 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2017-03-07_Geneva_Motor_Show_0818_(cropped).JPG"
+    },
+    "furia": {
+      "real": "Pininfarina Battista",
+      "autor": "Mr.choppers",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2022_Pininfarina_Battista_in_Oro_Liquido_and_Nero_Torino,_front_right.jpg"
+    },
+    "shamal": {
+      "real": "Learjet 45",
+      "autor": "Laurent ERRERA from L'Union, France",
+      "licenca": "CC BY-SA 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Bombardier_Learjet_45_Gama_Aviation_(GMA)_G-ZXZX_-_MSN_45-005_(5590120278).jpg"
+    },
+    "cheetah": {
+      "real": "Ferrari Testarossa",
+      "autor": "Alexander Migl",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg"
+    },
+    "stanier55": {
+      "real": "Ford Fairlane 1955",
+      "autor": "CZmarlin",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1955_Ford_Fairlane_Club_Sedan_(2-door_with_post)_white_2019_AACA_Eastern_Fall_swap_area_1of7.jpg"
+    },
+    "crawler": {
+      "real": "Jeep Scrambler CJ-8",
+      "autor": "CZmarlin",
+      "licenca": "Public domain",
+      "licencaUrl": "https://commons.wikimedia.org/wiki/File:Jeep_SCrambler_white_SC-a.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Jeep_SCrambler_white_SC-a.jpg"
+    }
+  },
+  "itens": {
+    "vei-invetero-spiderweb-coquette": "coquette",
+    "vei-turbo-ruiner": "ruiner",
+    "vei-maibatsu-penumbra-ff-97": "penumbra",
+    "vei-buckingham-maverick": "maverick",
+    "vei-mammoth-dodo": "dodo",
+    "vei-duster": "duster",
+    "vei-hauners-rhino": "rhino",
+    "vei-hauners-p-996-lazer": "lazer",
+    "vei-buzzard": "buzzard",
+    "vei-progen-purple-drank-emerus": "emerus",
+    "vei-charred-toros": "toros",
+    "vei-72-declasse-tulip": "tulip",
+    "vei-declasse-ghosts-exposed-parkland": "parkland",
+    "vei-lapwing-blazing-mallard": "mallard",
+    "vei-annis-pixel-elegy": "elegy",
+    "vei-progen-seaspray-emerus": "emerus",
+    "vei-applesauce-bobcat": "bobcat",
+    "vei-emancipator-stallion": "stallion",
+    "vei-bravado-devil-s-rope-gauntlet": "gauntlet",
+    "vei-revenant-gauntlet": "gauntlet",
+    "vei-driveshaft-gauntlet": "gauntlet",
+    "vei-drifter-elegy": "elegy",
+    "vei-nancy-s-crawler": "crawler",
+    "vei-declasse-vamos": "vamos",
+    "vei-truffade-thrax-do-andrew-node": "thrax",
+    "vei-progen-black-widow-emerus": "emerus",
+    "vei-cuban-hermes": "hermes",
+    "vei-invetero-oubliette-coquette": "coquette",
+    "vei-burning-cypher": "cypher",
+    "vei-banshee-azul": "banshee",
+    "vei-gold-rope-infernus": "infernus",
+    "vei-yago-s-elegy-90": "elegy",
+    "vei-vapid-sandking-xl-do-papa-audacity": "sandking",
+    "vei-declasse-64-mamba-gt": "mamba",
+    "vei-dinka-ahol-blista": "blista",
+    "vei-nightlight-schafter": "schafter",
+    "vei-monarch-avarus": "avarus",
+    "vei-buckingham-black-dragon-maverick": "maverick",
+    "vei-lapwing-black-dragon-mallard": "mallard",
+    "vei-maibatsu-berserker-sanchez": "sanchez",
+    "vei-caminhonete-rebel-do-bret": "rebel",
+    "vei-77-phoenix-do-jason": "phoenix",
+    "vei-tsunami-zorrusso": "zorrusso",
+    "vei-dragon-gate-furia": "furia",
+    "vei-jato-shamal": "shamal",
+    "vei-95-grotti-cheetah": "cheetah",
+    "vei-vapid-stanier-55": "stanier55",
+    "tr-capital-offense": "banshee",
+    "tr-challenging-tank": "rhino",
+    "egg-garagem-do-carro-verde": "penumbra"
+  }
+}

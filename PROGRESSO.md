@@ -25,7 +25,10 @@ Atualizado em 30/12/2026. Sem spoilers: nomes sensíveis nunca entram aqui nem n
 - [x] Comando `/atualizar` criado; travas testadas (remoção, data, novidades, arquivos, spoilers)
 - [x] Revisão de spoilers automática, nos 5 capítulos
 
+- [x] Visual novo, mapa do jogo com 414 itens e 50 itens com foto do veículo real
+
 ## Ainda incompleto
+- [ ] Posição no mapa dos itens sem local conhecido, e ponto exato dos 216 aproximados
 - [ ] Segunda fonte para os itens "não confirmado"
 - [ ] 91 assaltos comuns, um a um
 - [ ] 80 desafios, 397 acrobacias e tabelas de basquete, um a um

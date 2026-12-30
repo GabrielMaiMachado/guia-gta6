@@ -6,13 +6,24 @@ import { fileURLToPath } from 'node:url';
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const arqs = fs.readdirSync(dist, { recursive: true, withFileTypes: true }).filter(f => f.isFile())
   .map(f => path.relative(dist, path.join(f.parentPath, f.name)).replaceAll('\\', '/')).filter(f => f !== 'sw.js' && !f.endsWith('.woff')).sort();
+// Imagens e mapa ficam em outro cache, que sobrevive as atualizacoes: nao baixam de novo a cada versao.
+// Se trocar uma imagem mantendo o nome, mude o numero em MIDIA.
+const ehMidia = f => /^(mapa|img)\//.test(f), nucleo = arqs.filter(f => !ehMidia(f)), midia = arqs.filter(f => /^img\/|^mapa\/[0-3]\//.test(f));
+const detalhe = [4, 5].map(z => { const l = {}; for (const f of arqs) { const m = f.match(new RegExp(`^mapa/${z}/(\\d+)-(\\d+)\\.jpg$`)); if (m) (l[m[1]] ??= []).push(+m[2]); } return [z, l]; });
 const h = crypto.createHash('sha256');
-for (const f of arqs) h.update(f).update(fs.readFileSync(path.join(dist, f)));
-const lista = ['./', ...arqs.filter(f => f !== 'index.html')];
-fs.writeFileSync(path.join(dist, 'sw.js'), `const PRE='guia-gta6-',C=PRE+'${h.digest('hex').slice(0, 12)}',L=${JSON.stringify(lista)};
+for (const f of nucleo) h.update(f).update(fs.readFileSync(path.join(dist, f)));
+const lista = ['./', ...nucleo.filter(f => f !== 'index.html')];
+fs.writeFileSync(path.join(dist, 'detalhe.json'), JSON.stringify(detalhe));
+fs.writeFileSync(path.join(dist, 'sw.js'), `const PRE='guia-gta6-',MIDIA='guia-midia-1',C=PRE+'${h.digest('hex').slice(0, 12)}',L=${JSON.stringify(lista)},M=${JSON.stringify(midia)};
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(L.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PRE)&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>(x.startsWith(PRE)&&x!==C)||(x.startsWith('guia-midia-')&&x!==MIDIA)).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+async function guardar(l){const c=await caches.open(MIDIA),tem=new Set((await c.keys()).map(r=>r.url)),f=l.map(u=>new URL(u,self.registration.scope).href).filter(u=>!tem.has(u));let ruim=0;
+const um=async()=>{for(let u;u=f.pop();){try{const r=await fetch(u);if(r.ok)await c.put(u,r);else ruim++}catch{ruim++}}};await Promise.all([1,2,3,4,5,6].map(um));return ruim}
+self.addEventListener('message',e=>{if(e.data==='midia')e.waitUntil(guardar(M.slice()));
+if(e.data==='mapa')e.waitUntil(fetch('detalhe.json').then(r=>r.json()).then(d=>guardar([...M,...d.flatMap(([z,l])=>Object.entries(l).flatMap(([y,xs])=>xs.map(x=>'mapa/'+z+'/'+y+'-'+x+'.jpg')))])).then(n=>e.source.postMessage(n?'Faltaram partes do mapa. Toque de novo para continuar.':'Mapa completo salvo no aparelho.'),()=>e.source.postMessage('Sem internet para baixar o mapa.')))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return;
+const p=r.url.slice(self.registration.scope.length);
+if(/^(mapa|img)\\//.test(p)){e.respondWith(caches.open(MIDIA).then(c=>c.match(r.url).then(m=>m||fetch(r).then(x=>{if(x.ok)e.waitUntil(c.put(r.url,x.clone()));return x}))));return}
 e.respondWith(caches.open(C).then(c=>c.match(r.mode==='navigate'?'./':r)).then(m=>m||fetch(r)))});
 `);
 console.log(`Offline: ${lista.length} arquivos.`);

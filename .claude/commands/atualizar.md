@@ -9,6 +9,7 @@ Atualize o guia seguindo o `CLAUDE.md`. Não refaça o guia inteiro.
    - itens novos ou corrigidos, com `verificadoEm` de hoje só no que foi mesmo verificado;
    - `novidades.json`: uma entrada curta por mudança. Preencha `capitulo` se ela só puder aparecer a partir dele;
    - `meta.json`: `ultimaChecagem` de hoje, mesmo sem novidades, e a versão do jogo, se mudou;
+   - `mapa.json`, se o item novo tiver posição conhecida; foto nova só se o arquivo já existir no projeto;
    - `categorias.json`, `fontes.json`, `marcos.json` e `termos-sensiveis.json`, se preciso.
 4. **Validar.** Rode `npm run conferir`, `npm run build` e depois `npm run teste`. Se algo falhar, corrija os dados. Se a falha for do site, pare e avise. Se `conferir` acusar remoção acima de 5%, pare e peça uma aprovação só para isso; `--remocao-aprovada` só depois do sim.
 5. **Resumir e esperar.** Mostre, sem spoilers: período pesquisado, quantos itens novos, corrigidos e removidos, o que ficou não confirmado, resultado dos testes e o que não deu para verificar. Conteúdo de capítulo que o dono não informou ter alcançado entra só como contagem. Termine perguntando se pode publicar. **Não faça commit nem push antes do ok.** Vale também quando só a data mudou.

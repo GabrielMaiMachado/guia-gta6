@@ -1,10 +1,12 @@
-import type { TItem, TCapitulo, TMarco, TFonte, TCategoria, TNovidade, TMeta } from './esquema.ts';
+import type { TItem, TCapitulo, TMarco, TFonte, TCategoria, TNovidade, TMeta, TMapa, TImagens } from './esquema.ts';
 import fontesJson from '../../data/fontes.json';
 import categoriasJson from '../../data/categorias.json';
 import marcosJson from '../../data/marcos.json';
 import capitulosJson from '../../data/capitulos.json';
 import novidadesJson from '../../data/novidades.json';
 import metaJson from '../../data/meta.json';
+import mapaJson from '../../data/mapa.json';
+import imagensJson from '../../data/imagens.json';
 import antigosJson from '../../data/ids-antigos.json';
 // Os dados ja passaram pelo validador antes do build.
 const mods = import.meta.glob('../../data/itens/*.json', { eager: true, import: 'default' });
@@ -16,3 +18,5 @@ export const capitulos = capitulosJson as TCapitulo[];
 export const novidades = novidadesJson as TNovidade[];
 export const meta = metaJson as TMeta;
 export const antigos = antigosJson as Record<string, string>;
+export const mapa = mapaJson as unknown as TMapa;
+export const imagens = imagensJson as TImagens;

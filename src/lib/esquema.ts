@@ -31,6 +31,15 @@ export const Categoria = z.strictObject({ id, nome: texto, status: z.enum(['comp
 export const Novidade = z.strictObject({ id, data, capitulo: z.number().int().min(1).max(5).nullable(), texto });
 export const Meta = z.strictObject({ ultimaChecagem: data, versaoJogo: texto, dataVersao: data, fonteVersao: z.url() });
 export const IdsAntigos = z.record(id, id);
+// Posicao no mapa em metros [leste, norte]. exato=false: so a regiao. foto: arquivo em public/img/lugares.
+export const Mapa = z.record(id, z.strictObject({ p: z.tuple([z.number().min(-11400).max(5200), z.number().min(-9800).max(11400)]), exato: z.boolean(), foto: z.string().regex(/^L\d+$/).optional() }));
+export const Imagens = z.strictObject({
+  fonteModelos: z.url(),
+  carros: z.record(z.string(), z.strictObject({ real: texto, autor: texto, licenca: texto, licencaUrl: z.url({ protocol: /^https$/ }), pagina: z.url({ protocol: /^https$/ }) })),
+  itens: z.record(id, z.string()),
+});
+export type TMapa = Record<string, z.infer<typeof Mapa>[string] | undefined>;
+export type TImagens = z.infer<typeof Imagens>;
 export type TItem = z.infer<typeof Item>;
 export type TNota = z.infer<typeof Nota>;
 export type TCapitulo = z.infer<typeof Capitulo>;
