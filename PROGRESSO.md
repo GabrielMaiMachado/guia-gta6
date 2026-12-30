@@ -22,10 +22,20 @@ Atualizado em 30/12/2026. Sem spoilers: nomes sensíveis nunca entram aqui nem n
 - [x] Atividades, missões secundárias, imóveis, garagens e lojas
 - [x] Easter eggs
 - [x] `CLAUDE.md` com as regras
-- [ ] Comando `/atualizar`, criado e testado
-- [ ] Revisão final de spoilers
+- [x] Comando `/atualizar` criado; travas testadas (remoção, data, novidades, arquivos, spoilers)
+- [x] Revisão de spoilers automática, nos 5 capítulos
+
+## Ainda incompleto
+- [ ] Segunda fonte para os itens "não confirmado"
+- [ ] 91 assaltos comuns, um a um
+- [ ] 80 desafios, 397 acrobacias e tabelas de basquete, um a um
+- [ ] Pontos exatos de revistas e relógios
+- [ ] Restante das cerca de 130 armas únicas e das versões especiais de veículos
+- [ ] Lojas de roupa e de armas, uma a uma
+- [ ] Cofres sem código fixo
+- [ ] Trabalhos avulsos
 
 ## Notas de pesquisa
 - Recusam leitura automática (não contornar): Push Square, Game8, Conquest Capped, Overgear, Sportskeeda. IGN não abre na ferramenta. Suporte da Rockstar não respondeu.
 - Screen Rant e ShowGamer publicaram listas idênticas de 15 armas e 13 veículos do capítulo 1, no mesmo dia: não contam como duas fontes independentes. Achar outra antes de incluir.
-- A versão 1.003.001 do jogo vem do GTA Playbook; falta confirmar na Rockstar.
+- A versão 1.003.001 vem do GTA Playbook e do GTA Scoop. A página da Rockstar não abriu na ferramenta.
